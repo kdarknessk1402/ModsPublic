@@ -212,13 +212,21 @@
   {
    "id": "nhan_tru_vat_1000",
    "name": "Nhẫn Trữ Vật Vạn Ô",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "file": "mods/nhan_tru_vat_1000.zip",
-   "sha256": "d22ceedcc8c08031b8e59c64e6f302fd970070d6353e2e583c5736cfb9280db9",
-   "size": 7992,
+   "sha256": "dfb04acc78d370f1b7b7fd29eab422c1bc4407f9dbdb3df09fdc1833437c7709",
+   "size": 9849,
    "rules": true,
    "desc": "Mỗi kiếp mới (kể cả ngay sau luân hồi) nhận nhẫn trữ vật Vạn Ô Giới, dùng được từ Phàm Nhân, tự đeo vào ô trữ vật. Bảng \"Vạn Ô Giới\" trong menu mod để bật / tắt tự nhận, nhập số ô và nhận ngay.",
    "changes": [
+    {
+     "v": "1.1.1",
+     "d": "2026-12-06",
+     "notes": [
+      "Sửa lỗi \"id mới phải dạng item.nhan_tru_vat_1000_<tên>\" ở game bản mới (nhẫn bị game bỏ).",
+      "Save cũ tự chuyển nhẫn trong túi / ô trữ vật sang id mới; kiếp đã nhận nhẫn mà nhẫn mất thì được trao lại một lần."
+     ]
+    },
     {
      "v": "1.1.0",
      "d": "",

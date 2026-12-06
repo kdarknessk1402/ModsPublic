@@ -24,7 +24,7 @@ Có bản mới thì Hub báo khi vào game; mở bảng Hub để xem nội dun
 | Vạn Kiếp Luyện Ngục | 1.0.1 | có |
 | Soi Đệ | 1.0.0 | không |
 | Chân Dung Riêng | 1.0.0 | không |
-| Nhẫn Trữ Vật Vạn Ô | 1.1.0 | có |
+| Nhẫn Trữ Vật Vạn Ô | 1.1.1 | có |
 | VK Mod Gọn | 1.0.1 | không |
 
 Mỗi mod có file tên cố định trong `mods/` và bản lưu theo số phiên bản trong `ban-cu/`.

@@ -18,7 +18,7 @@ Có bản mới thì Hub báo khi vào game; mở bảng Hub để xem nội dun
 | Mod | Bản | Đổi luật (khóa Tỉ thí khi bật) |
 |---|---|---|
 | Vạn Kiếp Đa Năng (nút nổi) | 4.23.0 | có |
-| Trợ lý Vạn Kiếp | 8.44.12 | không |
+| Trợ lý Vạn Kiếp | 8.45.0 | không |
 | Vạn Kiếp Luyện Hư | 1.4.1 | có |
 | Vạn Kiếp Đông Hoang | 1.3.2 | có |
 | Vạn Kiếp Luyện Ngục | 1.0.1 | có |

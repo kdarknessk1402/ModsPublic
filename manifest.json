@@ -39,13 +39,25 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.44.12",
+   "version": "8.45.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "57419e15b9b00c5e144b08f635098ab0d068184fd5f0e01c3edd0cb2e1a6eed8",
-   "size": 1182628,
+   "sha256": "2fbaf07d4c5df0e5b8c4d1b1d346a89839200a7a531dc8dbd92248880b712925",
+   "size": 1204704,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "changes": [
+    {
+     "v": "8.45.0",
+     "d": "",
+     "notes": [
+      "Tab Kinh mạch thêm 2 tùy chọn xếp, áp cho Xếp tối ưu, Tối ưu nhiều bộ, Gợi ý build từ đồ đang có và Lộ trình:",
+      "Không dùng đồ đang cất ở kho động phủ / kho tông môn — chỉ xếp bằng đồ trong túi và đang trên kinh mạch.",
+      "Món không dùng: gõ tên để loại từng món (món để dành cho đệ, món định bán…); tool bỏ qua cả khi món đang trên kinh mạch. Thêm vào đây thì món tự gỡ khỏi \"Món muốn có\". Lộ trình hiện dòng nhắc khi đang bật.",
+      "Thẻ mới Bộ xếp đã lưu · xuất / nhập (tab Kinh mạch):",
+      "Lưu bộ đang xếp trong game, các bộ khác trong game, kết quả Xếp tối ưu, Tối ưu nhiều bộ, Gợi ý build, hoặc từng cảnh giới của Lộ trình — đặt tên tùy ý.",
+      "Sao chép mã (dạng `VKKM1:…`) hoặc Tải file từng bộ / tất cả bộ; nhập lại bất kỳ lúc nào bằng mã hoặc file, cả từ máy khác / người khác."
+     ]
+    },
     {
      "v": "8.44.12",
      "d": "",
@@ -76,18 +88,6 @@
       "Đệ: gốc (linh thú ×0,65 / loại khác ×0,4), huyết mạch / phẩm chất, tâm pháp ngự linh trên kinh mạch (hệ số của chính món đó), giai, bậc áp chế theo cảnh giới của bạn, bậc chiêu, dòng, thân thiết, bảo vật ngự linh; chỉ số ra trận.",
       "Món trong túi (chưa đeo): hợp linh căn không, nên đặt kề hệ nào, bộ món, làm bản mệnh có hợp không.",
       "Thẻ Sơ đồ chung: linh căn, thể chất, công pháp, tâm pháp, thần thức, cảnh giới, đệ, bản mệnh liên quan nhau thế nào."
-     ]
-    },
-    {
-     "v": "8.44.9",
-     "d": "",
-     "notes": [
-      "Tab mới Bí cảnh (nhóm Bản đồ): mọi bí cảnh trên bản đồ — đang mở còn bao lâu / bao lâu nữa mở, chu kỳ và số năm mỗi kỳ mở, loại bí cảnh và khoảng cảnh giới vào được (tu vi chưa đủ / bị bài xích ghi rõ), đã vào kỳ này chưa, đường đi bao lâu (cảnh báo đi tới…",
-      "Lộ trình: thêm mục *Hệ công pháp / pháp khí* — chọn nhiều hệ, riêng cho công pháp và pháp khí, nút *Theo linh căn*. Chế độ Chỉ dùng hệ đã chọn (món không hệ luôn được, món nhiều hệ phải thuộc đủ các hệ đã chọn) hoặc Ưu tiên (món khác hệ chỉ được chọn khi mạ…",
-      "Linh thú (cả 6 loại ngự thú): mỗi con có mục *Chiêu & sinh khắc* — bậc từng chiêu (bậc 1 ×0,85 · bậc 2 ×1 · bậc 3 ×1,2), uy thực tế, chiêu đánh mạnh / yếu vào hệ nào, con thú ăn đòn hệ nào. Thêm thẻ *Chọn chiêu cho ngự thú*: sinh khắc chỉ xét hệ chiêu với h…",
-      "Tab Bản mệnh, mục *Gợi ý pháp khí làm bản mệnh*: chọn theo mục đích — Đánh boss, Đánh bầy, Trụ lâu, Khống chế, Gây hiệu ứng, Cộng chỉ số (không chiêu) hoặc Tất cả. Mỗi món kèm bộ văn nên khắc cho mục đích đó (đủ 4 ô, theo giới hạn nhóm của game).",
-      "Lấy văn ở đâu: với mỗi văn được gợi ý, liệt kê pháp khí bạn đang có cho bản mệnh nuốt ra văn đó (khả năng vào 3 ứng viên, hoặc lý do chưa nuốt được: phẩm thấp, đang đặt trên kinh mạch, đang khóa, đang cất kho) và món nên kiếm thêm (quái rơi / sự kiện / đồ p…",
-      "Thẻ mới Nuốt món năm nay — ra văn nào: với từng pháp khí nuốt được, cho biết đúng 3 văn game sẽ đưa ra ở lần nuốt kế tiếp (văn đang cần tô xanh), số món đã nuốt trong năm."
      ]
     }
    ]

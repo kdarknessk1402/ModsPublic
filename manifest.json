@@ -150,13 +150,21 @@
   {
    "id": "vk_dong_hoang",
    "name": "Vạn Kiếp Đông Hoang",
-   "version": "1.4.1",
+   "version": "1.5.0",
    "file": "mods/vk_dong_hoang.zip",
-   "sha256": "ece5ffa6edac3e69d6f30cd7c7579feabe7adcd432c1d9eb8db283cac3ccbda8",
-   "size": 2047217,
+   "sha256": "9636bc33c68f9c8e4b5ee1959f1bd50a66d7985c5de88b661d1d15871375855f",
+   "size": 8877181,
    "rules": true,
    "desc": "Vẽ thêm đại lục Đông Hoang ngoài bờ đông bản đồ chính (qua bến đò): 5 vùng theo cảnh giới (Luyện Khí → Hóa Thần), 15 bãi săn, 5 boss vùng và 1 bá chủ Đông Hoang hồi sinh theo năm, cùng nguyên liệu, 5 bộ pháp khí và món Nghịch Thiê",
    "changes": [
+    {
+     "v": "1.5.0",
+     "d": "2026-12-06",
+     "notes": [
+      "Tùy chọn Bản đồ thật (mặc định tắt): Đông Hoang và Hư Hải thành 50 địa danh thật của game — đi bộ trong đảo, quái / sự kiện của game theo cấp vùng, đò đưa người thật sang bến bên kia.",
+      "Bật / tắt là đổi bản đồ: game cất kiếp đang chơi sang một bên (không mất). Nên chơi hết kiếp rồi bật trước khi vào kiếp mới."
+     ]
+    },
     {
      "v": "1.4.1",
      "d": "2026-12-06",

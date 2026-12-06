@@ -95,13 +95,21 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "1.4.1",
+   "version": "1.4.2",
    "file": "mods/vk_luyen_hu.zip",
-   "sha256": "314a05f379637aff4042c5486d426c235034671dd0414e2ae94b28677c836716",
-   "size": 1446227,
+   "sha256": "4effb0214be518ea2302d71381db736fbed730510c05284fb1969478073ff054",
+   "size": 1448551,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa.",
    "changes": [
+    {
+     "v": "1.4.2",
+     "d": "2026-12-06",
+     "notes": [
+      "Lò Rèn hiện đủ nguyên liệu dùng được cho món đang chọn, chia nhóm theo chỉ số tăng, bấm tên nhóm để mở / gập.",
+      "Nguyên liệu có trong túi xếp trên, bấm để chọn; nguyên liệu chưa có hiện xám để biết cần đi kiếm gì."
+     ]
+    },
     {
      "v": "1.4.1",
      "d": "2026-12-05",

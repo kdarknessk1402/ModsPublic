@@ -97,13 +97,21 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "1.6.0",
+   "version": "1.7.0",
    "file": "mods/vk_luyen_hu.zip",
-   "sha256": "45c251919d8706a33c72b8a178bc5167af0e47c0613727b4a3e9da4537cb70d1",
-   "size": 1470812,
+   "sha256": "51972051027336b0d3cdca17b1628cbf2bedb0984c3401bf06218577d2ff3cef",
+   "size": 1493744,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa.",
    "changes": [
+    {
+     "v": "1.7.0",
+     "d": "2026-12-06",
+     "notes": [
+      "42 pháp khí / công pháp phẩm mới (mỗi phẩm Hư / Hợp / Đại Thừa có 8 pháp khí, 6 công pháp, đủ hệ và kiểu chiêu): chợ, địch, NPC và rơi đồ ở Luyện Hư – Đại Thừa nay dùng món phẩm mới.",
+      "Cường hóa được ở Lò Rèn; trần chỉ số theo phẩm mới."
+     ]
+    },
     {
      "v": "1.6.0",
      "d": "2026-12-06",

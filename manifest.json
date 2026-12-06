@@ -1,0 +1,269 @@
+{
+ "name": "Vạn Kiếp Mods",
+ "updated": "2026-12-06",
+ "mods": [
+  {
+   "id": "hon_don_dao_thai",
+   "name": "Vạn Kiếp Đa Năng (nút nổi)",
+   "version": "4.23.0",
+   "file": "mods/hon_don_dao_thai.zip",
+   "sha256": "2e7251c72a93e63d38a76e0e60b0a8864c91d8c50ffaa6617f64f18d4ef58b40",
+   "size": 972669,
+   "rules": true,
+   "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
+   "changes": [
+    {
+     "v": "4.23.0",
+     "d": "2026-12-06",
+     "notes": [
+      "Không đổi tính năng so với 4.22.12. Từ bản này Đa Năng có trên GitHub, cài và cập nhật qua Vạn Kiếp Hub."
+     ]
+    },
+    {
+     "v": "4.22.12",
+     "d": "",
+     "notes": [
+      "Mục Đệ: khung Thêm đệ nhanh (chọn loại, nguồn khuôn ngự linh / con bắt được, lọc, chọn hết rồi thêm một lượt).",
+      "Nới túi đệ: thêm chỗ tùy ý, có điểm Hoàn tác ở Hộ mệnh."
+     ]
+    },
+    {
+     "v": "4.22.11",
+     "d": "",
+     "notes": [
+      "Mục Đệ: hàng nút Cả đàn (tối đa huyết mạch, tối đa toàn bộ, thêm dòng Thôn phệ, hồi lượt thôn phệ, mọi chiêu bậc 3)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vk_tro_ly",
+   "name": "Trợ lý Vạn Kiếp",
+   "version": "8.44.12",
+   "file": "mods/vk_tro_ly.zip",
+   "sha256": "57419e15b9b00c5e144b08f635098ab0d068184fd5f0e01c3edd0cb2e1a6eed8",
+   "size": 1182628,
+   "rules": false,
+   "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
+   "changes": [
+    {
+     "v": "8.44.12",
+     "d": "",
+     "notes": [
+      "Theo kịp bí cảnh kiểu mới của game 0.3.2 (vào bí cảnh là vào một tiểu giới: đi từng khu, tốn ngày, có hạn ngày, túi gom, người khác vào cùng). Tab Bí cảnh (nhóm Bản đồ):",
+      "Mỗi bí cảnh trên bản đồ có dòng Bên trong: khuôn tiểu giới nào, hạn bao nhiêu ngày, luật (Phong ấn túi đồ / Linh khí không hồi / Cảnh giới bị ép), đặc trưng, kiểu cửa ra, cơ duyên ở cảnh giới của bạn.",
+      "Thẻ Đang trong bí cảnh (khi bạn đang ở trong): ngày đã đi / hạn, thương thế, túi gom, cửa ra gần nhất và mất bao nhiêu ngày (hàm tìm đường của game), ngày muộn nhất nên quay về; luật / đặc trưng / cửa ra kèm cách đối phó; cơ duyên: các bước, nơi khả nghi cò…",
+      "Thẻ Đại bí cảnh · Triều Khư: đợt triều đang mở ở đâu, triều nông hay sâu, còn bao lâu, đường đi có kịp không, đã xuống đợt này chưa, tầng nào đủ cảnh giới; chưa có đợt thì báo năm đợt đầu.",
+      "Thẻ Cẩm nang bí cảnh: đủ 13 khuôn (gồm Triều Khư, Thương Hải Thiên Cung) — cảnh giới vào được, hạn ngày, luật, đặc trưng, cửa ra, sự kiện riêng, hiệu ứng khu (áp chế, rút máu, cấm phi hành, hàn khí, hỏa độc, linh khí dày), số người vào cùng, cơ duyên theo t…",
+      "Tổng quan → Cảnh báo: đang trong bí cảnh mà sắp hết hạn / xa cửa thì báo đỏ; có đợt Triều Khư đang mở thì nhắc."
+     ]
+    },
+    {
+     "v": "8.44.11",
+     "d": "",
+     "notes": [
+      "Sức mạnh từ đâu thêm nhóm Chỉ số nhân vật (Căn cốt, Thần thức, Ngộ tính, Thân pháp, Khí vận, Đạo tâm, Tâm ma): tổng = gốc + phần từ kinh mạch / bản mệnh (ghi từng món cho bao nhiêu), điểm hiệu dụng sau đường cong giảm dần của game, chỉ số đó ảnh hưởng tới g…",
+      "Mỗi món (trên kinh mạch và trong túi) có bảng Món này cho gì: từng chỉ số bị động, số gốc và số thật sau hệ số ô × thuần thục, chỉ số nào nhân hệ số ô / chỉ nhân thuần thục. \"Bỏ món ra thì mất\" nay gồm cả chỉ số."
+     ]
+    },
+    {
+     "v": "8.44.10",
+     "d": "",
+     "notes": [
+      "Tab mới Sức mạnh từ đâu (nhóm Tu luyện): chọn một món trên kinh mạch, pháp bảo bản mệnh, một con đệ (linh thú, ngự thú, trùng, khôi lỗi, thi, hồn) hoặc công pháp / pháp khí trong túi — tool liệt kê từng hệ số game nhân vào sức mạnh của nó, đang ở mức nào, p…",
+      "Món kinh mạch: thông mạch, màu ô (liên quan linh căn), huyệt khiếu (thể chất), sinh khắc với món kề, kinh lộ (pháp khí), thuần thục (năm đeo, ngộ tính), phẩm theo cảnh giới; bỏ món ra thì mất bao nhiêu khí huyết / linh lực / pháp lực / hộ thể / uy chiêu. Mó…",
+      "Bản mệnh: bậc kinh nghiệm, hợp linh căn chính (+10%), văn khắc; không có bản mệnh thì mất bao nhiêu.",
+      "Đệ: gốc (linh thú ×0,65 / loại khác ×0,4), huyết mạch / phẩm chất, tâm pháp ngự linh trên kinh mạch (hệ số của chính món đó), giai, bậc áp chế theo cảnh giới của bạn, bậc chiêu, dòng, thân thiết, bảo vật ngự linh; chỉ số ra trận.",
+      "Món trong túi (chưa đeo): hợp linh căn không, nên đặt kề hệ nào, bộ món, làm bản mệnh có hợp không.",
+      "Thẻ Sơ đồ chung: linh căn, thể chất, công pháp, tâm pháp, thần thức, cảnh giới, đệ, bản mệnh liên quan nhau thế nào."
+     ]
+    },
+    {
+     "v": "8.44.9",
+     "d": "",
+     "notes": [
+      "Tab mới Bí cảnh (nhóm Bản đồ): mọi bí cảnh trên bản đồ — đang mở còn bao lâu / bao lâu nữa mở, chu kỳ và số năm mỗi kỳ mở, loại bí cảnh và khoảng cảnh giới vào được (tu vi chưa đủ / bị bài xích ghi rõ), đã vào kỳ này chưa, đường đi bao lâu (cảnh báo đi tới…",
+      "Lộ trình: thêm mục *Hệ công pháp / pháp khí* — chọn nhiều hệ, riêng cho công pháp và pháp khí, nút *Theo linh căn*. Chế độ Chỉ dùng hệ đã chọn (món không hệ luôn được, món nhiều hệ phải thuộc đủ các hệ đã chọn) hoặc Ưu tiên (món khác hệ chỉ được chọn khi mạ…",
+      "Linh thú (cả 6 loại ngự thú): mỗi con có mục *Chiêu & sinh khắc* — bậc từng chiêu (bậc 1 ×0,85 · bậc 2 ×1 · bậc 3 ×1,2), uy thực tế, chiêu đánh mạnh / yếu vào hệ nào, con thú ăn đòn hệ nào. Thêm thẻ *Chọn chiêu cho ngự thú*: sinh khắc chỉ xét hệ chiêu với h…",
+      "Tab Bản mệnh, mục *Gợi ý pháp khí làm bản mệnh*: chọn theo mục đích — Đánh boss, Đánh bầy, Trụ lâu, Khống chế, Gây hiệu ứng, Cộng chỉ số (không chiêu) hoặc Tất cả. Mỗi món kèm bộ văn nên khắc cho mục đích đó (đủ 4 ô, theo giới hạn nhóm của game).",
+      "Lấy văn ở đâu: với mỗi văn được gợi ý, liệt kê pháp khí bạn đang có cho bản mệnh nuốt ra văn đó (khả năng vào 3 ứng viên, hoặc lý do chưa nuốt được: phẩm thấp, đang đặt trên kinh mạch, đang khóa, đang cất kho) và món nên kiếm thêm (quái rơi / sự kiện / đồ p…",
+      "Thẻ mới Nuốt món năm nay — ra văn nào: với từng pháp khí nuốt được, cho biết đúng 3 văn game sẽ đưa ra ở lần nuốt kế tiếp (văn đang cần tô xanh), số món đã nuốt trong năm."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vk_luyen_hu",
+   "name": "Vạn Kiếp Luyện Hư",
+   "version": "1.4.1",
+   "file": "mods/vk_luyen_hu.zip",
+   "sha256": "314a05f379637aff4042c5486d426c235034671dd0414e2ae94b28677c836716",
+   "size": 1446227,
+   "rules": true,
+   "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa.",
+   "changes": [
+    {
+     "v": "1.4.1",
+     "d": "2026-12-05",
+     "notes": [
+      "Ở Luyện Hư – Đại Thừa vẫn gặp đủ nút tông môn, sào huyệt, lối vào bí cảnh và sự kiện (trước đây mất từ cảnh giới 6)."
+     ]
+    },
+    {
+     "v": "1.4.0",
+     "d": "",
+     "notes": [
+      "Luyện Hư / Hợp Thể / Đại Thừa khai mở thêm một lớp ô kinh mạch mới (tắt tùy chọn này trước khi gỡ mod)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vk_dong_hoang",
+   "name": "Vạn Kiếp Đông Hoang",
+   "version": "1.3.2",
+   "file": "mods/vk_dong_hoang.zip",
+   "sha256": "1039ddc25ad6b4015f45cd9943a7981030126872df61282be80e7b242ee6bba5",
+   "size": 2043154,
+   "rules": true,
+   "desc": "Vẽ thêm đại lục Đông Hoang ngoài bờ đông bản đồ chính (qua bến đò): 5 vùng theo cảnh giới (Luyện Khí → Hóa Thần), 15 bãi săn, 5 boss vùng và 1 bá chủ Đông Hoang hồi sinh theo năm, cùng nguyên liệu, 5 bộ pháp khí và món Nghịch Thiê",
+   "changes": [
+    {
+     "v": "1.3.2",
+     "d": "2026-12-03",
+     "notes": [
+      "Đủ ảnh Hư Hải: 9 vật phẩm và 12 yêu thú."
+     ]
+    },
+    {
+     "v": "1.3.1",
+     "d": "",
+     "notes": [
+      "Màu biển nối liền bản đồ game mới, sương mù mềm hơn."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "van_kiep_luyen_nguc",
+   "name": "Vạn Kiếp Luyện Ngục",
+   "version": "1.0.1",
+   "file": "mods/van_kiep_luyen_nguc.zip",
+   "sha256": "fc186a6b599a998aaafd6b1f399614b631a037704b1157b98ecd1052222bf2ad",
+   "size": 46238,
+   "rules": true,
+   "desc": "Tăng độ khó và chiều sâu cho quái (trí khôn, đồ, tinh anh biến dị mang đặc tính của game) và Lò luyện boss tự thiết kế, đánh thật có thưởng. Mặc định tắt. Là mod đổi luật nên Tỉ thí tạm khoá khi bật.",
+   "changes": [
+    {
+     "v": "1.0.1",
+     "d": "",
+     "notes": [
+      "Bản hiện tại: tăng độ khó và chiều sâu cho quái, tinh anh biến dị, Lò luyện boss. Mặc định tắt."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "soi_de",
+   "name": "Soi Đệ",
+   "version": "1.0.0",
+   "file": "mods/soi_de.zip",
+   "sha256": "0bf64ab1930a55e55daf60c1331a8b7da9d454a241cc41ccbd9df5028d6a29ed",
+   "size": 12730,
+   "rules": false,
+   "desc": "Xem trước đệ sẽ ra gì khi ấp trứng thú / linh thú, luyện khôi lỗi, luyện cổ, luyện thi, thu hồn — huyết mạch (chất luyện), đặc tính, khiếu, dòng, tính tình. Chỉ đọc, không đổi luật game.",
+   "changes": [
+    {
+     "v": "1.0.0",
+     "d": "",
+     "notes": [
+      "Bản đầu: xem trước đệ sẽ ra gì khi ấp trứng, luyện khôi lỗi, luyện cổ, luyện thi, thu hồn."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chan_dung_rieng",
+   "name": "Chân Dung Riêng",
+   "version": "1.0.0",
+   "file": "mods/chan_dung_rieng.zip",
+   "sha256": "b83c749c6236e65d124980046939166c0fdd7ae4aa733dd1dfff29ec8ed2bdbb",
+   "size": 22134,
+   "rules": false,
+   "desc": "Gắn ảnh của bạn (chọn trong máy hoặc dán link) cho từng NPC cụ thể — đạo lữ, sư phụ, đồ đệ… — có khung kéo/phóng to để căn mặt. Chỉ đổi hiển thị, không sửa save.",
+   "changes": [
+    {
+     "v": "1.0.0",
+     "d": "",
+     "notes": [
+      "Bản đầu: gắn ảnh riêng cho từng NPC, có khung kéo / phóng để căn mặt."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nhan_tru_vat_1000",
+   "name": "Nhẫn Trữ Vật Vạn Ô",
+   "version": "1.1.0",
+   "file": "mods/nhan_tru_vat_1000.zip",
+   "sha256": "d22ceedcc8c08031b8e59c64e6f302fd970070d6353e2e583c5736cfb9280db9",
+   "size": 7992,
+   "rules": true,
+   "desc": "Mỗi kiếp mới (kể cả ngay sau luân hồi) nhận nhẫn trữ vật Vạn Ô Giới, dùng được từ Phàm Nhân, tự đeo vào ô trữ vật. Bảng \"Vạn Ô Giới\" trong menu mod để bật / tắt tự nhận, nhập số ô và nhận ngay.",
+   "changes": [
+    {
+     "v": "1.1.0",
+     "d": "",
+     "notes": [
+      "Mỗi kiếp mới nhận nhẫn trữ vật Vạn Ô Giới, tự đeo; bảng bật / tắt trong menu mod."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vk_mod_gon",
+   "name": "VK Mod Gọn",
+   "version": "1.0.1",
+   "file": "mods/vk_mod_gon.zip",
+   "sha256": "4848760eebc72c191223f607be97aca20f9e38af59b00ec23f4a98f94f5773e5",
+   "size": 23522,
+   "rules": false,
+   "desc": "Bản nhẹ cho máy yếu, chỉ có 3 việc: đổi linh căn, đổi thể chất (chọn tay hoặc gieo ngẫu nhiên như lúc vào kiếp) và thêm vật phẩm vào túi. Mở ở bảng \"VK Mod Gọn\". Không chạy ngầm, không vẽ thêm gì lên bản đồ. Tác giả: Kdarknessk.",
+   "changes": [
+    {
+     "v": "1.0.1",
+     "d": "",
+     "notes": [
+      "Sửa: tên phẩm và bộ lọc phẩm ở mục Thêm vật phẩm (bản 1.0.0 hiện mọi món là Phàm phẩm)."
+     ]
+    },
+    {
+     "v": "1.0.0",
+     "d": "",
+     "notes": [
+      "Bản đầu, theo code game 2026-12-04."
+     ]
+    }
+   ]
+  }
+ ],
+ "hub": {
+  "id": "vk_hub",
+  "name": "Vạn Kiếp Hub",
+  "version": "1.0.0",
+  "file": "hub/van-kiep-hub.zip",
+  "sha256": "685c400b6e297def929c085f2f7f62934a2a7a78c22c5b524cb1b908f51b78f5",
+  "size": 21316,
+  "rules": false,
+  "desc": "Cài, cập nhật và gỡ các mod trong danh sách này.",
+  "changes": [
+   {
+    "v": "1.0.0",
+    "d": "2026-12-06",
+    "notes": [
+     "Bản đầu: tick chọn mod để cài, báo bản mới kèm nội dung cập nhật, nút Cập nhật / Cập nhật tất cả, gỡ mod."
+    ]
+   }
+  ]
+ }
+}

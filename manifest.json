@@ -5,13 +5,20 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.23.0",
+   "version": "4.23.1",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "2e7251c72a93e63d38a76e0e60b0a8864c91d8c50ffaa6617f64f18d4ef58b40",
-   "size": 972669,
+   "sha256": "2dc422ee75d20befed0a085defa149ad5fa7c4b22d63106a77eb3595b8dfbea2",
+   "size": 974146,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "changes": [
+    {
+     "v": "4.23.1",
+     "d": "2026-12-06",
+     "notes": [
+      "Hiểu phẩm vật của mod (như Hư / Hợp / Đại Thừa phẩm của Luyện Hư 1.6.0): hiện đúng tên phẩm, không còn bị coi là món Nghịch Thiên."
+     ]
+    },
     {
      "v": "4.23.0",
      "d": "2026-12-06",
@@ -39,13 +46,20 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.45.0",
+   "version": "8.46.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "2fbaf07d4c5df0e5b8c4d1b1d346a89839200a7a531dc8dbd92248880b712925",
-   "size": 1204704,
+   "sha256": "a27b37ad9ec547920941e0052fd2432bb4952df666244f5596dff6de4d14ac3a",
+   "size": 1206579,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "changes": [
+    {
+     "v": "8.46.0",
+     "d": "",
+     "notes": [
+      "Hiểu phẩm vật của mod (game cho mod thêm phẩm trên Thần phẩm, như Hư / Hợp / Đại Thừa phẩm của Vạn Kiếp Luyện Hư 1.6.0): bảng và danh sách ghi tên phẩm thay cho số, xếp thứ tự đúng sức mạnh (Thần < Hư < Hợp < Đại Thừa < Nghịch Thiên), món phẩm mod không bị…"
+     ]
+    },
     {
      "v": "8.45.0",
      "d": "",
@@ -77,31 +91,28 @@
       "Sức mạnh từ đâu thêm nhóm Chỉ số nhân vật (Căn cốt, Thần thức, Ngộ tính, Thân pháp, Khí vận, Đạo tâm, Tâm ma): tổng = gốc + phần từ kinh mạch / bản mệnh (ghi từng món cho bao nhiêu), điểm hiệu dụng sau đường cong giảm dần của game, chỉ số đó ảnh hưởng tới g…",
       "Mỗi món (trên kinh mạch và trong túi) có bảng Món này cho gì: từng chỉ số bị động, số gốc và số thật sau hệ số ô × thuần thục, chỉ số nào nhân hệ số ô / chỉ nhân thuần thục. \"Bỏ món ra thì mất\" nay gồm cả chỉ số."
      ]
-    },
-    {
-     "v": "8.44.10",
-     "d": "",
-     "notes": [
-      "Tab mới Sức mạnh từ đâu (nhóm Tu luyện): chọn một món trên kinh mạch, pháp bảo bản mệnh, một con đệ (linh thú, ngự thú, trùng, khôi lỗi, thi, hồn) hoặc công pháp / pháp khí trong túi — tool liệt kê từng hệ số game nhân vào sức mạnh của nó, đang ở mức nào, p…",
-      "Món kinh mạch: thông mạch, màu ô (liên quan linh căn), huyệt khiếu (thể chất), sinh khắc với món kề, kinh lộ (pháp khí), thuần thục (năm đeo, ngộ tính), phẩm theo cảnh giới; bỏ món ra thì mất bao nhiêu khí huyết / linh lực / pháp lực / hộ thể / uy chiêu. Mó…",
-      "Bản mệnh: bậc kinh nghiệm, hợp linh căn chính (+10%), văn khắc; không có bản mệnh thì mất bao nhiêu.",
-      "Đệ: gốc (linh thú ×0,65 / loại khác ×0,4), huyết mạch / phẩm chất, tâm pháp ngự linh trên kinh mạch (hệ số của chính món đó), giai, bậc áp chế theo cảnh giới của bạn, bậc chiêu, dòng, thân thiết, bảo vật ngự linh; chỉ số ra trận.",
-      "Món trong túi (chưa đeo): hợp linh căn không, nên đặt kề hệ nào, bộ món, làm bản mệnh có hợp không.",
-      "Thẻ Sơ đồ chung: linh căn, thể chất, công pháp, tâm pháp, thần thức, cảnh giới, đệ, bản mệnh liên quan nhau thế nào."
-     ]
     }
    ]
   },
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "1.5.0",
+   "version": "1.6.0",
    "file": "mods/vk_luyen_hu.zip",
-   "sha256": "f62979ed9ffed63e101d882197b45297486d83f890def2ec2ecf534ab6047737",
-   "size": 1456081,
+   "sha256": "45c251919d8706a33c72b8a178bc5167af0e47c0613727b4a3e9da4537cb70d1",
+   "size": 1470812,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa.",
    "changes": [
+    {
+     "v": "1.6.0",
+     "d": "2026-12-06",
+     "notes": [
+      "Ba phẩm vật trên Thần phẩm: Hư phẩm (Luyện Hư), Hợp phẩm (Hợp Thể), Đại Thừa phẩm (Đại Thừa) — rơi đồ, chợ, quà, đồ của địch / NPC ở cảnh giới đó dùng phẩm mới (tùy chọn, mặc định bật).",
+      "27 linh dược / nguyên liệu / yêu tài mới; Thất / Bát Giai Yêu Đan lên phẩm mới.",
+      "Lò Rèn tính và hiện đúng phẩm mới (nguyên liệu phẩm cao cộng tới ×1,5)."
+     ]
+    },
     {
      "v": "1.5.0",
      "d": "2026-12-06",
@@ -139,13 +150,20 @@
   {
    "id": "vk_dong_hoang",
    "name": "Vạn Kiếp Đông Hoang",
-   "version": "1.4.0",
+   "version": "1.4.1",
    "file": "mods/vk_dong_hoang.zip",
-   "sha256": "c98f8d17344d647137c3b069de1476b78f5abff44bbc7a2df338dfa2f6426278",
-   "size": 2045508,
+   "sha256": "ece5ffa6edac3e69d6f30cd7c7579feabe7adcd432c1d9eb8db283cac3ccbda8",
+   "size": 2047217,
    "rules": true,
    "desc": "Vẽ thêm đại lục Đông Hoang ngoài bờ đông bản đồ chính (qua bến đò): 5 vùng theo cảnh giới (Luyện Khí → Hóa Thần), 15 bãi săn, 5 boss vùng và 1 bá chủ Đông Hoang hồi sinh theo năm, cùng nguyên liệu, 5 bộ pháp khí và món Nghịch Thiê",
    "changes": [
+    {
+     "v": "1.4.1",
+     "d": "2026-12-06",
+     "notes": [
+      "6 nguyên liệu Hư Hải lên Hư / Hợp / Đại Thừa phẩm khi dùng cùng Luyện Hư 1.6.0."
+     ]
+    },
     {
      "v": "1.4.0",
      "d": "2026-12-06",

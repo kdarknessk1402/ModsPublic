@@ -5,13 +5,20 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.23.1",
+   "version": "4.23.3",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "2dc422ee75d20befed0a085defa149ad5fa7c4b22d63106a77eb3595b8dfbea2",
-   "size": 974146,
+   "sha256": "23093ddbbd03f94fbfa25ba6392d25a3991a923782351f00ef7a206fda36dcc1",
+   "size": 975741,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "changes": [
+    {
+     "v": "4.23.3",
+     "d": "2026-12-07",
+     "notes": [
+      "Sửa Vạn Pháp Đồng Nguyên không có tác dụng (món tách rời vẫn tắc, không nối ảo về Đan điền, vẫn bị phạt khắc) ở nhân vật có bản mệnh đã bồi văn bẩm sinh hoặc văn bẩm sinh biến dị."
+     ]
+    },
     {
      "v": "4.23.1",
      "d": "2026-12-06",

@@ -46,13 +46,25 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.47.0",
+   "version": "8.48.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "bfc684191ee752320722783cac86462c62ec5f277bfb97766844f0f7eb1cc684",
-   "size": 1208854,
+   "sha256": "4cfbf8f86a9729bb5718c0e52a6cb0601a93b71916eee0f217d1a80f56b5153b",
+   "size": 1228102,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "changes": [
+    {
+     "v": "8.48.0",
+     "d": "",
+     "notes": [
+      "Lộ trình lấp kín lưới lớn hơn (thể chất mở rộng, lưới nhiều ô): ngoài món chính, tool thêm các món nhỏ 1–4 ô (ưu tiên món dễ kiếm, món chỉ cộng chỉ số) để lấp ô trống, thử dựng bộ \"đặt công pháp trước\" cho đường dẫn thông vươn ra rìa, và thử nhấc pháp khí đ…",
+      "Mỗi cảnh giới trong Lộ trình ghi Lấp kín x/y ô và lý do từng ô còn trống: không món nào vừa hình, đặt vào sinh nghịch, không nối được về đan điền (pháp khí chắn đường), hoặc đặt vào làm bộ yếu đi.",
+      "Có Bộ lấp kín hơn (kín hơn hẳn nhưng điểm chấm thấp hơn) thì hiện kèm để tự so, bấm Dùng bộ này để đổi.",
+      "Chạy cùng Vạn Kiếp Luyện Hư (chế độ mở rộng kinh mạch): các lớp ô mới của Luyện Hư chỉ mở từ Luyện Hư / Hợp Thể / Đại Thừa. Trước đây Lộ trình và Xếp thử (Tư vấn build) tưởng các ô này đã mở từ Hóa Thần nên lưới Hóa Thần thừa nhiều ô trống. Nay tính đúng th…",
+      "Xếp thử (tab Tư vấn build): món đệm lấp ô trước đây không được thêm vào (lỗi đếm số ô của món), nay đã có.",
+      "Bộ lấp ô của tab Kinh mạch thử được tới 250 món (trước 80) cho lưới lớn."
+     ]
+    },
     {
      "v": "8.47.0",
      "d": "",
@@ -73,18 +85,6 @@
      "d": "",
      "notes": [
       "Hiểu phẩm vật của mod (game cho mod thêm phẩm trên Thần phẩm, như Hư / Hợp / Đại Thừa phẩm của Vạn Kiếp Luyện Hư 1.6.0): bảng và danh sách ghi tên phẩm thay cho số, xếp thứ tự đúng sức mạnh (Thần < Hư < Hợp < Đại Thừa < Nghịch Thiên), món phẩm mod không bị…"
-     ]
-    },
-    {
-     "v": "8.45.0",
-     "d": "",
-     "notes": [
-      "Tab Kinh mạch thêm 2 tùy chọn xếp, áp cho Xếp tối ưu, Tối ưu nhiều bộ, Gợi ý build từ đồ đang có và Lộ trình:",
-      "Không dùng đồ đang cất ở kho động phủ / kho tông môn — chỉ xếp bằng đồ trong túi và đang trên kinh mạch.",
-      "Món không dùng: gõ tên để loại từng món (món để dành cho đệ, món định bán…); tool bỏ qua cả khi món đang trên kinh mạch. Thêm vào đây thì món tự gỡ khỏi \"Món muốn có\". Lộ trình hiện dòng nhắc khi đang bật.",
-      "Thẻ mới Bộ xếp đã lưu · xuất / nhập (tab Kinh mạch):",
-      "Lưu bộ đang xếp trong game, các bộ khác trong game, kết quả Xếp tối ưu, Tối ưu nhiều bộ, Gợi ý build, hoặc từng cảnh giới của Lộ trình — đặt tên tùy ý.",
-      "Sao chép mã (dạng `VKKM1:…`) hoặc Tải file từng bộ / tất cả bộ; nhập lại bất kỳ lúc nào bằng mã hoặc file, cả từ máy khác / người khác."
      ]
     }
    ]

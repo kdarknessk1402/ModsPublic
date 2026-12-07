@@ -19,7 +19,7 @@ Có bản mới thì Hub báo khi vào game; mở bảng Hub để xem nội dun
 |---|---|---|
 | Vạn Kiếp Đa Năng (nút nổi) | 4.23.3 | có |
 | Trợ lý Vạn Kiếp | 8.48.0 | không |
-| Vạn Kiếp Luyện Hư | 1.7.1 | có |
+| Vạn Kiếp Luyện Hư | 1.7.2 | có |
 | Vạn Kiếp Đông Hoang | 1.5.0 | có |
 | Vạn Kiếp Luyện Ngục | 1.0.1 | có |
 | Soi Đệ | 1.0.0 | không |

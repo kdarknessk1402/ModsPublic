@@ -53,13 +53,20 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.48.0",
+   "version": "8.48.1",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "4cfbf8f86a9729bb5718c0e52a6cb0601a93b71916eee0f217d1a80f56b5153b",
-   "size": 1228102,
+   "sha256": "c1de6750ad9a1e8896466a67746b06730806e7fe43b2b80432c73aeb6c499787",
+   "size": 1228601,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "changes": [
+    {
+     "v": "8.48.1",
+     "d": "",
+     "notes": [
+      "Chạy được với bản game mới (07/12): game đổi một dòng trong đoạn khởi động nên tool báo \"Game vừa đổi cách khởi động\", kéo theo Đấu giá, Dự đoán đột phá, Ước lượng trận báo thiếu hàm. Đã sửa."
+     ]
+    },
     {
      "v": "8.48.0",
      "d": "",
@@ -85,13 +92,6 @@
      "d": "",
      "notes": [
       "Bản cá nhân: tab tải dữ liệu có thêm mục Bộ bản đồ gốc (ảnh + dữ liệu) — tải toàn bộ ảnh nền và dữ liệu bản đồ thành một file zip để làm mod bản đồ. Bản public không đổi."
-     ]
-    },
-    {
-     "v": "8.46.0",
-     "d": "",
-     "notes": [
-      "Hiểu phẩm vật của mod (game cho mod thêm phẩm trên Thần phẩm, như Hư / Hợp / Đại Thừa phẩm của Vạn Kiếp Luyện Hư 1.6.0): bảng và danh sách ghi tên phẩm thay cho số, xếp thứ tự đúng sức mạnh (Thần < Hư < Hợp < Đại Thừa < Nghịch Thiên), món phẩm mod không bị…"
      ]
     }
    ]

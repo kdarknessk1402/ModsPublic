@@ -1,14 +1,14 @@
 {
  "name": "Vạn Kiếp Mods",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "mods": [
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.23.3",
+   "version": "4.23.4",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "23093ddbbd03f94fbfa25ba6392d25a3991a923782351f00ef7a206fda36dcc1",
-   "size": 975741,
+   "sha256": "52dbc286ac2eaac8c48b117fe3f739e169f341047f31cdca528bfad6c667ecd3",
+   "size": 980363,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "changes": [

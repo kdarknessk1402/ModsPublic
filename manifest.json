@@ -53,13 +53,20 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.48.1",
+   "version": "8.48.2",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "c1de6750ad9a1e8896466a67746b06730806e7fe43b2b80432c73aeb6c499787",
-   "size": 1228601,
+   "sha256": "e313dbf814da81f951bf5365a4cabf220cd74c418ac3cf5afe397f02fb213227",
+   "size": 1230362,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "changes": [
+    {
+     "v": "8.48.2",
+     "d": "",
+     "notes": [
+      "Vô Nhai Uyên: không còn báo \"tuần này qua thủ quan tầng … sẽ ra dị bảo\" khi vực chưa mở. Vực chỉ mở sau 250 năm kể từ đầu kiếp (kiếp bắt đầu năm 1000 thì năm 1250). Trước đó mục Dị bảo ghi \"Vực chưa mở — mở năm … (còn … năm)\", tab Vực báo chưa mở; từ lúc ga…"
+     ]
+    },
     {
      "v": "8.48.1",
      "d": "",
@@ -85,13 +92,6 @@
      "notes": [
       "Thẻ Tìm nơi theo tên (tab Bản đồ) có thêm 2 mục lọc Di tích và Bí cảnh: lấy đúng loại nơi của game (không đoán theo tên), xếp gần → xa, có hướng đi, nơi chưa khám phá (tick «Gồm nơi chưa khám phá»), độ nguy hiểm và nút đi.",
       "Mỗi nơi ghi đang mở hay mở lại sau bao nhiêu năm: di tích vào xong đóng 5–10 năm; bí cảnh mở theo chu kỳ, đang mở thì ghi còn bao nhiêu năm."
-     ]
-    },
-    {
-     "v": "8.46.1",
-     "d": "",
-     "notes": [
-      "Bản cá nhân: tab tải dữ liệu có thêm mục Bộ bản đồ gốc (ảnh + dữ liệu) — tải toàn bộ ảnh nền và dữ liệu bản đồ thành một file zip để làm mod bản đồ. Bản public không đổi."
      ]
     }
    ]

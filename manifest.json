@@ -78,14 +78,26 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.48.2",
+   "version": "8.49.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "e313dbf814da81f951bf5365a4cabf220cd74c418ac3cf5afe397f02fb213227",
-   "size": 1230362,
+   "sha256": "d02831ca981118f0bc144e7290ccb517a2c81b76a182db31a1fd4b9e79589adc",
+   "size": 1257942,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.49.0",
+     "d": "",
+     "notes": [
+      "Tab mới Giải trò (nhóm Bản đồ; cũng hiện ở đầu Tổng quan và Bí cảnh khi đang trong trò): lời giải từng bước cho trò đang mở, đọc trạng thái trò trong save và tính bằng hàm của game.",
+      "Giải trận (xoay ô): lưới ghi mỗi ô xoay mấy lần, ô nên soi, thứ tự xoay né ô phản phệ, so với số bước còn lại.",
+      "Phá cơ quan (bãi bẫy): vẽ bẫy và đường ngắn nhất né mọi bẫy, từng bước lên / xuống / trái / phải.",
+      "Truy tung: chuỗi đi / chờ cho kết cục tốt nhất (chặn đầu, đuổi kịp…), kẻ bị truy đang ở đâu.",
+      "Tiềm hành: lối vào, giờ vào, cách qua từng trạm (lẻn / chờ, nín khí, lấy rương) ít bị lộ nhất.",
+      "Tranh đoạt: chuỗi hành động (đi, lối tắt, nghỉ, cản, rủ liên thủ, phá cấm chế…) cho kết cục tốt nhất tìm được."
+     ]
+    },
     {
      "v": "8.48.2",
      "d": "",
@@ -110,14 +122,6 @@
       "Chạy cùng Vạn Kiếp Luyện Hư (chế độ mở rộng kinh mạch): các lớp ô mới của Luyện Hư chỉ mở từ Luyện Hư / Hợp Thể / Đại Thừa. Trước đây Lộ trình và Xếp thử (Tư vấn build) tưởng các ô này đã mở từ Hóa Thần nên lưới Hóa Thần thừa nhiều ô trống. Nay tính đúng th…",
       "Xếp thử (tab Tư vấn build): món đệm lấp ô trước đây không được thêm vào (lỗi đếm số ô của món), nay đã có.",
       "Bộ lấp ô của tab Kinh mạch thử được tới 250 món (trước 80) cho lưới lớn."
-     ]
-    },
-    {
-     "v": "8.47.0",
-     "d": "",
-     "notes": [
-      "Thẻ Tìm nơi theo tên (tab Bản đồ) có thêm 2 mục lọc Di tích và Bí cảnh: lấy đúng loại nơi của game (không đoán theo tên), xếp gần → xa, có hướng đi, nơi chưa khám phá (tick «Gồm nơi chưa khám phá»), độ nguy hiểm và nút đi.",
-      "Mỗi nơi ghi đang mở hay mở lại sau bao nhiêu năm: di tích vào xong đóng 5–10 năm; bí cảnh mở theo chu kỳ, đang mở thì ghi còn bao nhiêu năm."
      ]
     }
    ]

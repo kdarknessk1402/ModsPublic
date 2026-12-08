@@ -409,6 +409,18 @@
      ]
     }
    ]
+  },
+  {
+   "id": "vk_ti_le_dot_pha",
+   "name": "Vạn Kiếp Tỉ Lệ Đột Phá",
+   "version": "1.0.0",
+   "file": "mods/vk_ti_le_dot_pha.zip",
+   "sha256": "963773b173b9c52935a9a86458aac5fc2c605a956187a7a26edda9144413585a",
+   "size": 16191,
+   "rules": false,
+   "desc": "Xem tỉ lệ đột phá và trùng kết bằng con số % như bảng Đột phá của game, kèm số gieo game đang chờ (số gieo nhỏ hơn tỉ lệ thì thành) để canh lúc đột phá; có bảng mọi cảnh giới, kể cả cảnh giới do mod khác thêm. Chỉ đọc, không đổi save.",
+   "author": "Tác giả: Kdarknessk",
+   "changes": []
   }
  ],
  "hub": {

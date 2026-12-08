@@ -5,14 +5,23 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.23.6",
+   "version": "4.23.7",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "0942cbb8c16e697b4f34861c3dc6bd7c0996a7fc5b4d24987fc312b7e777af48",
-   "size": 1000504,
+   "sha256": "7e0b7738cfd8a75f8a050a97fedca663431072e42895d27977646d95f4c5c67c",
+   "size": 1013434,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.23.7",
+     "d": "2026-12-08",
+     "notes": [
+      "Mục mới Kích ấn trong Tinh chỉnh vật phẩm và Tạo đồ từ đầu (chiêu Công / Khống chế): chiêu đánh trúng kẻ mang ấn cùng mã thì tiêu ấn, nổ thêm một đòn — trước đây chỉ đặt được Ấn ký mà không có chiêu nào nổ.",
+      "Mỗi dòng: mã ấn, tên hiển thị, mức trần 1–50% uy chiêu, tỉ lệ kích 0–100%; tối đa 3 mã, không trùng (đúng luật game). Phần nổ = số nhỏ hơn giữa sức ấn và uy × mức trần.",
+      "Muốn món tự đặt rồi tự nổ: cho chiêu vừa có Ấn ký vừa có Kích ấn cùng mã. Kích ấn làm khung uy của chiêu thấp xuống một chút; tool tự kẹp uy khi lưu."
+     ]
+    },
     {
      "v": "4.23.6",
      "d": "2026-12-08",

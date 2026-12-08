@@ -5,13 +5,21 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.23.5",
+   "version": "4.23.6",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "3b5ed623099ae0eb328e1e0f91cee9163fe289523efd4128f3615b5bf68fbb9e",
-   "size": 993698,
+   "sha256": "0942cbb8c16e697b4f34861c3dc6bd7c0996a7fc5b4d24987fc312b7e777af48",
+   "size": 1000504,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "changes": [
+    {
+     "v": "4.23.6",
+     "d": "2026-12-08",
+     "notes": [
+      "Đổi vận đột phá (trong mục Trùng kết đạo cơ): dự báo số tung đột phá từng cảnh giới và nút Chắc thành công lần đột phá tới / mọi lần còn lại — trước đây Đa Năng chỉ đổi vận trùng kết nên Trợ lý vẫn có thể báo đột phá Thất bại / Tẩu hỏa. Không đổi phẩm đột phá; từ Nguyên Anh trở lên vẫn phải thắng trận tâm ma.",
+      "Trùng kết đạo cơ hiện thêm Luyện Hư, Hợp Thể, Đại Thừa khi có Luyện Hư 1.7.3."
+     ]
+    },
     {
      "v": "4.23.5",
      "d": "2026-12-08",
@@ -115,13 +123,21 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "1.7.2",
+   "version": "1.7.3",
    "file": "mods/vk_luyen_hu.zip",
-   "sha256": "1a524ba1099f3c6ee241c6697f98478e84b206429941167af624e27e18b5b81e",
-   "size": 2861603,
+   "sha256": "4ad1f88f0254df8c6e914496acb8641c1929256130fa0f96b64334ab176c8abe",
+   "size": 2863854,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa.",
    "changes": [
+    {
+     "v": "1.7.3",
+     "d": "2026-12-08",
+     "notes": [
+      "Mở trùng kết đạo cơ (phá đi kết lại để lên phẩm) cho Luyện Hư, Hợp Thể, Đại Thừa: cần Đại viên mãn, tu vi đầy, chưa Hoàn Mỹ, mỗi cảnh giới một lần; rủi ro tẩu hỏa 15% như Hóa Thần (1/3 trong đó tử vong). Ôn dưỡng phẩm ở ba cảnh giới này cũng mở theo.",
+      "Tùy chọn mới \"Trùng kết ở Luyện Hư / Hợp Thể / Đại Thừa\" (mặc định bật)."
+     ]
+    },
     {
      "v": "1.7.2",
      "d": "2026-12-07",

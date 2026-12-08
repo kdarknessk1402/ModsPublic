@@ -96,14 +96,26 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.49.1",
+   "version": "8.49.2",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "38fbfe986d95d022456ab5b3aa7bad290c7c920863f04f16a179cfa0e4367260",
-   "size": 1258112,
+   "sha256": "1fce8f6490e78e7dbca5992a57b6527cf791d4e43f377b9cfc387ca8e2d72dfe",
+   "size": 1264657,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.49.2",
+     "d": "",
+     "notes": [
+      "Lộ trình lập từng chặng được. Giữ nguyên tùy chọn (phong cách, chính / tà, lưới, món muốn có, 3 bộ…) mà chỉ đổi khoảng cảnh giới — ví dụ chạy Trúc Cơ → Nguyên Anh rồi chạy tiếp Hóa Thần → Đại Thừa — thì:",
+      "chặng sau xuất phát từ bộ kinh mạch của cảnh giới đã tính ngay trước nó (như khi chạy liền một mạch), không lấy kinh mạch đang gắn;",
+      "kết quả gộp vào bảng cũ theo từng cảnh giới; cảnh giới tính lại thì thay bằng kết quả mới;",
+      "món \"giữ / bỏ\" giữa các cảnh giới, danh sách món cần kiếm, Gợi ý mua, Tông môn theo lộ trình đọc trên cả bảng đã gộp.",
+      "Nhanh / Vừa / Kỹ và giới hạn giờ không tính là đổi tùy chọn. Đổi tùy chọn khác thì lập mới và báo rõ.",
+      "Nút Bắt đầu lại cạnh \"Lập lộ trình\": xoá bảng (kể cả bản đã lưu) để lập từ đầu."
+     ]
+    },
     {
      "v": "8.49.1",
      "d": "",
@@ -128,13 +140,6 @@
      "d": "",
      "notes": [
       "Vô Nhai Uyên: không còn báo \"tuần này qua thủ quan tầng … sẽ ra dị bảo\" khi vực chưa mở. Vực chỉ mở sau 250 năm kể từ đầu kiếp (kiếp bắt đầu năm 1000 thì năm 1250). Trước đó mục Dị bảo ghi \"Vực chưa mở — mở năm … (còn … năm)\", tab Vực báo chưa mở; từ lúc ga…"
-     ]
-    },
-    {
-     "v": "8.48.1",
-     "d": "",
-     "notes": [
-      "Chạy được với bản game mới (07/12): game đổi một dòng trong đoạn khởi động nên tool báo \"Game vừa đổi cách khởi động\", kéo theo Đấu giá, Dự đoán đột phá, Ước lượng trận báo thiếu hàm. Đã sửa."
      ]
     }
    ]

@@ -13,6 +13,22 @@
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "changes": [
     {
+     "v": "4.23.5",
+     "d": "2026-12-08",
+     "notes": [
+      "Mục mới Hạ cảnh giới (nhóm Nhân vật) cho sự kiện giới hạn cảnh giới. Điều kiện: chỉ hạ xuống đại cảnh giới thấp hơn cảnh giới đang có (không tăng); phải gỡ hết đồ khỏi kinh mạch trước; tuổi phải còn dưới thọ nguyên của cảnh giới đích; không dùng khi đang trong trận.",
+      "Khi hạ: ô kinh mạch thuộc vùng của các cảnh giới bị hạ khép lại (ô mở riêng bằng đan / linh ngộ ở vùng cao hơn thì giữ), mất phẩm đạo cơ / kim đan / dị anh của các cảnh giới đó, tu vi về 0; chỉ số, đồ, bản mệnh giữ nguyên; bản lưu tự tải về máy trước. Đột phá lên lại thì game tung lại thông / tắc như lần đầu."
+     ]
+    },
+    {
+     "v": "4.23.4",
+     "d": "2026-12-08",
+     "notes": [
+      "Thêm 3 theme: Sương xám, Trà xanh (sáng) và Đêm dịu (tối, tương phản thấp).",
+      "Giữ đúng màu theme khi trình duyệt tự ép tối trang web (Cốc Cốc / Chrome / Edge \"Tự động hiển thị trang web ở chế độ tối\"): bảng Đa Năng hiện đúng theme đã chọn, trang game vẫn tối theo trình duyệt. Tùy chọn trong bảng theme, mặc định bật."
+     ]
+    },
+    {
      "v": "4.23.3",
      "d": "2026-12-07",
      "notes": [
@@ -336,13 +352,23 @@
  "hub": {
   "id": "vk_hub",
   "name": "Vạn Kiếp Hub",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "file": "hub/van-kiep-hub.zip",
-  "sha256": "685c400b6e297def929c085f2f7f62934a2a7a78c22c5b524cb1b908f51b78f5",
-  "size": 21316,
+  "sha256": "0a50cdc105e8711c149243b38262b941afc8564b5529a04ad3f8e3a1ede7e788",
+  "size": 28330,
   "rules": false,
   "desc": "Cài, cập nhật và gỡ các mod trong danh sách này.",
   "changes": [
+   {
+    "v": "1.1.0",
+    "d": "2026-12-08",
+    "notes": [
+     "Cảnh báo khi có bản mới: vào game hiện hộp thông báo liệt kê mod có bản mới (bản đang cài → bản mới, kèm nội dung cập nhật) và lưu ý nên xuất save trước, cập nhật xong tải lại trang; bấm Mở Hub để vào bảng. Trong bảng Hub có khung cảnh báo màu cam ở đầu.",
+     "Ô Góp ý / báo lỗi: chọn mod, viết nội dung, bấm Gửi qua GitHub (mở trang báo lỗi đã điền sẵn bản mod, bản game, trình duyệt) hoặc Chép nội dung để gửi qua Discord / Zalo. Nội dung đang viết được giữ lại.",
+     "Nút Wiki Vạn Kiếp Cẩm Nang ở đầu bảng Hub và ở ô Hub trên thanh dock.",
+     "Sửa hộp xác nhận Gỡ mod không hiện tiêu đề."
+    ]
+   },
    {
     "v": "1.0.0",
     "d": "2026-12-06",

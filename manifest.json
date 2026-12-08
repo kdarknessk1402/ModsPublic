@@ -5,14 +5,23 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.23.7",
+   "version": "4.23.8",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "7e0b7738cfd8a75f8a050a97fedca663431072e42895d27977646d95f4c5c67c",
-   "size": 1013434,
+   "sha256": "7a464ac3d6a75760f80b992e910f8f94e83d1d7fe627072c74fd85fcdb7f4f99",
+   "size": 1018621,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.23.8",
+     "d": "2026-12-08",
+     "notes": [
+      "Sửa kinh mạch bị xáo sau khi tải lại trang (món bị dời lung tung, có món nằm trên ô chưa khai mở, có món về túi), hay gặp với thể chất tự tạo lưới lớn.",
+      "Đa Năng không còn tự dời món lúc nạp save hay sau mỗi thao tác; chỉ xếp lại khi hình mảnh thật sự đổi (bật / tắt \"1 ô\"), và chỗ mới phải nằm trọn trên ô đã thông.",
+      "Nút mới Trả bố cục trước lần tự sắp xếp gần nhất (bảng Kích thước và trữ vật). Lần bị xáo trước bản này: dùng Trợ lý → Kinh mạch → Áp dụng để xếp lại. Không mất đồ."
+     ]
+    },
     {
      "v": "4.23.7",
      "d": "2026-12-08",
@@ -87,14 +96,21 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.49.0",
+   "version": "8.49.1",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "d02831ca981118f0bc144e7290ccb517a2c81b76a182db31a1fd4b9e79589adc",
-   "size": 1257942,
+   "sha256": "38fbfe986d95d022456ab5b3aa7bad290c7c920863f04f16a179cfa0e4367260",
+   "size": 1258112,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.49.1",
+     "d": "",
+     "notes": [
+      "Sửa: nhóm Tu luyện hiện chữ \"undefined\" ở mục thứ hai — nay hiện đúng tên Sức mạnh từ đâu."
+     ]
+    },
     {
      "v": "8.49.0",
      "d": "",
@@ -119,18 +135,6 @@
      "d": "",
      "notes": [
       "Chạy được với bản game mới (07/12): game đổi một dòng trong đoạn khởi động nên tool báo \"Game vừa đổi cách khởi động\", kéo theo Đấu giá, Dự đoán đột phá, Ước lượng trận báo thiếu hàm. Đã sửa."
-     ]
-    },
-    {
-     "v": "8.48.0",
-     "d": "",
-     "notes": [
-      "Lộ trình lấp kín lưới lớn hơn (thể chất mở rộng, lưới nhiều ô): ngoài món chính, tool thêm các món nhỏ 1–4 ô (ưu tiên món dễ kiếm, món chỉ cộng chỉ số) để lấp ô trống, thử dựng bộ \"đặt công pháp trước\" cho đường dẫn thông vươn ra rìa, và thử nhấc pháp khí đ…",
-      "Mỗi cảnh giới trong Lộ trình ghi Lấp kín x/y ô và lý do từng ô còn trống: không món nào vừa hình, đặt vào sinh nghịch, không nối được về đan điền (pháp khí chắn đường), hoặc đặt vào làm bộ yếu đi.",
-      "Có Bộ lấp kín hơn (kín hơn hẳn nhưng điểm chấm thấp hơn) thì hiện kèm để tự so, bấm Dùng bộ này để đổi.",
-      "Chạy cùng Vạn Kiếp Luyện Hư (chế độ mở rộng kinh mạch): các lớp ô mới của Luyện Hư chỉ mở từ Luyện Hư / Hợp Thể / Đại Thừa. Trước đây Lộ trình và Xếp thử (Tư vấn build) tưởng các ô này đã mở từ Hóa Thần nên lưới Hóa Thần thừa nhiều ô trống. Nay tính đúng th…",
-      "Xếp thử (tab Tư vấn build): món đệm lấp ô trước đây không được thêm vào (lỗi đếm số ô của món), nay đã có.",
-      "Bộ lấp ô của tab Kinh mạch thử được tới 250 món (trước 80) cho lưới lớn."
      ]
     }
    ]

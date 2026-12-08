@@ -1,6 +1,6 @@
 # Vạn Kiếp Mods
 
-Mod cho game Vạn Kiếp Tu Tiên, cài và cập nhật qua **Vạn Kiếp Hub** 1.1.0.
+Mod cho game Vạn Kiếp Tu Tiên, cài và cập nhật qua **Vạn Kiếp Hub** 1.1.1.
 
 ## Cài đặt
 
@@ -15,18 +15,19 @@ Có bản mới thì Hub báo khi vào game; mở bảng Hub để xem nội dun
 
 ## Danh sách mod
 
-| Mod | Bản | Đổi luật (khóa Tỉ thí khi bật) |
-|---|---|---|
-| Vạn Kiếp Đa Năng (nút nổi) | 4.23.6 | có |
-| Trợ lý Vạn Kiếp | 8.48.2 | không |
-| Vạn Kiếp Luyện Hư | 1.7.3 | có |
-| Vạn Kiếp Đông Hoang | 1.5.0 | có |
-| Vạn Kiếp Luyện Ngục | 1.0.1 | có |
-| Soi Đệ | 1.0.0 | không |
-| Chân Dung Riêng | 1.0.0 | không |
-| Nhẫn Trữ Vật Vạn Ô | 1.1.1 | có |
-| VK Mod Gọn | 1.0.1 | không |
+| Mod | Bản | Tác giả | Đổi luật (khóa Tỉ thí khi bật) |
+|---|---|---|---|
+| Vạn Kiếp Đa Năng (nút nổi) | 4.23.6 | Kdarknessk, Vĩnh Sinh Giả | có |
+| Trợ lý Vạn Kiếp | 8.48.2 | Kdarknessk | không |
+| Vạn Kiếp Luyện Hư | 1.7.3 | Kdarknessk | có |
+| Vạn Kiếp Đông Hoang | 1.5.0 | Kdarknessk | có |
+| Vạn Kiếp Luyện Ngục | 1.0.1 | Kdarknessk | có |
+| Soi Đệ | 1.0.0 | Kdarknessk, Vĩnh Sinh Giả | không |
+| Chân Dung Riêng | 1.0.0 | Kdarknessk, Vĩnh Sinh Giả | không |
+| Nhẫn Trữ Vật Vạn Ô | 1.1.1 | Kdarknessk, Vĩnh Sinh Giả | có |
+| VK Mod Gọn | 1.0.1 | Kdarknessk | không |
+| Tự Trồng Trọt — Trận Bàn Dục Linh | 0.4.1 | RienTheCat | có |
 
 Mỗi mod có file tên cố định trong `mods/` và bản lưu theo số phiên bản trong `ban-cu/`.
 
-Tác giả: Kdarknessk
+Vạn Kiếp Hub: Kdarknessk. Tác giả từng mod ghi trong bảng trên.

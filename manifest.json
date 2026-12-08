@@ -11,6 +11,7 @@
    "size": 1000504,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
+   "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
     {
      "v": "4.23.6",
@@ -83,6 +84,7 @@
    "size": 1230362,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
+   "author": "Tác giả: Kdarknessk",
    "changes": [
     {
      "v": "8.48.2",
@@ -129,6 +131,7 @@
    "size": 2863854,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa.",
+   "author": "Tác giả: Kdarknessk",
    "changes": [
     {
      "v": "1.7.3",
@@ -214,6 +217,7 @@
    "size": 8877181,
    "rules": true,
    "desc": "Vẽ thêm đại lục Đông Hoang ngoài bờ đông bản đồ chính (qua bến đò): 5 vùng theo cảnh giới (Luyện Khí → Hóa Thần), 15 bãi săn, 5 boss vùng và 1 bá chủ Đông Hoang hồi sinh theo năm, cùng nguyên liệu, 5 bộ pháp khí và món Nghịch Thiê",
+   "author": "Tác giả: Kdarknessk",
    "changes": [
     {
      "v": "1.5.0",
@@ -263,6 +267,7 @@
    "size": 46238,
    "rules": true,
    "desc": "Tăng độ khó và chiều sâu cho quái (trí khôn, đồ, tinh anh biến dị mang đặc tính của game) và Lò luyện boss tự thiết kế, đánh thật có thưởng. Mặc định tắt. Là mod đổi luật nên Tỉ thí tạm khoá khi bật.",
+   "author": "Tác giả: Kdarknessk",
    "changes": [
     {
      "v": "1.0.1",
@@ -282,6 +287,7 @@
    "size": 12730,
    "rules": false,
    "desc": "Xem trước đệ sẽ ra gì khi ấp trứng thú / linh thú, luyện khôi lỗi, luyện cổ, luyện thi, thu hồn — huyết mạch (chất luyện), đặc tính, khiếu, dòng, tính tình. Chỉ đọc, không đổi luật game.",
+   "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
     {
      "v": "1.0.0",
@@ -301,6 +307,7 @@
    "size": 22134,
    "rules": false,
    "desc": "Gắn ảnh của bạn (chọn trong máy hoặc dán link) cho từng NPC cụ thể — đạo lữ, sư phụ, đồ đệ… — có khung kéo/phóng to để căn mặt. Chỉ đổi hiển thị, không sửa save.",
+   "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
     {
      "v": "1.0.0",
@@ -320,6 +327,7 @@
    "size": 9849,
    "rules": true,
    "desc": "Mỗi kiếp mới (kể cả ngay sau luân hồi) nhận nhẫn trữ vật Vạn Ô Giới, dùng được từ Phàm Nhân, tự đeo vào ô trữ vật. Bảng \"Vạn Ô Giới\" trong menu mod để bật / tắt tự nhận, nhập số ô và nhận ngay.",
+   "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
     {
      "v": "1.1.1",
@@ -347,6 +355,7 @@
    "size": 23522,
    "rules": false,
    "desc": "Bản nhẹ cho máy yếu, chỉ có 3 việc: đổi linh căn, đổi thể chất (chọn tay hoặc gieo ngẫu nhiên như lúc vào kiếp) và thêm vật phẩm vào túi. Mở ở bảng \"VK Mod Gọn\". Không chạy ngầm, không vẽ thêm gì lên bản đồ. Tác giả: Kdarknessk.",
+   "author": "Tác giả: Kdarknessk",
    "changes": [
     {
      "v": "1.0.1",
@@ -363,18 +372,46 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tu_trong_trot",
+   "name": "Tự Trồng Trọt — Trận Bàn Dục Linh",
+   "version": "0.4.1",
+   "file": "mods/tu_trong_trot.zip",
+   "sha256": "1686ab165e72f1262835d190d0b0418da3387e0247f2c581f478f775d99644ce",
+   "size": 29269,
+   "rules": true,
+   "desc": "Tự động hóa linh điền ở động phủ khi bày bất kỳ trận bàn Dục Linh nào (Thanh Mộc Dục Linh, Xuân Phong Hóa Vũ, Vạn Mộc Hồi Xuân) và còn quỹ trận nhãn: tự thu linh dược chín vào kho động phủ, tự gieo lại (giữ 1 cây làm giống) hoặc đổi sang cây bạn chọn, tự gieo luống trống bằng giống có trong kho. Chọn cây ở ô Tự Trồng Trọt trong khung nơi chốn của động phủ, hoặc bảng \"Tự Trồng Trọt — Linh Điền\" (chọn riêng từng luống, xem mọi động phủ). Tùy chọn: phí duy trì mọi trận Dục Linh còn 1 linh thạch / năm. Không thêm vật phẩm hay công thức mới.",
+   "author": "Tác giả: RienTheCat",
+   "changes": [
+    {
+     "v": "0.4.1",
+     "d": "2026-12-08",
+     "notes": [
+      "Có trên Vạn Kiếp Hub. Tự thu hoạch / tự gieo lại linh dược ở động phủ có trận Dục Linh; phí duy trì trận Dục Linh 1 linh thạch / năm (tùy chọn)."
+     ]
+    }
+   ]
   }
  ],
  "hub": {
   "id": "vk_hub",
   "name": "Vạn Kiếp Hub",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "file": "hub/van-kiep-hub.zip",
-  "sha256": "0a50cdc105e8711c149243b38262b941afc8564b5529a04ad3f8e3a1ede7e788",
-  "size": 28330,
+  "sha256": "b20392cef79945ed8cc210a76124a7363b315715fae916c63eaae31fd65dc195",
+  "size": 28484,
   "rules": false,
   "desc": "Cài, cập nhật và gỡ các mod trong danh sách này.",
   "changes": [
+   {
+    "v": "1.1.1",
+    "d": "2026-12-08",
+    "notes": [
+     "Mỗi mod ghi tác giả riêng ngay dưới tên.",
+     "Thêm mod Tự Trồng Trọt — Trận Bàn Dục Linh của RienTheCat."
+    ]
+   },
    {
     "v": "1.1.0",
     "d": "2026-12-08",

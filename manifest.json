@@ -105,14 +105,23 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.49.3",
+   "version": "8.49.4",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "4436785626b75c053f227d8634ff904ae95e5ddd6114dd5fe8c9158caefda16f",
-   "size": 1269901,
+   "sha256": "2ad189bce60d7a581e34dabf817491817a92a44a1213a10326d7f07bc5b851bf",
+   "size": 1275307,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.49.4",
+     "d": "",
+     "notes": [
+      "Tab Kinh mạch nhanh như Lộ trình: thêm ô giới hạn giờ (15 giây / 30 giây — mặc định / 1 phút / không giới hạn). Mọi bước của một lần xếp (dựng điểm xuất phát, xếp, lấp ô, tinh chỉnh từng mảnh) nằm trong số giây đã chọn; trước đây tab này không có giới hạn g…",
+      "Tối ưu thêm ngay dưới kết quả: xếp tiếp từ bộ tốt nhất đang có, cùng phong cách và giới hạn giờ, chỉ đổi khi tìm được bộ mạnh hơn và ghi rõ điểm trước → sau. Bấm bao nhiêu lần cũng được.",
+      "Sửa lỗi bấm Dừng ngay đầu lần xếp báo \"can't access property manh / Cannot read properties of undefined (reading 'manh')\": nay dừng lúc nào cũng trả về bộ tốt nhất đã có và ghi rõ là đã dừng sớm."
+     ]
+    },
     {
      "v": "8.49.3",
      "d": "",
@@ -140,18 +149,6 @@
      "d": "",
      "notes": [
       "Sửa: nhóm Tu luyện hiện chữ \"undefined\" ở mục thứ hai — nay hiện đúng tên Sức mạnh từ đâu."
-     ]
-    },
-    {
-     "v": "8.49.0",
-     "d": "",
-     "notes": [
-      "Tab mới Giải trò (nhóm Bản đồ; cũng hiện ở đầu Tổng quan và Bí cảnh khi đang trong trò): lời giải từng bước cho trò đang mở, đọc trạng thái trò trong save và tính bằng hàm của game.",
-      "Giải trận (xoay ô): lưới ghi mỗi ô xoay mấy lần, ô nên soi, thứ tự xoay né ô phản phệ, so với số bước còn lại.",
-      "Phá cơ quan (bãi bẫy): vẽ bẫy và đường ngắn nhất né mọi bẫy, từng bước lên / xuống / trái / phải.",
-      "Truy tung: chuỗi đi / chờ cho kết cục tốt nhất (chặn đầu, đuổi kịp…), kẻ bị truy đang ở đâu.",
-      "Tiềm hành: lối vào, giờ vào, cách qua từng trạm (lẻn / chờ, nín khí, lấy rương) ít bị lộ nhất.",
-      "Tranh đoạt: chuỗi hành động (đi, lối tắt, nghỉ, cản, rủ liên thủ, phá cấm chế…) cho kết cục tốt nhất tìm được."
      ]
     }
    ]

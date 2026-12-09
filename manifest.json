@@ -1,6 +1,6 @@
 {
  "name": "Vạn Kiếp Mods",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "mods": [
   {
    "id": "hon_don_dao_thai",
@@ -459,13 +459,20 @@
  "hub": {
   "id": "vk_hub",
   "name": "Vạn Kiếp Hub",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "file": "hub/van-kiep-hub.zip",
-  "sha256": "b20392cef79945ed8cc210a76124a7363b315715fae916c63eaae31fd65dc195",
-  "size": 28484,
+  "sha256": "a560beac2b8a85e6511eec28a6124ed7dd879ebd11b7b6e957130fe614ca0b6a",
+  "size": 29505,
   "rules": false,
   "desc": "Cài, cập nhật và gỡ các mod trong danh sách này.",
   "changes": [
+   {
+    "v": "1.1.2",
+    "d": "2026-12-10",
+    "notes": [
+     "Sửa hộp báo bản mới tràn màn hình điện thoại, không cuộn được và mất nút: nay chỉ ghi tên mod và bản mới, mỗi mod một dòng ngắn. Nội dung cập nhật xem trong bảng Hub."
+    ]
+   },
    {
     "v": "1.1.1",
     "d": "2026-12-08",

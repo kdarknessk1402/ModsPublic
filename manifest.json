@@ -105,14 +105,26 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.49.4",
+   "version": "8.50.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "2ad189bce60d7a581e34dabf817491817a92a44a1213a10326d7f07bc5b851bf",
-   "size": 1275307,
+   "sha256": "8cc8ef962f666c3ff681b3a179658d6d75eb5521ac8e88ed0ecde273f299ee3a",
+   "size": 1284835,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.50.0",
+     "d": "",
+     "notes": [
+      "Bán ngay từ Dọn kho (tab Kiếm linh thạch): lọc xong, bấm \"Giữ\" các món muốn giữ, rồi đứng trong tiệm / chợ (màn mua bán đang mở) là có nút Bán ngay bán cả danh sách còn lại.",
+      "Dùng đúng \"Bán nhanh\" của game, giá của tiệm đang đứng. Ở bảo khố tông môn thì thành Nộp lấy cống hiến (có trần mỗi năm như game).",
+      "Món đã tick \"Giữ\", mọi món ở phần \"Giữ lại\" (lộ trình, bộ kinh mạch, đồ đang đeo, danh sách cần săn…) không bị bán; món cần săn có số lượng thì chỉ bán phần dư.",
+      "Trước khi bán hiện tổng số món, số linh thạch và hỏi xác nhận; món tiệm không thu hoặc đã khóa được ghi rõ và để lại.",
+      "Số thực nhận có thể lệch chút so với số xem trước vì giá tiệm tụt dần khi bán nhiều (giống Bán nhanh của game).",
+      "Tool xem trước bằng chính hàm của game; nếu game định bán khác danh sách (túi vừa đổi) thì không bán."
+     ]
+    },
     {
      "v": "8.49.4",
      "d": "",
@@ -142,13 +154,6 @@
       "món \"giữ / bỏ\" giữa các cảnh giới, danh sách món cần kiếm, Gợi ý mua, Tông môn theo lộ trình đọc trên cả bảng đã gộp.",
       "Nhanh / Vừa / Kỹ và giới hạn giờ không tính là đổi tùy chọn. Đổi tùy chọn khác thì lập mới và báo rõ.",
       "Nút Bắt đầu lại cạnh \"Lập lộ trình\": xoá bảng (kể cả bản đã lưu) để lập từ đầu."
-     ]
-    },
-    {
-     "v": "8.49.1",
-     "d": "",
-     "notes": [
-      "Sửa: nhóm Tu luyện hiện chữ \"undefined\" ở mục thứ hai — nay hiện đúng tên Sức mạnh từ đâu."
      ]
     }
    ]

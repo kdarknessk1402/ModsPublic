@@ -159,14 +159,21 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "1.7.4",
+   "version": "1.7.5",
    "file": "mods/vk_luyen_hu.zip",
-   "sha256": "3d528fa382180b2a8eac66f05a8f8f0098d323b1e5b70a5f70947880338d59e3",
-   "size": 2864626,
+   "sha256": "2bed81b419ca2643a4929d66b05fb43cdf01f8acc35f1088d22bdd0b010d67d4",
+   "size": 2866341,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.7.5",
+     "d": "2026-12-09",
+     "notes": [
+      "Sửa trùng kết ở Luyện Hư / Hợp Thể / Đại Thừa không hiện dù đã bật tùy chọn: màn xung kích nay có thẻ Trùng kết ở ba cảnh giới này (cùng điều kiện như game: Đại viên mãn, tu vi đầy, chưa Hoàn Mỹ, mỗi cảnh giới một lần)."
+     ]
+    },
     {
      "v": "1.7.4",
      "d": "2026-12-09",

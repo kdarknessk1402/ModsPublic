@@ -5,14 +5,23 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.23.8",
+   "version": "4.23.9",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "7a464ac3d6a75760f80b992e910f8f94e83d1d7fe627072c74fd85fcdb7f4f99",
-   "size": 1018621,
+   "sha256": "ca4a726ed40cfd1b35dc9497e02abda29fd0122d161a0c311adb4d3b9f04772c",
+   "size": 1023793,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.23.9",
+     "d": "2026-12-09",
+     "notes": [
+      "Sửa bấm vào bản mệnh báo \"Thiên đạo rối loạn\": nhân vật có bản mệnh Bất Diệt / Nghịch Thiên mà Bản Mệnh Vô Hạn bị tắt (hoặc tùy chọn Đa Năng bị đặt lại) thì game xoá món khỏi bản mệnh.",
+      "Save có bản mệnh Bất Diệt thì Đa Năng luôn giữ món bản mệnh, kể cả khi Bản Mệnh Vô Hạn tắt (khi tắt chỉ giữ món và phẩm 8, không bật ưu đãi).",
+      "Save đã hỏng: vào game là tự gắn lại món cho bản mệnh theo bản ghi xuyên kiếp; phẩm, văn, tâm huyết giữ nguyên."
+     ]
+    },
     {
      "v": "4.23.8",
      "d": "2026-12-08",

@@ -159,14 +159,21 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "1.7.3",
+   "version": "1.7.4",
    "file": "mods/vk_luyen_hu.zip",
-   "sha256": "4ad1f88f0254df8c6e914496acb8641c1929256130fa0f96b64334ab176c8abe",
-   "size": 2863854,
+   "sha256": "3d528fa382180b2a8eac66f05a8f8f0098d323b1e5b70a5f70947880338d59e3",
+   "size": 2864626,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.7.4",
+     "d": "2026-12-09",
+     "notes": [
+      "Sửa thêm lỗi Luyện Hư bị game tạm tắt (\"modifier meridians: meridians.bodyHp phải là số hữu hạn ≥ 0, nhận -6.9e-18\"): khi tính kinh mạch cho kẻ địch / NPC, khi PvP hoặc khi tắt cường hóa, mod không còn trả lại nguyên bộ số của game (khí huyết thể của game đôi khi âm cực nhỏ do làm tròn)."
+     ]
+    },
     {
      "v": "1.7.3",
      "d": "2026-12-08",

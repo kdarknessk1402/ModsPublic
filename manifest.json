@@ -1,6 +1,6 @@
 {
  "name": "Vạn Kiếp Mods",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "mods": [
   {
    "id": "hon_don_dao_thai",
@@ -96,14 +96,24 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.49.2",
+   "version": "8.49.3",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "1fce8f6490e78e7dbca5992a57b6527cf791d4e43f377b9cfc387ca8e2d72dfe",
-   "size": 1264657,
+   "sha256": "4436785626b75c053f227d8634ff904ae95e5ddd6114dd5fe8c9158caefda16f",
+   "size": 1269901,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.49.3",
+     "d": "",
+     "notes": [
+      "Lộ trình nhanh hơn nhiều, không còn đứng ở 96–99% trên máy yếu. Đo cùng một cấp Hóa Thần, 1 bộ, giới hạn 30 giây, máy giả lập chậm gấp 4: bản cũ 314 giây, bản này 67 giây — cùng 40 món, điểm ngang hoặc cao hơn, vẫn thắng 15/15 trận. Máy thường: 96–105 giây…",
+      "Vì sao: bước \"xếp nhanh ban đầu\" và \"lấp ô\" trước thử mọi món ở mọi chỗ mỗi vòng, lấp ô còn đánh thử trọn trận từng ứng viên. Nay chỉ thử chỗ sát mạng đang có, từ vòng 2 chỉ chấm lại những chỗ tốt của vòng trước và chỗ mới mở cạnh món vừa đặt, mỗi vòng đặt…",
+      "Giới hạn giây giờ có tác dụng thật: mỗi cấp tối đa khoảng 2 lần số giây bạn đặt (xếp + lấp kín). Trước bước lấp kín chạy không giới hạn.",
+      "Hết giờ hoặc bấm Dừng là thoát ngay giữa vòng lấp ô, giữ phần đã lấp. Thanh tiến độ ghi số món đã thêm khi đang lấp."
+     ]
+    },
     {
      "v": "8.49.2",
      "d": "",
@@ -133,13 +143,6 @@
       "Truy tung: chuỗi đi / chờ cho kết cục tốt nhất (chặn đầu, đuổi kịp…), kẻ bị truy đang ở đâu.",
       "Tiềm hành: lối vào, giờ vào, cách qua từng trạm (lẻn / chờ, nín khí, lấy rương) ít bị lộ nhất.",
       "Tranh đoạt: chuỗi hành động (đi, lối tắt, nghỉ, cản, rủ liên thủ, phá cấm chế…) cho kết cục tốt nhất tìm được."
-     ]
-    },
-    {
-     "v": "8.48.2",
-     "d": "",
-     "notes": [
-      "Vô Nhai Uyên: không còn báo \"tuần này qua thủ quan tầng … sẽ ra dị bảo\" khi vực chưa mở. Vực chỉ mở sau 250 năm kể từ đầu kiếp (kiếp bắt đầu năm 1000 thì năm 1250). Trước đó mục Dị bảo ghi \"Vực chưa mở — mở năm … (còn … năm)\", tab Vực báo chưa mở; từ lúc ga…"
      ]
     }
    ]

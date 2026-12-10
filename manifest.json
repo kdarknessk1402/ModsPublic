@@ -1,18 +1,26 @@
 {
  "name": "Vạn Kiếp Mods",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "mods": [
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.23.9",
+   "version": "4.24.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "ca4a726ed40cfd1b35dc9497e02abda29fd0122d161a0c311adb4d3b9f04772c",
-   "size": 1023793,
+   "sha256": "411ba043e59c237c9499bcfb5c1f6455f480d943de64b349712dd17bcf6a63e1",
+   "size": 1028139,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.24.0",
+     "d": "2026-12-11",
+     "notes": [
+      "Sửa bản mệnh bất hủ phẩm 8 tế luyện từ món phẩm gốc thấp hơn chỉ có ô văn thường (thường 4) thay vì 10.",
+      "Bản Mệnh Vô Hạn dùng cách thay hàm chính thức của game (mod.patch) thay cho đọc ngăn xếp lỗi: nhẹ hơn, không hỏng khi mod khác cũng thay các hàm bản mệnh; bản game mới sửa hàm nào thì nhật ký mod báo."
+     ]
+    },
     {
      "v": "4.23.9",
      "d": "2026-12-09",
@@ -105,14 +113,22 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.52.0",
+   "version": "8.53.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "8b700f598e376bd01d5fe85c723733f9931f67dfddc70a4b35b7734c145ddb1b",
-   "size": 1313434,
+   "sha256": "af4184866c3c16a7e04f996bf91523f2959f6d96049e91802c1a7dd9a4eeee69",
+   "size": 1316417,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.53.0",
+     "d": "",
+     "notes": [
+      "Không còn dựng bản sao game. Các hàm game không mở trong lõi cho mod (đấu giá, độ ngập chợ, kết quả đột phá, ước lượng trận, trận trong Vực, ảnh công pháp) nay tool đọc thẳng từ bảng hàm game mở cho mod (theo tên gốc của hàm, không đổi giữa các bản game). M…",
+      "Linh điền hiện lại: game đổi cách tính thời gian cây chín nên từ bản game 06/12 thẻ Linh điền (tốc độ chín, nên gieo gì) bị ẩn. Nay tính theo công thức mới của game."
+     ]
+    },
     {
      "v": "8.52.0",
      "d": "",
@@ -146,15 +162,6 @@
       "Trước khi bán hiện tổng số món, số linh thạch và hỏi xác nhận; món tiệm không thu hoặc đã khóa được ghi rõ và để lại.",
       "Số thực nhận có thể lệch chút so với số xem trước vì giá tiệm tụt dần khi bán nhiều (giống Bán nhanh của game).",
       "Tool xem trước bằng chính hàm của game; nếu game định bán khác danh sách (túi vừa đổi) thì không bán."
-     ]
-    },
-    {
-     "v": "8.49.4",
-     "d": "",
-     "notes": [
-      "Tab Kinh mạch nhanh như Lộ trình: thêm ô giới hạn giờ (15 giây / 30 giây — mặc định / 1 phút / không giới hạn). Mọi bước của một lần xếp (dựng điểm xuất phát, xếp, lấp ô, tinh chỉnh từng mảnh) nằm trong số giây đã chọn; trước đây tab này không có giới hạn g…",
-      "Tối ưu thêm ngay dưới kết quả: xếp tiếp từ bộ tốt nhất đang có, cùng phong cách và giới hạn giờ, chỉ đổi khi tìm được bộ mạnh hơn và ghi rõ điểm trước → sau. Bấm bao nhiêu lần cũng được.",
-      "Sửa lỗi bấm Dừng ngay đầu lần xếp báo \"can't access property manh / Cannot read properties of undefined (reading 'manh')\": nay dừng lúc nào cũng trả về bộ tốt nhất đã có và ghi rõ là đã dừng sớm."
      ]
     }
    ]

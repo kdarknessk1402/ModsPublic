@@ -105,14 +105,26 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.50.0",
+   "version": "8.51.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "8cc8ef962f666c3ff681b3a179658d6d75eb5521ac8e88ed0ecde273f299ee3a",
-   "size": 1284835,
+   "sha256": "f890aa4b7c5ef9eadbbc31270583cbc14a763eb7fd3be7b61270517789097937",
+   "size": 1303550,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.51.0",
+     "d": "",
+     "notes": [
+      "Kinh mạch: chế độ mới \"Dồn món chính\" (chọn trong danh sách phong cách). Chọn món chính (mặc định là món đang có uy chiêu cao nhất), tool dồn hệ số cho chiêu của món đó:",
+      "đặt món lên chỗ có màu ô × huyệt cao nhất;",
+      "xâu chuỗi công pháp hợp hệ (cùng họ hoặc sinh hệ món) từ đan điền tới món để đủ kinh lộ (pháp khí; thể chất Kiếm cốt trần 7);",
+      "lấp các ô kề bằng mảnh sinh cho món, đổi mảnh kề nếu có mảnh tốt hơn;",
+      "vẫn phải thắng trận mẫu: một trận thua tương đương mất khoảng 0,5 hệ số, nên tool không đổi thua trận lấy chút uy.",
+      "Kết quả có bảng Món chính: hệ số, màu ô, huyệt, sinh khắc, kinh lộ (ví dụ 7/7), uy chiêu — đang xếp so với bản mới."
+     ]
+    },
     {
      "v": "8.50.0",
      "d": "",
@@ -142,18 +154,6 @@
       "Vì sao: bước \"xếp nhanh ban đầu\" và \"lấp ô\" trước thử mọi món ở mọi chỗ mỗi vòng, lấp ô còn đánh thử trọn trận từng ứng viên. Nay chỉ thử chỗ sát mạng đang có, từ vòng 2 chỉ chấm lại những chỗ tốt của vòng trước và chỗ mới mở cạnh món vừa đặt, mỗi vòng đặt…",
       "Giới hạn giây giờ có tác dụng thật: mỗi cấp tối đa khoảng 2 lần số giây bạn đặt (xếp + lấp kín). Trước bước lấp kín chạy không giới hạn.",
       "Hết giờ hoặc bấm Dừng là thoát ngay giữa vòng lấp ô, giữ phần đã lấp. Thanh tiến độ ghi số món đã thêm khi đang lấp."
-     ]
-    },
-    {
-     "v": "8.49.2",
-     "d": "",
-     "notes": [
-      "Lộ trình lập từng chặng được. Giữ nguyên tùy chọn (phong cách, chính / tà, lưới, món muốn có, 3 bộ…) mà chỉ đổi khoảng cảnh giới — ví dụ chạy Trúc Cơ → Nguyên Anh rồi chạy tiếp Hóa Thần → Đại Thừa — thì:",
-      "chặng sau xuất phát từ bộ kinh mạch của cảnh giới đã tính ngay trước nó (như khi chạy liền một mạch), không lấy kinh mạch đang gắn;",
-      "kết quả gộp vào bảng cũ theo từng cảnh giới; cảnh giới tính lại thì thay bằng kết quả mới;",
-      "món \"giữ / bỏ\" giữa các cảnh giới, danh sách món cần kiếm, Gợi ý mua, Tông môn theo lộ trình đọc trên cả bảng đã gộp.",
-      "Nhanh / Vừa / Kỹ và giới hạn giờ không tính là đổi tùy chọn. Đổi tùy chọn khác thì lập mới và báo rõ.",
-      "Nút Bắt đầu lại cạnh \"Lập lộ trình\": xoá bảng (kể cả bản đã lưu) để lập từ đầu."
      ]
     }
    ]

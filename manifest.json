@@ -105,14 +105,25 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.51.0",
+   "version": "8.52.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "f890aa4b7c5ef9eadbbc31270583cbc14a763eb7fd3be7b61270517789097937",
-   "size": 1303550,
+   "sha256": "8b700f598e376bd01d5fe85c723733f9931f67dfddc70a4b35b7734c145ddb1b",
+   "size": 1313434,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.52.0",
+     "d": "",
+     "notes": [
+      "Đột phá & thọ: hiện \"số đã gieo\" phải vượt. Bấm Chạy thử là thấy: \"Số đã gieo cho lần xung kích này: 91,2% — tỉ lệ phải trên 91,2%, đang 84% → thiếu 7,2%\". Load lại save không đổi số này (vì vậy có lúc 84% mà thử mãi vẫn trượt).",
+      "Bảng các lần sau nếu thất bại: số cần vượt, tỉ lệ khi đó (đã trừ đạo cơ chấn tổn), thất bại sẽ nặng tới đâu (tu vi hao / tụt tầng + thương / tẩu hỏa / chết), có dính phản phệ không.",
+      "Cách đổi kết quả khi chưa đủ: nâng tỉ lệ vượt số (đổi đồ có đột phá lên kinh mạch, đan, đốt thọ, linh mạch, trận, giảm tâm ma, bỏ điểm nghịch…), hoặc đổi số đã gieo bằng một lần thua thật — tool chỉ ra tới lần thứ mấy thì đủ và cái giá mỗi lần thua. Nguyên…",
+      "Cảnh báo điểm nghịch / phản phệ trước khi xung kích: trừ bao nhiêu tỉ lệ, và khả năng thất bại nặng thêm một bậc.",
+      "\"Tìm cách chắc thắng ở đây\" không ra cách nào thì cũng hiện bảng số đã gieo với tỉ lệ cao nhất tìm được."
+     ]
+    },
     {
      "v": "8.51.0",
      "d": "",
@@ -144,16 +155,6 @@
       "Tab Kinh mạch nhanh như Lộ trình: thêm ô giới hạn giờ (15 giây / 30 giây — mặc định / 1 phút / không giới hạn). Mọi bước của một lần xếp (dựng điểm xuất phát, xếp, lấp ô, tinh chỉnh từng mảnh) nằm trong số giây đã chọn; trước đây tab này không có giới hạn g…",
       "Tối ưu thêm ngay dưới kết quả: xếp tiếp từ bộ tốt nhất đang có, cùng phong cách và giới hạn giờ, chỉ đổi khi tìm được bộ mạnh hơn và ghi rõ điểm trước → sau. Bấm bao nhiêu lần cũng được.",
       "Sửa lỗi bấm Dừng ngay đầu lần xếp báo \"can't access property manh / Cannot read properties of undefined (reading 'manh')\": nay dừng lúc nào cũng trả về bộ tốt nhất đã có và ghi rõ là đã dừng sớm."
-     ]
-    },
-    {
-     "v": "8.49.3",
-     "d": "",
-     "notes": [
-      "Lộ trình nhanh hơn nhiều, không còn đứng ở 96–99% trên máy yếu. Đo cùng một cấp Hóa Thần, 1 bộ, giới hạn 30 giây, máy giả lập chậm gấp 4: bản cũ 314 giây, bản này 67 giây — cùng 40 món, điểm ngang hoặc cao hơn, vẫn thắng 15/15 trận. Máy thường: 96–105 giây…",
-      "Vì sao: bước \"xếp nhanh ban đầu\" và \"lấp ô\" trước thử mọi món ở mọi chỗ mỗi vòng, lấp ô còn đánh thử trọn trận từng ứng viên. Nay chỉ thử chỗ sát mạng đang có, từ vòng 2 chỉ chấm lại những chỗ tốt của vòng trước và chỗ mới mở cạnh món vừa đặt, mỗi vòng đặt…",
-      "Giới hạn giây giờ có tác dụng thật: mỗi cấp tối đa khoảng 2 lần số giây bạn đặt (xếp + lấp kín). Trước bước lấp kín chạy không giới hạn.",
-      "Hết giờ hoặc bấm Dừng là thoát ngay giữa vòng lấp ô, giữ phần đã lấp. Thanh tiến độ ghi số món đã thêm khi đang lấp."
      ]
     }
    ]

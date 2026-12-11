@@ -5,14 +5,21 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.24.0",
+   "version": "4.24.1",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "411ba043e59c237c9499bcfb5c1f6455f480d943de64b349712dd17bcf6a63e1",
-   "size": 1028139,
+   "sha256": "34a32d4581c7a58811501cd336dbd4743b4e23c61a63cdf3ff6e4d7e255ea9b3",
+   "size": 1029496,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.24.1",
+     "d": "2026-12-11",
+     "notes": [
+      "Bản Mệnh Vô Hạn khai mã kiểm cho 5 hàm game nó thay: bản game mới sửa hàm nào thì game tự bỏ phần thay hàm đó (tính năng tạm dừng thay vì chạy sai) và báo trong nhật ký mod."
+     ]
+    },
     {
      "v": "4.24.0",
      "d": "2026-12-11",

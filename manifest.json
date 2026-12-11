@@ -150,14 +150,26 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.54.0",
+   "version": "8.55.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "a546164ef9b3489f2971402ba23814447515f03bd378a60bc4154f70994d65b7",
-   "size": 1316856,
+   "sha256": "77d161c38ccc9f9b28063eb15f46751f700b96a8a2acd28450f8d7f4e6634964",
+   "size": 1324199,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.55.0",
+     "d": "",
+     "notes": [
+      "Kinh mạch \"Dồn món chính\" nhận 1–4 món. Chọn món chính như trước, thêm tối đa 3 món nữa ở các ô bên dưới (bỏ trống = chỉ một món). Tool dồn hệ số cho cả nhóm thay vì dàn trải:",
+      "mỗi món một chỗ màu ô × huyệt tốt; chuỗi công pháp kinh lộ đi chung thân từ đan điền rồi tách nhánh tới từng món (pháp khí);",
+      "ô kề mỗi món lấp bằng mảnh sinh cho món đó; vẫn phải thắng trận mẫu;",
+      "chấm theo tổng uy chiêu của các món đã chọn: món mạnh nhất không bị kéo xuống để nâng món yếu; món nào không thông coi như 0.",
+      "Kết quả có bảng từng món (hệ số, uy, kinh lộ, số lượt hồi chiêu) và dòng sát thương mỗi lượt trong trận mẫu so với cách đang xếp. Trận mẫu dùng trận thật của game nên đã tính hồi chiêu và linh lực: dồn ít chiêu quá mà có lượt trống chiêu thì dòng này sẽ thấ…",
+      "Chế độ một món giữ nguyên, có thêm dòng sát thương mỗi lượt."
+     ]
+    },
     {
      "v": "8.54.0",
      "d": "",
@@ -182,18 +194,6 @@
       "Cách đổi kết quả khi chưa đủ: nâng tỉ lệ vượt số (đổi đồ có đột phá lên kinh mạch, đan, đốt thọ, linh mạch, trận, giảm tâm ma, bỏ điểm nghịch…), hoặc đổi số đã gieo bằng một lần thua thật — tool chỉ ra tới lần thứ mấy thì đủ và cái giá mỗi lần thua. Nguyên…",
       "Cảnh báo điểm nghịch / phản phệ trước khi xung kích: trừ bao nhiêu tỉ lệ, và khả năng thất bại nặng thêm một bậc.",
       "\"Tìm cách chắc thắng ở đây\" không ra cách nào thì cũng hiện bảng số đã gieo với tỉ lệ cao nhất tìm được."
-     ]
-    },
-    {
-     "v": "8.51.0",
-     "d": "",
-     "notes": [
-      "Kinh mạch: chế độ mới \"Dồn món chính\" (chọn trong danh sách phong cách). Chọn món chính (mặc định là món đang có uy chiêu cao nhất), tool dồn hệ số cho chiêu của món đó:",
-      "đặt món lên chỗ có màu ô × huyệt cao nhất;",
-      "xâu chuỗi công pháp hợp hệ (cùng họ hoặc sinh hệ món) từ đan điền tới món để đủ kinh lộ (pháp khí; thể chất Kiếm cốt trần 7);",
-      "lấp các ô kề bằng mảnh sinh cho món, đổi mảnh kề nếu có mảnh tốt hơn;",
-      "vẫn phải thắng trận mẫu: một trận thua tương đương mất khoảng 0,5 hệ số, nên tool không đổi thua trận lấy chút uy.",
-      "Kết quả có bảng Món chính: hệ số, màu ô, huyệt, sinh khắc, kinh lộ (ví dụ 7/7), uy chiêu — đang xếp so với bản mới."
      ]
     }
    ]

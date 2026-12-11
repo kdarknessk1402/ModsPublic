@@ -187,14 +187,21 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "1.8.0",
+   "version": "1.8.1",
    "file": "mods/vk_luyen_hu.zip",
-   "sha256": "1c6dc6f508945a135361a151d10f357bcc1b48cb60bc95144d7c86aedac3a494",
-   "size": 2868919,
+   "sha256": "6da86eff5b768180ac821851182999c39b24b74b838fa24bd47729dcf22d3233",
+   "size": 2966193,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.8.1",
+     "d": "2026-12-11",
+     "notes": [
+      "Ảnh riêng cho 4 món trước đây mượn ảnh của game: Thanh Minh Huyền Ngọc, Thôn Nhật Lang Cốt, Cửu Anh Giao Lân, Thanh Khâu Hồ Vĩ."
+     ]
+    },
     {
      "v": "1.8.0",
      "d": "2026-12-11",

@@ -194,14 +194,21 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "1.8.1",
+   "version": "1.9.0",
    "file": "mods/vk_luyen_hu.zip",
-   "sha256": "6da86eff5b768180ac821851182999c39b24b74b838fa24bd47729dcf22d3233",
-   "size": 2966193,
+   "sha256": "ef7ca4a0777dc33c1188d5782aefa83c82323b7f1bfefabe162ea018d4c1df4b",
+   "size": 3348076,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.9.0",
+     "d": "2026-12-11",
+     "notes": [
+      "Sáu thú cổ: từ Luyện Hư trở lên, ngoài hoang dã có thể gặp Liệt Thiên Bạch Kình Ưng (Kim), Vạn Cổ Thanh Mộc Giao (Mộc), Huyền Minh Thao Hải Quy (Thủy), Lưu Diễm Tất Phương Điểu (Hỏa), Trấn Sơn Hoang Cổ Tê (Thổ), Lôi Đình Quỳ Ngưu (Lôi). Trùm mạnh theo cảnh giới của ngươi; thắng được yêu đan, nguyên liệu hợp hệ, có khi thêm yêu tài. Có ảnh riêng."
+     ]
+    },
     {
      "v": "1.8.1",
      "d": "2026-12-11",
@@ -308,14 +315,22 @@
   {
    "id": "vk_dong_hoang",
    "name": "Vạn Kiếp Đông Hoang",
-   "version": "1.5.0",
+   "version": "1.6.0",
    "file": "mods/vk_dong_hoang.zip",
-   "sha256": "9636bc33c68f9c8e4b5ee1959f1bd50a66d7985c5de88b661d1d15871375855f",
-   "size": 8877181,
+   "sha256": "9398bd9fdad473285f41ebd64dd1a9a426dd9d8c3b8d0c76c5e41191aaee3478",
+   "size": 8944717,
    "rules": true,
    "desc": "Vẽ thêm đại lục Đông Hoang ngoài bờ đông bản đồ chính (qua bến đò): 5 vùng theo cảnh giới (Luyện Khí → Hóa Thần), 15 bãi săn, 5 boss vùng và 1 bá chủ Đông Hoang hồi sinh theo năm, cùng nguyên liệu, 5 bộ pháp khí và món Nghịch Thiê",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.6.0",
+     "d": "2026-12-11",
+     "notes": [
+      "Tứ Hải Du Thương: thương nhân đi khắp nơi, gặp ở thành, kinh đô, đường hoang dã từ Trúc Cơ (vài năm một lần), nán lại một năm. Bán nguyên liệu Đông Hoang / Hư Hải, linh dược và nguyên liệu cao hơn một bậc, thỉnh thoảng đan hiếm; thu yêu tài, đặc sản giá hơn chợ 30%.",
+      "Tín nhiệm tăng theo giao dịch: giảm giá tới 15%, hàng hiếm dễ gặp hơn, đặt trước được 1–3 món (giao ở lần gặp sau). Có chân dung riêng."
+     ]
+    },
     {
      "v": "1.5.0",
      "d": "2026-12-06",

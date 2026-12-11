@@ -5,14 +5,22 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.25.0",
+   "version": "4.26.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "9724046409d620a13738e20ceff7f98c9f3786caa1265af559b0edd6a0dd1e7a",
-   "size": 1022555,
+   "sha256": "82506d920ea16ad5a436ac07d09b98eb20dbca88cbd2bfae3251d9073f1acff9",
+   "size": 1027797,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.26.0",
+     "d": "2026-12-11",
+     "notes": [
+      "Hệ số huyệt và Vạn Pháp Đồng Nguyên móc kinh mạch bằng mod.patch có mã kiểm thay cho chen vào bộ nhớ đệm của game; kết quả như cũ.",
+      "Lỗi lúc chơi ghi đúng tên phần gây lỗi và số lần, hiện ở ô Tình trạng móc vào game."
+     ]
+    },
     {
      "v": "4.25.0",
      "d": "2026-12-11",
@@ -179,14 +187,21 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "1.7.5",
+   "version": "1.8.0",
    "file": "mods/vk_luyen_hu.zip",
-   "sha256": "2bed81b419ca2643a4929d66b05fb43cdf01f8acc35f1088d22bdd0b010d67d4",
-   "size": 2866341,
+   "sha256": "1c6dc6f508945a135361a151d10f357bcc1b48cb60bc95144d7c86aedac3a494",
+   "size": 2868919,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.8.0",
+     "d": "2026-12-11",
+     "notes": [
+      "Kiểm tương thích lúc vào game: đã có mod khác thêm cảnh giới sau Hóa Thần (vd Thiên Mệnh Nghịch Thiên) thì Luyện Hư không thêm cảnh giới / phẩm / quái / đan nữa và báo chọn một trong hai mod; cường hóa vẫn dùng được."
+     ]
+    },
     {
      "v": "1.7.5",
      "d": "2026-12-09",

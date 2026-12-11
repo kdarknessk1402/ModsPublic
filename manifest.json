@@ -194,14 +194,23 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "1.9.0",
+   "version": "2.0.0",
    "file": "mods/vk_luyen_hu.zip",
-   "sha256": "ef7ca4a0777dc33c1188d5782aefa83c82323b7f1bfefabe162ea018d4c1df4b",
-   "size": 3348076,
+   "sha256": "7e639f0c390a827aae003cb384c4f39b950219b8cbe195c6530af5718336dc5e",
+   "size": 3392365,
    "rules": true,
-   "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa.",
+   "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "2.0.0",
+     "d": "2026-12-11",
+     "notes": [
+      "Cảnh giới Độ Kiếp sau Đại Thừa: Độ Kiếp phẩm, đan, yêu đan, 9 nguyên liệu, 14 pháp khí / công pháp, 8 quái, thú cổ bản Độ Kiếp, Bát Cửu Lôi Kiếp.",
+      "Cửu Cửu Thiên Kiếp ở Độ Kiếp Đại viên mãn: ba đợt Lôi / Nghiệp Hỏa / Tâm Ma, có đồ chuẩn bị; qua thì +chỉ số, +6.000 năm thọ, Kiếp Thể (khí huyết +10%, uy lực +8%), vẫn chơi tiếp.",
+      "Thưởng linh thạch thú cổ tăng theo cảnh giới; sự kiện game nới tới Độ Kiếp."
+     ]
+    },
     {
      "v": "1.9.0",
      "d": "2026-12-11",
@@ -315,14 +324,21 @@
   {
    "id": "vk_dong_hoang",
    "name": "Vạn Kiếp Đông Hoang",
-   "version": "1.6.0",
+   "version": "1.6.1",
    "file": "mods/vk_dong_hoang.zip",
-   "sha256": "9398bd9fdad473285f41ebd64dd1a9a426dd9d8c3b8d0c76c5e41191aaee3478",
-   "size": 8944717,
+   "sha256": "abbe2673ee8d8f3ee39732de37fc004095dca36d186074903f1f1f032d129e64",
+   "size": 8944838,
    "rules": true,
    "desc": "Vẽ thêm đại lục Đông Hoang ngoài bờ đông bản đồ chính (qua bến đò): 5 vùng theo cảnh giới (Luyện Khí → Hóa Thần), 15 bãi săn, 5 boss vùng và 1 bá chủ Đông Hoang hồi sinh theo năm, cùng nguyên liệu, 5 bộ pháp khí và món Nghịch Thiê",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.6.1",
+     "d": "2026-12-11",
+     "notes": [
+      "Ghi đúng tên Độ Kiếp khi dùng cùng Vạn Kiếp Luyện Hư 2.0.0."
+     ]
+    },
     {
      "v": "1.6.0",
      "d": "2026-12-11",

@@ -5,14 +5,22 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.24.1",
+   "version": "4.25.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "34a32d4581c7a58811501cd336dbd4743b4e23c61a63cdf3ff6e4d7e255ea9b3",
-   "size": 1029496,
+   "sha256": "9724046409d620a13738e20ceff7f98c9f3786caa1265af559b0edd6a0dd1e7a",
+   "size": 1022555,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.25.0",
+     "d": "2026-12-11",
+     "notes": [
+      "Tổng quan có ô Tình trạng móc vào game (chỉ hiện khi có chuyện): tính năng tạm dừng vì bản game mới sửa hàm nó dùng, phần tạm tắt vì gặp lỗi.",
+      "Dọn 3 hàm cũ của Hỗn Độn Đạo Thai không còn dùng."
+     ]
+    },
     {
      "v": "4.24.1",
      "d": "2026-12-11",
@@ -120,14 +128,21 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.53.0",
+   "version": "8.54.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "af4184866c3c16a7e04f996bf91523f2959f6d96049e91802c1a7dd9a4eeee69",
-   "size": 1316417,
+   "sha256": "a546164ef9b3489f2971402ba23814447515f03bd378a60bc4154f70994d65b7",
+   "size": 1316856,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.54.0",
+     "d": "",
+     "notes": [
+      "Hàm lõi nào game không mở trong bộ lõi cho mod cũng được lấy từ bảng hàm của game (theo tên gốc). Không còn trường hợp phải \"lấy bù từ bản sao\", tool gần như không phụ thuộc vào cách viết code của từng bản game."
+     ]
+    },
     {
      "v": "8.53.0",
      "d": "",
@@ -157,18 +172,6 @@
       "lấp các ô kề bằng mảnh sinh cho món, đổi mảnh kề nếu có mảnh tốt hơn;",
       "vẫn phải thắng trận mẫu: một trận thua tương đương mất khoảng 0,5 hệ số, nên tool không đổi thua trận lấy chút uy.",
       "Kết quả có bảng Món chính: hệ số, màu ô, huyệt, sinh khắc, kinh lộ (ví dụ 7/7), uy chiêu — đang xếp so với bản mới."
-     ]
-    },
-    {
-     "v": "8.50.0",
-     "d": "",
-     "notes": [
-      "Bán ngay từ Dọn kho (tab Kiếm linh thạch): lọc xong, bấm \"Giữ\" các món muốn giữ, rồi đứng trong tiệm / chợ (màn mua bán đang mở) là có nút Bán ngay bán cả danh sách còn lại.",
-      "Dùng đúng \"Bán nhanh\" của game, giá của tiệm đang đứng. Ở bảo khố tông môn thì thành Nộp lấy cống hiến (có trần mỗi năm như game).",
-      "Món đã tick \"Giữ\", mọi món ở phần \"Giữ lại\" (lộ trình, bộ kinh mạch, đồ đang đeo, danh sách cần săn…) không bị bán; món cần săn có số lượng thì chỉ bán phần dư.",
-      "Trước khi bán hiện tổng số món, số linh thạch và hỏi xác nhận; món tiệm không thu hoặc đã khóa được ghi rõ và để lại.",
-      "Số thực nhận có thể lệch chút so với số xem trước vì giá tiệm tụt dần khi bán nhiều (giống Bán nhanh của game).",
-      "Tool xem trước bằng chính hàm của game; nếu game định bán khác danh sách (túi vừa đổi) thì không bán."
      ]
     }
    ]

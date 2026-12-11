@@ -5,14 +5,21 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.26.0",
+   "version": "4.27.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "82506d920ea16ad5a436ac07d09b98eb20dbca88cbd2bfae3251d9073f1acff9",
-   "size": 1027797,
+   "sha256": "6e304e89a2befcb484c9c71eac9647f9e77cdec87e7548f526737509d0e8a0ae",
+   "size": 1118962,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.27.0",
+     "d": "2026-12-11",
+     "notes": [
+      "Mục mới Nhân duyên: Nguyệt Lão Xích Thằng (kết đạo lữ với bằng hữu / tri kỷ không cần chờ hảo cảm, vẫn giữ lệ giới tính, tuổi, giới luật…), Trảm Tình Ngọc Tiễn (chia tay đạo lữ êm thấm, về làm bằng hữu), Bách Tử Tục Hương Đan (lần cầu tự kế tiếp dễ có con hơn, tối đa 90%). Mua bằng linh thạch, có ảnh riêng."
+     ]
+    },
     {
      "v": "4.26.0",
      "d": "2026-12-11",

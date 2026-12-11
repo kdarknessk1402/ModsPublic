@@ -5,14 +5,21 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.27.0",
+   "version": "4.27.1",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "6e304e89a2befcb484c9c71eac9647f9e77cdec87e7548f526737509d0e8a0ae",
-   "size": 1118962,
+   "sha256": "c0d9d8e44c035f45d246681e1fc85ead9f2b26bf710f5f560e59146f799e00d5",
+   "size": 1161763,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.27.1",
+     "d": "2026-12-11",
+     "notes": [
+      "Ảnh ba món nhân duyên phóng to cho vừa ô túi đồ."
+     ]
+    },
     {
      "v": "4.27.0",
      "d": "2026-12-11",
@@ -194,14 +201,22 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "2.0.0",
+   "version": "2.0.1",
    "file": "mods/vk_luyen_hu.zip",
-   "sha256": "7e639f0c390a827aae003cb384c4f39b950219b8cbe195c6530af5718336dc5e",
-   "size": 3392365,
+   "sha256": "24d8a543db8cf0d274ef79a6db6d6c2bcbe76771d9019ae65f210c8b284c5187",
+   "size": 5772959,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "2.0.1",
+     "d": "2026-12-11",
+     "notes": [
+      "Ảnh riêng cho toàn bộ phần Độ Kiếp: 29 món, 8 quái, Bát Cửu Lôi Kiếp, ba đợt Cửu Cửu Thiên Kiếp.",
+      "Ảnh đồ được phóng to cho vừa ô túi đồ."
+     ]
+    },
     {
      "v": "2.0.0",
      "d": "2026-12-11",

@@ -1,6 +1,6 @@
 {
  "name": "Vạn Kiếp Mods",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "mods": [
   {
    "id": "hon_don_dao_thai",
@@ -339,14 +339,22 @@
   {
    "id": "vk_dong_hoang",
    "name": "Vạn Kiếp Đông Hoang",
-   "version": "1.6.1",
+   "version": "1.6.2",
    "file": "mods/vk_dong_hoang.zip",
-   "sha256": "abbe2673ee8d8f3ee39732de37fc004095dca36d186074903f1f1f032d129e64",
-   "size": 8944838,
+   "sha256": "ef0bb7a3c4e6f289369257761215d16f5c95078ba993d8791ea4b6fa678538c5",
+   "size": 8949643,
    "rules": true,
    "desc": "Vẽ thêm đại lục Đông Hoang ngoài bờ đông bản đồ chính (qua bến đò): 5 vùng theo cảnh giới (Luyện Khí → Hóa Thần), 15 bãi săn, 5 boss vùng và 1 bá chủ Đông Hoang hồi sinh theo năm, cùng nguyên liệu, 5 bộ pháp khí và món Nghịch Thiê",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.6.2",
+     "d": "2026-12-12",
+     "notes": [
+      "Tứ Hải Du Thương hiện ảnh từng món và tác dụng ngay dưới tên (đan: hiệu quả khi dùng; linh dược / nguyên liệu / yêu tài: luyện ra gì, cho linh thú ăn được không), ở cả hàng bán, thu mua và đặt hàng.",
+      "Gõ tên món trong ô đặt hàng không còn kích hoạt phím tắt của game."
+     ]
+    },
     {
      "v": "1.6.1",
      "d": "2026-12-11",

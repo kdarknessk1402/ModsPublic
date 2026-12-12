@@ -150,14 +150,26 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.55.0",
+   "version": "8.57.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "77d161c38ccc9f9b28063eb15f46751f700b96a8a2acd28450f8d7f4e6634964",
-   "size": 1324199,
+   "sha256": "246389624747aed43ec027855b80de6d9e87641ecbeaa766ff271b438a288207",
+   "size": 1334510,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.57.0",
+     "d": "",
+     "notes": [
+      "\"Dồn món chính\" có ô chọn món ở Lộ trình và Tối ưu 3 bộ. Trước đây chỉ tab Kinh mạch (1 bộ) có ô Món chính; Lộ trình và Tối ưu 3 bộ chọn kiểu này mà không có món để dồn nên chỉ tính kiểu thắng trận là được.",
+      "Lộ trình 1 bộ: thêm kiểu \"Dồn món chính\" và ô chọn 1 món chính (★) + tối đa 3 món phụ, gõ tên để tìm. Chọn được cả món chưa có (lộ trình là kế hoạch kiếm đồ); món chính tự vào danh sách món cần kiếm.",
+      "Lộ trình 3 bộ và tab Tối ưu 3 bộ: bộ nào chọn \"Dồn món chính\" thì có ô Món chính riêng cho bộ đó (tab Tối ưu 3 bộ chỉ dùng món đang có).",
+      "Cảnh giới chưa dùng được món chính: chặng đó dồn cho món chính còn lại, hoặc tính như Sát thương nếu chưa dùng được món nào; chặng có ghi chú ★.",
+      "Chưa chọn món mà vẫn để \"Dồn món chính\" thì hiện cảnh báo đỏ.",
+      "Đồ trong game lọc theo nhãn (Bộ lọc → Nhãn): kiếm, thể tu, phật, ma, quỷ, độc cổ, ngự linh, dị bảo, thần thú, dị thú, cá hiếm, chỉ có trong bí cảnh… kèm số món mỗi nhãn."
+     ]
+    },
     {
      "v": "8.55.0",
      "d": "",
@@ -183,17 +195,6 @@
      "notes": [
       "Không còn dựng bản sao game. Các hàm game không mở trong lõi cho mod (đấu giá, độ ngập chợ, kết quả đột phá, ước lượng trận, trận trong Vực, ảnh công pháp) nay tool đọc thẳng từ bảng hàm game mở cho mod (theo tên gốc của hàm, không đổi giữa các bản game). M…",
       "Linh điền hiện lại: game đổi cách tính thời gian cây chín nên từ bản game 06/12 thẻ Linh điền (tốc độ chín, nên gieo gì) bị ẩn. Nay tính theo công thức mới của game."
-     ]
-    },
-    {
-     "v": "8.52.0",
-     "d": "",
-     "notes": [
-      "Đột phá & thọ: hiện \"số đã gieo\" phải vượt. Bấm Chạy thử là thấy: \"Số đã gieo cho lần xung kích này: 91,2% — tỉ lệ phải trên 91,2%, đang 84% → thiếu 7,2%\". Load lại save không đổi số này (vì vậy có lúc 84% mà thử mãi vẫn trượt).",
-      "Bảng các lần sau nếu thất bại: số cần vượt, tỉ lệ khi đó (đã trừ đạo cơ chấn tổn), thất bại sẽ nặng tới đâu (tu vi hao / tụt tầng + thương / tẩu hỏa / chết), có dính phản phệ không.",
-      "Cách đổi kết quả khi chưa đủ: nâng tỉ lệ vượt số (đổi đồ có đột phá lên kinh mạch, đan, đốt thọ, linh mạch, trận, giảm tâm ma, bỏ điểm nghịch…), hoặc đổi số đã gieo bằng một lần thua thật — tool chỉ ra tới lần thứ mấy thì đủ và cái giá mỗi lần thua. Nguyên…",
-      "Cảnh báo điểm nghịch / phản phệ trước khi xung kích: trừ bao nhiêu tỉ lệ, và khả năng thất bại nặng thêm một bậc.",
-      "\"Tìm cách chắc thắng ở đây\" không ra cách nào thì cũng hiện bảng số đã gieo với tỉ lệ cao nhất tìm được."
      ]
     }
    ]

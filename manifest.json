@@ -221,14 +221,21 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "2.0.2",
+   "version": "2.1.0",
    "file": "mods/vk_luyen_hu.zip",
-   "sha256": "a31ce70e3a767a59ef18a458b18a381eaa6b7249daa76eb20415e0fa8eb50917",
-   "size": 5774942,
+   "sha256": "42b7d19807cb26e9df9523f76bde70992e15d47950c345357453b9275dc8fb83",
+   "size": 5775881,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "2.1.0",
+     "d": "2026-12-12",
+     "notes": [
+      "Giữ độ khó theo game 0.3.3 và chỉnh 5 quái lệch yếu hẳn so với quái cùng cảnh giới: Hư Không Lang, Thôn Nhật Thiên Lang, Lôi Kiếp Hợp Thể (thiên kiếp lên Hợp Thể), Vạn Ma Đạo Tôn, Huyết Kiếp Ma Quân."
+     ]
+    },
     {
      "v": "2.0.2",
      "d": "2026-12-12",
@@ -368,14 +375,21 @@
   {
    "id": "vk_dong_hoang",
    "name": "Vạn Kiếp Đông Hoang",
-   "version": "1.7.0",
+   "version": "1.7.1",
    "file": "mods/vk_dong_hoang.zip",
-   "sha256": "188f7a425f7cde88b2dcad797cd1541d22bd2c4b9770898ded820b3f3e45cb89",
-   "size": 8951071,
+   "sha256": "9496cb9f1d1379df616f62025db2886a5d7d3dcb861c2ba6d67955c07a9e95c9",
+   "size": 8952270,
    "rules": true,
    "desc": "Vẽ thêm đại lục Đông Hoang ngoài bờ đông bản đồ chính (qua bến đò): 5 vùng theo cảnh giới (Luyện Khí → Hóa Thần), 15 bãi săn, 5 boss vùng và 1 bá chủ Đông Hoang hồi sinh theo năm, cùng nguyên liệu, 5 bộ pháp khí và món Nghịch Thiê",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.7.1",
+     "d": "2026-12-12",
+     "notes": [
+      "Giữ độ khó theo game 0.3.3: nhẹ bớt Hàn Uyên Tuyết Lang và Cổ Vực Huyết Bằng (mạnh hơn mọi tinh anh cùng cấp của game); tăng sức Hư Vụ Giao, Lôi Vân Báo, Khu Hải Kình (yếu hẳn so với đồng cấp trên 0.3.3)."
+     ]
+    },
     {
      "v": "1.7.0",
      "d": "2026-12-12",

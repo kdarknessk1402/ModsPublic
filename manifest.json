@@ -165,14 +165,26 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.58.1",
+   "version": "8.59.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "5f673e1fbfe5d24854b66e643878bcac53cf47418926fae36053098d7be9e0d1",
-   "size": 1344231,
+   "sha256": "7ea9abc7b08acd73ac85e5225c47736eb38afceef807b69c268a7cdea23bafc1",
+   "size": 1377392,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.59.0",
+     "d": "",
+     "notes": [
+      "Tab Dị hỏa (nhóm Tu luyện):",
+      "Lửa đang luyện: bậc / trần bậc, kinh nghiệm còn thiếu, độ hợp linh căn và uy cộng cho chiêu cùng hệ, kiểu lửa, hỏa độc đang trừ bao nhiêu tỉ lệ đột phá.",
+      "Món nào trong túi cho lửa ăn được, mỗi món bao nhiêu kinh nghiệm, có đủ lên trần không.",
+      "Mỗi ngọn lửa trong túi: uy ở bậc 1 và ở trần với linh căn của bạn; hỏa linh mạnh cỡ nào; thua thì phản phệ ra sao, tỉ lệ chết; đan hỗ trợ đang có.",
+      "Nút Đánh thử với hỏa linh (và khi uống đan) trước khi luyện hóa. Đã có lửa nhập thân thì hiện tỉ lệ thôn phệ và hỏa độc.",
+      "Tab Ý cảnh (nhóm Tu luyện):"
+     ]
+    },
     {
      "v": "8.58.1",
      "d": "",
@@ -205,18 +217,6 @@
       "Cảnh giới chưa dùng được món chính: chặng đó dồn cho món chính còn lại, hoặc tính như Sát thương nếu chưa dùng được món nào; chặng có ghi chú ★.",
       "Chưa chọn món mà vẫn để \"Dồn món chính\" thì hiện cảnh báo đỏ.",
       "Đồ trong game lọc theo nhãn (Bộ lọc → Nhãn): kiếm, thể tu, phật, ma, quỷ, độc cổ, ngự linh, dị bảo, thần thú, dị thú, cá hiếm, chỉ có trong bí cảnh… kèm số món mỗi nhãn."
-     ]
-    },
-    {
-     "v": "8.55.0",
-     "d": "",
-     "notes": [
-      "Kinh mạch \"Dồn món chính\" nhận 1–4 món. Chọn món chính như trước, thêm tối đa 3 món nữa ở các ô bên dưới (bỏ trống = chỉ một món). Tool dồn hệ số cho cả nhóm thay vì dàn trải:",
-      "mỗi món một chỗ màu ô × huyệt tốt; chuỗi công pháp kinh lộ đi chung thân từ đan điền rồi tách nhánh tới từng món (pháp khí);",
-      "ô kề mỗi món lấp bằng mảnh sinh cho món đó; vẫn phải thắng trận mẫu;",
-      "chấm theo tổng uy chiêu của các món đã chọn: món mạnh nhất không bị kéo xuống để nâng món yếu; món nào không thông coi như 0.",
-      "Kết quả có bảng từng món (hệ số, uy, kinh lộ, số lượt hồi chiêu) và dòng sát thương mỗi lượt trong trận mẫu so với cách đang xếp. Trận mẫu dùng trận thật của game nên đã tính hồi chiêu và linh lực: dồn ít chiêu quá mà có lượt trống chiêu thì dòng này sẽ thấ…",
-      "Chế độ một món giữ nguyên, có thêm dòng sát thương mỗi lượt."
      ]
     }
    ]

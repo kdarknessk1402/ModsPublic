@@ -458,6 +458,26 @@
    ]
   },
   {
+   "id": "thau_nhan",
+   "name": "Thấu Nhân",
+   "version": "1.0.0",
+   "file": "mods/thau_nhan.zip",
+   "sha256": "fbbc885ad8d552bc458d652be702d2c83cef8a0556e6c6eed09a8b20702268dc",
+   "size": 10999,
+   "rules": false,
+   "desc": "Bấm vào một người (thẻ Người ở đây, thẻ Nhân mạch) là thấy đủ thông tin người đó, không cần quen biết: cảnh giới thật, tuổi thật, thọ nguyên (thọ gốc, đan thọ, còn bao nhiêu năm / bao nhiêu phần trăm, cảnh báo khi sắp hết thọ), că",
+   "author": "Tác giả: Kdarknessk",
+   "changes": [
+    {
+     "v": "1.0.0",
+     "d": "2026-12-12",
+     "notes": [
+      "Bản đầu: bấm vào một người là thấy cảnh giới thật, tuổi thật, thọ nguyên còn lại (cảnh báo khi dưới 40%, tránh kết đạo lữ), căn cốt, tâm tính, quà ưa thích, tiểu sử đầy đủ — không cần quen biết."
+     ]
+    }
+   ]
+  },
+  {
    "id": "chan_dung_rieng",
    "name": "Chân Dung Riêng",
    "version": "1.0.0",

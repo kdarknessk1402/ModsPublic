@@ -23,6 +23,7 @@ Có bản mới thì Hub báo khi vào game; mở bảng Hub để xem nội dun
 | Vạn Kiếp Đông Hoang | 1.7.0 | Kdarknessk | có |
 | Vạn Kiếp Luyện Ngục | 1.0.1 | Kdarknessk | có |
 | Soi Đệ | 1.0.0 | Kdarknessk, Vĩnh Sinh Giả | không |
+| Thấu Nhân | 1.0.0 | Kdarknessk | không |
 | Chân Dung Riêng | 1.0.0 | Kdarknessk, Vĩnh Sinh Giả | không |
 | Nhẫn Trữ Vật Vạn Ô | 1.1.1 | Kdarknessk, Vĩnh Sinh Giả | có |
 | VK Mod Gọn | 1.0.1 | Kdarknessk | không |

@@ -165,14 +165,24 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.58.0",
+   "version": "8.58.1",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "6c9adc8f9b4807c96cd18dda46ffb0ba57f331d9bf7a5c974bcb7bf7bb8ddc06",
-   "size": 1340213,
+   "sha256": "5f673e1fbfe5d24854b66e643878bcac53cf47418926fae36053098d7be9e0d1",
+   "size": 1344231,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.58.1",
+     "d": "",
+     "notes": [
+      "Sửa \"Chợ quanh đây\" báo sai món bán kèm. Ví dụ Toái Bích Đan ở Phường thị tu sĩ: Trợ lý báo cả 8 Phường thị \"đang bày\", tới nơi thì không thấy. Món kiểu này (lựa chọn \"Mua …\" cố định của tiệm) chỉ được game bày khi đủ hai điều kiện, và Trợ lý giờ kiểm cả ha…",
+      "Ngươi đạt điều kiện của món, ví dụ Toái Bích Đan cần từ Kết Đan. Có hàng mà chưa đạt thì vẫn hiện, kèm dòng đỏ \"Cần: … (chưa đạt nên vào tiệm không thấy món)\".",
+      "Năm ngươi tới nơi có hàng. Mỗi năm game tung riêng cho từng nơi, ví dụ Toái Bích Đan 20% mỗi năm. Năm tới nơi không có hàng thì món chuyển xuống \"Tiệm cố định có thể bày\", ghi các năm sau có hàng.",
+      "Áp cho cả \"Tìm nguồn\" lẫn bảng giá các chợ gần. Phường thị có khoảng 40 món kiểu này: Trúc Cơ Đan, Kết Kim Đan, Phá Chướng Đan, Bổ Khuyết Đan, Thông Mạch Đan, Thanh Bằng Sí, các đan lô / khí đỉnh…"
+     ]
+    },
     {
      "v": "8.58.0",
      "d": "",
@@ -207,13 +217,6 @@
       "chấm theo tổng uy chiêu của các món đã chọn: món mạnh nhất không bị kéo xuống để nâng món yếu; món nào không thông coi như 0.",
       "Kết quả có bảng từng món (hệ số, uy, kinh lộ, số lượt hồi chiêu) và dòng sát thương mỗi lượt trong trận mẫu so với cách đang xếp. Trận mẫu dùng trận thật của game nên đã tính hồi chiêu và linh lực: dồn ít chiêu quá mà có lượt trống chiêu thì dòng này sẽ thấ…",
       "Chế độ một món giữ nguyên, có thêm dòng sát thương mỗi lượt."
-     ]
-    },
-    {
-     "v": "8.54.0",
-     "d": "",
-     "notes": [
-      "Hàm lõi nào game không mở trong bộ lõi cho mod cũng được lấy từ bảng hàm của game (theo tên gốc). Không còn trường hợp phải \"lấy bù từ bản sao\", tool gần như không phụ thuộc vào cách viết code của từng bản game."
      ]
     }
    ]

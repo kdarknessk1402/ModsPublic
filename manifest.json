@@ -165,14 +165,24 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.59.0",
+   "version": "8.60.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "7ea9abc7b08acd73ac85e5225c47736eb38afceef807b69c268a7cdea23bafc1",
-   "size": 1377392,
+   "sha256": "8c75d0a25bf569962146b8096ce5dd5bf57d0b28185a087de70ac04a421596c1",
+   "size": 1382303,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.60.0",
+     "d": "",
+     "notes": [
+      "Trận / Săn yêu: cho biết trước đối thủ là trùm (👑, 4 bước mỗi lượt), tên hiệu, kiểu đánh của đầu lĩnh (bùng nổ, liên chiêu, khống chế, thành lũy, bền bỉ, độc hại), bản mệnh, dị hỏa, đặc tính và số món game dựng cho địch lúc vào trận. Chọn quái thì bậc (thườ…",
+      "Tư vấn build: thêm hướng Nho tu và Ma tu · huyết; đánh giá thể chất thêm giảm ngự lực (thú, trùng), thể chất theo hệ (chỉ hay ra khi hệ chính khớp), nét trong trận.",
+      "Đột phá: có dòng hỏa độc thì gợi ý cách tán hỏa độc.",
+      "Lộ trình đã tính theo đồ rơi giảm của 0.3.3 (lấy thẳng từ game)."
+     ]
+    },
     {
      "v": "8.59.0",
      "d": "",
@@ -205,18 +215,6 @@
       "Bị động Pháp lực và uy chiêu vũ khí.",
       "Bị động phái (uy phù, phí phù, trận lực, huyết năng).",
       "Kiểu dị hỏa, kèm nhắc phải luyện hóa mới dùng được."
-     ]
-    },
-    {
-     "v": "8.57.0",
-     "d": "",
-     "notes": [
-      "\"Dồn món chính\" có ô chọn món ở Lộ trình và Tối ưu 3 bộ. Trước đây chỉ tab Kinh mạch (1 bộ) có ô Món chính; Lộ trình và Tối ưu 3 bộ chọn kiểu này mà không có món để dồn nên chỉ tính kiểu thắng trận là được.",
-      "Lộ trình 1 bộ: thêm kiểu \"Dồn món chính\" và ô chọn 1 món chính (★) + tối đa 3 món phụ, gõ tên để tìm. Chọn được cả món chưa có (lộ trình là kế hoạch kiếm đồ); món chính tự vào danh sách món cần kiếm.",
-      "Lộ trình 3 bộ và tab Tối ưu 3 bộ: bộ nào chọn \"Dồn món chính\" thì có ô Món chính riêng cho bộ đó (tab Tối ưu 3 bộ chỉ dùng món đang có).",
-      "Cảnh giới chưa dùng được món chính: chặng đó dồn cho món chính còn lại, hoặc tính như Sát thương nếu chưa dùng được món nào; chặng có ghi chú ★.",
-      "Chưa chọn món mà vẫn để \"Dồn món chính\" thì hiện cảnh báo đỏ.",
-      "Đồ trong game lọc theo nhãn (Bộ lọc → Nhãn): kiếm, thể tu, phật, ma, quỷ, độc cổ, ngự linh, dị bảo, thần thú, dị thú, cá hiếm, chỉ có trong bí cảnh… kèm số món mỗi nhãn."
      ]
     }
    ]

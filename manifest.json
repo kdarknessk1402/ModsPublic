@@ -339,14 +339,22 @@
   {
    "id": "vk_dong_hoang",
    "name": "Vạn Kiếp Đông Hoang",
-   "version": "1.6.2",
+   "version": "1.7.0",
    "file": "mods/vk_dong_hoang.zip",
-   "sha256": "ef0bb7a3c4e6f289369257761215d16f5c95078ba993d8791ea4b6fa678538c5",
-   "size": 8949643,
+   "sha256": "188f7a425f7cde88b2dcad797cd1541d22bd2c4b9770898ded820b3f3e45cb89",
+   "size": 8951071,
    "rules": true,
    "desc": "Vẽ thêm đại lục Đông Hoang ngoài bờ đông bản đồ chính (qua bến đò): 5 vùng theo cảnh giới (Luyện Khí → Hóa Thần), 15 bãi săn, 5 boss vùng và 1 bá chủ Đông Hoang hồi sinh theo năm, cùng nguyên liệu, 5 bộ pháp khí và món Nghịch Thiê",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.7.0",
+     "d": "2026-12-12",
+     "notes": [
+      "Tứ Hải Du Thương nhận đặt hàng siêu hiếm: linh dược, nguyên liệu, yêu tài vốn chỉ có ở bí cảnh, dị thú, thần thú, cá hiếm (đánh dấu ✦ Siêu hiếm), vẫn giá ×1,6, tới cao hơn cảnh giới một bậc. Gõ \"sieu hiem\" trong ô đặt hàng để xem hết.",
+      "Yêu tài không ghi cảnh giới tính theo phẩm như game."
+     ]
+    },
     {
      "v": "1.6.2",
      "d": "2026-12-12",

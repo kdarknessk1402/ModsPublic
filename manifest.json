@@ -5,14 +5,21 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.27.1",
+   "version": "4.29.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "c0d9d8e44c035f45d246681e1fc85ead9f2b26bf710f5f560e59146f799e00d5",
-   "size": 1161763,
+   "sha256": "f7fe545ea2b8a52ae6b05eb9b6df4644b1d0b764c16dd8be1930684ca4ef8c82",
+   "size": 1168439,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.29.0",
+     "d": "2026-12-12",
+     "notes": [
+      "Ba số gieo của lần đột phá tới (trang Trùng kết & đột phá): số thành công (so với tỉ lệ hiện tại), số phẩm kèm bảng 12 tháng tới để chọn tháng lên bậc, số khi thất bại (nhẹ / bị thương / tẩu hỏa / chết). Chỉ đọc, không ghi save."
+     ]
+    },
     {
      "v": "4.27.1",
      "d": "2026-12-11",

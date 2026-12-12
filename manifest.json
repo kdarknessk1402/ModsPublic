@@ -201,14 +201,23 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "2.0.1",
+   "version": "2.0.2",
    "file": "mods/vk_luyen_hu.zip",
-   "sha256": "24d8a543db8cf0d274ef79a6db6d6c2bcbe76771d9019ae65f210c8b284c5187",
-   "size": 5772959,
+   "sha256": "a31ce70e3a767a59ef18a458b18a381eaa6b7249daa76eb20415e0fa8eb50917",
+   "size": 5774942,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "2.0.2",
+     "d": "2026-12-12",
+     "notes": [
+      "Sửa lỗi \"playerSheet.guard phải ≤ 0.6\" làm game tạm tắt Luyện Hư khi cường hóa Hộ thể đẩy tổng hộ thể quá 60%: nay kẹp về 60% (trong trận game vốn chỉ tính tới 60%).",
+      "Lò cường hóa báo khi hộ thể đã chạm trần 60%.",
+      "Năm món chuẩn bị Độ Kiếp mang phẩm khớp giá, hết cảnh báo giá lệch khung."
+     ]
+    },
     {
      "v": "2.0.1",
      "d": "2026-12-11",

@@ -26,7 +26,7 @@ Có bản mới thì Hub báo khi vào game; mở bảng Hub để xem nội dun
 | Thấu Nhân | 1.0.0 | Kdarknessk | không |
 | Chân Dung Riêng | 1.0.0 | Kdarknessk, Vĩnh Sinh Giả | không |
 | Nhẫn Trữ Vật Vạn Ô | 1.1.1 | Kdarknessk, Vĩnh Sinh Giả | có |
-| VK Mod Gọn | 1.0.1 | Kdarknessk | không |
+| VK Mod Gọn | 1.0.2 | Kdarknessk | không |
 | Tự Trồng Trọt — Trận Bàn Dục Linh | 0.4.1 | RienTheCat | có |
 | Vạn Kiếp Tỉ Lệ Đột Phá | 1.0.0 | Kdarknessk | không |
 

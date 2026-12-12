@@ -571,14 +571,21 @@
   {
    "id": "vk_mod_gon",
    "name": "VK Mod Gọn",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "file": "mods/vk_mod_gon.zip",
-   "sha256": "4848760eebc72c191223f607be97aca20f9e38af59b00ec23f4a98f94f5773e5",
-   "size": 23522,
+   "sha256": "53df1b5a13c207c577457ad15c187f85e5df93d86423b3f4d9499563715931fd",
+   "size": 24786,
    "rules": false,
    "desc": "Bản nhẹ cho máy yếu, chỉ có 3 việc: đổi linh căn, đổi thể chất (chọn tay hoặc gieo ngẫu nhiên như lúc vào kiếp) và thêm vật phẩm vào túi. Mở ở bảng \"VK Mod Gọn\". Không chạy ngầm, không vẽ thêm gì lên bản đồ. Tác giả: Kdarknessk.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.0.2",
+     "d": "",
+     "notes": [
+      "Tương thích game 0.3.3: Gieo thể chất theo đúng cách game mới gieo lúc vào kiếp. Tỉ lệ ra thể chất tính theo hệ chính của linh căn (gieo cả linh căn lẫn thể chất thì lấy linh căn vừa gieo). Thể chất đã cấm ở Thiên mệnh luân hồi không ra, trừ chế độ Khắc ngh…"
+     ]
+    },
     {
      "v": "1.0.1",
      "d": "",

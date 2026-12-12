@@ -5,14 +5,22 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.29.0",
+   "version": "4.29.1",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "f7fe545ea2b8a52ae6b05eb9b6df4644b1d0b764c16dd8be1930684ca4ef8c82",
-   "size": 1168439,
+   "sha256": "3b0ec68f21270a93885becc76a963cf870ccae10018eccb637ee04316f457b89",
+   "size": 1170409,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.29.1",
+     "d": "2026-12-12",
+     "notes": [
+      "Tương thích game 0.3.3: cập nhật mã kiểm hàm kinh mạch, hệ số huyệt tự chỉnh và Vạn Pháp Đồng Nguyên chạy lại (trên 0.3.3 chúng tự tạm dừng).",
+      "Thêm vật phẩm: danh sách có dị hỏa thì nhắc phải luyện hóa (đánh hỏa linh) mới dùng được."
+     ]
+    },
     {
      "v": "4.29.0",
      "d": "2026-12-12",
@@ -157,14 +165,26 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.57.0",
+   "version": "8.58.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "246389624747aed43ec027855b80de6d9e87641ecbeaa766ff271b438a288207",
-   "size": 1334510,
+   "sha256": "6c9adc8f9b4807c96cd18dda46ffb0ba57f331d9bf7a5c974bcb7bf7bb8ddc06",
+   "size": 1340213,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.58.0",
+     "d": "",
+     "notes": [
+      "Thẻ món hiện các thuộc tính mới của 0.3.3, dùng chữ mô tả của chính game:",
+      "Vũ khí (Kiếm / Đao / Trọng binh / Ám khí) và đặc tính của loại đó (Kiếm thế, uy theo máu mất, phá thuẫn…).",
+      "Nét đặc tính: hiệu ứng tự kích trong trận khi món nằm trên lưới, ví dụ \"Dẫn bạo nổ xong: +1 Kiếm thế\".",
+      "Bị động Pháp lực và uy chiêu vũ khí.",
+      "Bị động phái (uy phù, phí phù, trận lực, huyết năng).",
+      "Kiểu dị hỏa, kèm nhắc phải luyện hóa mới dùng được."
+     ]
+    },
     {
      "v": "8.57.0",
      "d": "",
@@ -194,14 +214,6 @@
      "d": "",
      "notes": [
       "Hàm lõi nào game không mở trong bộ lõi cho mod cũng được lấy từ bảng hàm của game (theo tên gốc). Không còn trường hợp phải \"lấy bù từ bản sao\", tool gần như không phụ thuộc vào cách viết code của từng bản game."
-     ]
-    },
-    {
-     "v": "8.53.0",
-     "d": "",
-     "notes": [
-      "Không còn dựng bản sao game. Các hàm game không mở trong lõi cho mod (đấu giá, độ ngập chợ, kết quả đột phá, ước lượng trận, trận trong Vực, ảnh công pháp) nay tool đọc thẳng từ bảng hàm game mở cho mod (theo tên gốc của hàm, không đổi giữa các bản game). M…",
-      "Linh điền hiện lại: game đổi cách tính thời gian cây chín nên từ bản game 06/12 thẻ Linh điền (tốc độ chín, nên gieo gì) bị ẩn. Nay tính theo công thức mới của game."
      ]
     }
    ]

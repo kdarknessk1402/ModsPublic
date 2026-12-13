@@ -21,7 +21,7 @@ Có bản mới thì Hub báo khi vào game; mở bảng Hub để xem nội dun
 | Trợ lý Vạn Kiếp | 8.63.0 | Kdarknessk | không |
 | Vạn Kiếp Luyện Hư | 2.6.1 | Kdarknessk | có |
 | Vạn Kiếp Đông Hoang | 2.2.2 | Kdarknessk | có |
-| Vạn Kiếp Luyện Ngục | 1.0.1 | Kdarknessk | có |
+| Vạn Kiếp Luyện Ngục | 1.0.2 | Kdarknessk | có |
 | Make Phaptu Great Again | 1.0.0 | Kdarknessk | có |
 | Vạn Kiếp Dị Hỏa | 1.0.0 | Kdarknessk | có |
 | Vạn Kiếp Điểm Luân Hồi | 1.0.0 | Kdarknessk | có |

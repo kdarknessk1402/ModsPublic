@@ -480,14 +480,21 @@
   {
    "id": "van_kiep_luyen_nguc",
    "name": "Vạn Kiếp Luyện Ngục",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "file": "mods/van_kiep_luyen_nguc.zip",
-   "sha256": "fc186a6b599a998aaafd6b1f399614b631a037704b1157b98ecd1052222bf2ad",
-   "size": 46238,
+   "sha256": "baefe020387cd5b318365355be5caad3c232ef4fb85b7b993232bf459ad5444a",
+   "size": 47223,
    "rules": true,
    "desc": "Tăng độ khó và chiều sâu cho quái (trí khôn, đồ, tinh anh biến dị mang đặc tính của game) và Lò luyện boss tự thiết kế, đánh thật có thưởng. Mặc định tắt. Là mod đổi luật nên Tỉ thí tạm khoá khi bật.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.0.2",
+     "d": "2026-12-13",
+     "notes": [
+      "Sửa lỗi game tắt mod giữa chừng (\"Mod Vạn Kiếp Luyện Ngục gặp lỗi, đã tạm tắt\") khi gặp NPC tu sĩ có hộ thể vượt 60% (thể chất nâng trần hộ thể như Huyền Vũ thể). Mod nay chỉ trả phần chỉ số mình đổi."
+     ]
+    },
     {
      "v": "1.0.1",
      "d": "",

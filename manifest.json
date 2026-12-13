@@ -165,14 +165,21 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.61.1",
+   "version": "8.62.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "54bccebc116a7383ad9e9cc7e68a4bae394d1ff900bb9a5c4b29b19a3f9de960",
-   "size": 1389536,
+   "sha256": "c0905f9895d0549c7c8e0cab16d3b96088647f6643c2041b1184f2a96262ac7b",
+   "size": 1401675,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.62.0",
+     "d": "",
+     "notes": [
+      "Tab mới Wiki mod (nhóm Bản đồ): mỗi mod nội dung đang cài một mục. Sổ tay do mod tự khai (Vạn Kiếp Luyện Hư 2.6.0, Đông Hoang 2.2.0 trở lên): cách chơi, nơi chốn, cách đi. Món, bộ món, quái và trùm, dị hỏa của mod Trợ lý đọc thẳng từ dữ liệu game (luôn khớp…"
+     ]
+    },
     {
      "v": "8.61.1",
      "d": "",
@@ -193,26 +200,16 @@
      "notes": [
       "Lộ trình · lưới các cảnh giới sau: sửa lỗi lưới không theo cảnh giới với thể chất không có lớp ô Luyện Hư (gần như mọi thể chất). \"Khai thông hết ô\" trước đây mở luôn cả vùng của các cảnh giới xa (Luyện Khí đã ra ~106 ô); \"Giữ ô đang mở\" thì không bao giờ t…"
      ]
-    },
-    {
-     "v": "8.60.0",
-     "d": "",
-     "notes": [
-      "Trận / Săn yêu: cho biết trước đối thủ là trùm (👑, 4 bước mỗi lượt), tên hiệu, kiểu đánh của đầu lĩnh (bùng nổ, liên chiêu, khống chế, thành lũy, bền bỉ, độc hại), bản mệnh, dị hỏa, đặc tính và số món game dựng cho địch lúc vào trận. Chọn quái thì bậc (thườ…",
-      "Tư vấn build: thêm hướng Nho tu và Ma tu · huyết; đánh giá thể chất thêm giảm ngự lực (thú, trùng), thể chất theo hệ (chỉ hay ra khi hệ chính khớp), nét trong trận.",
-      "Đột phá: có dòng hỏa độc thì gợi ý cách tán hỏa độc.",
-      "Lộ trình đã tính theo đồ rơi giảm của 0.3.3 (lấy thẳng từ game)."
-     ]
     }
    ]
   },
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "2.5.0",
+   "version": "2.6.0",
    "file": "mods/vk_luyen_hu.zip",
-   "sha256": "05e0cfb09ab796ea52bf554f7b3160184da1fe32f6c1954fcf8ca658b1fa4e39",
-   "size": 6424666,
+   "sha256": "61a6bcf2dc05668b51d31c6659696bcf2fae9d7326bae7ec139d31a29d234e1a",
+   "size": 6428940,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
@@ -363,10 +360,10 @@
   {
    "id": "vk_dong_hoang",
    "name": "Vạn Kiếp Đông Hoang",
-   "version": "2.1.1",
+   "version": "2.2.0",
    "file": "mods/vk_dong_hoang.zip",
-   "sha256": "b0da668ffe1275ad912730a7f3207deb6699b780b31126435cf91433de797d7c",
-   "size": 9397988,
+   "sha256": "e7278cd74796251fb5b1ef670a3c4d3d256223c3a553d9f2e2fe7d5f22a22e06",
+   "size": 9402700,
    "rules": true,
    "desc": "Vẽ thêm đại lục Đông Hoang ngoài bờ đông bản đồ chính (qua bến đò): 5 vùng theo cảnh giới (Luyện Khí → Hóa Thần), 15 bãi săn, 5 boss vùng và 1 bá chủ Đông Hoang hồi sinh theo năm, cùng nguyên liệu, 5 bộ pháp khí và món Nghịch Thiê",
    "author": "Tác giả: Kdarknessk",

@@ -181,14 +181,25 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.63.2",
+   "version": "8.64.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "a6d0f53214526da016d98da916ddd9a0e648210f6b329571e52c1cdacece7a13",
-   "size": 1412075,
+   "sha256": "7804690f65a4233c4cefa380a8a77709f7aff5c4fa5e313ae36aeabe4dda2933",
+   "size": 1425446,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.64.0",
+     "d": "",
+     "notes": [
+      "Tab Kinh mạch, thẻ Tối ưu thêm · cải thiện tiếp: mục Giữ nguyên chỗ — tick món nào thì món đó đứng yên đúng ô, đúng hướng (mặc định tick món chính); các món còn lại được dời, xoay hoặc thay. Nút đổi thành Cải thiện tiếp bố cục này.",
+      "Giảm nén pháp lực: pháp lực vượt sức chứa đan điền chỉ ăn 1/3. Tool cho biết bộ đang bị nén bao nhiêu và tìm bộ bớt phần vượt mà sát thương món chính (hoặc tổng uy chiêu công) không tụt dưới mức chọn (giữ 100%, hoặc cho giảm 3 / 5 / 10 / 15%), vẫn phải thắn…",
+      "Dồn món chính chấm theo uy thật khi giao chiến (đã nhân pháp lực). Trước đây tool bỏ qua pháp lực nên đánh giá thấp món cộng pháp lực.",
+      "Bảng Món chính thêm: pháp lực / sức chứa / phần nén, uy thật, phí linh lực / hồi chiêu, linh lực mỗi lượt, điểm nghịch, số mảnh sinh yếu.",
+      "Ảnh lưới có toạ độ (cột chữ A, B, C…, hàng số 1, 2, 3…), chú thích ghi ô của từng món, món chính đánh dấu ★ vàng."
+     ]
+    },
     {
      "v": "8.63.2",
      "d": "",
@@ -212,13 +223,6 @@
       "Theo bản vá game 0.3.3 tối 13/12. Tab Dị hỏa: phần uy mỗi bậc đọc từ game (nay 5%); danh sách cho lửa ăn ghi hỏa độc từng món và tổng hỏa độc nếu ăn hết, kèm tỉ lệ đột phá bị trừ.",
       "Tab Quỷ thị: theo luật mới chỉ nhận đồ thấp hơn món muốn lấy tối đa 2 phẩm. Kệ hàng ghi phẩm tối thiểu phải đưa; Gợi ý đồ đổi bỏ món quá thấp phẩm.",
       "Đổi tên theo game: văn ngôn thành giới ngôn, kiếm xả thành kiếm khí, Dưỡng giai thành Thăng phẩm, Huyết bộc thành Huyết bạo, nét Bá / Chấn / Tẩm thành Đao bá / Trọng chấn / Tẩm độc."
-     ]
-    },
-    {
-     "v": "8.62.0",
-     "d": "",
-     "notes": [
-      "Tab mới Wiki mod (nhóm Bản đồ): mỗi mod nội dung đang cài một mục. Sổ tay do mod tự khai (Vạn Kiếp Luyện Hư 2.6.0, Đông Hoang 2.2.0 trở lên): cách chơi, nơi chốn, cách đi. Món, bộ món, quái và trùm, dị hỏa của mod Trợ lý đọc thẳng từ dữ liệu game (luôn khớp…"
      ]
     }
    ]

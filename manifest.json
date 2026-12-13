@@ -5,10 +5,10 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.32.0",
+   "version": "4.33.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "faaa32c7717b60e828ee34c72d76f4c7f485ce9bd39aca162157e5572e733f19",
-   "size": 1202393,
+   "sha256": "61dd8ada92fb11cbcb3ab64a5363bf616a74f66ad645c56a262ac64f3521c475",
+   "size": 1204654,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
@@ -165,14 +165,21 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.60.1",
+   "version": "8.61.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "7a84dc6c6b6ac947b3b4f626b43ce5711211ac5fafec12751bd96d722a58e4ca",
-   "size": 1382823,
+   "sha256": "5aeeff170f558fe7c1dfdf6ca8c2efe93d9458c46c3e794f82ea3cf70513ee57",
+   "size": 1387500,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.61.0",
+     "d": "",
+     "notes": [
+      "Bản đồ · Tìm nơi có thêm thẻ Nội dung mod: đi đâu, lấy gì (chỉ hiện khi cài mod Vạn Kiếp Đông Hoang / Luyện Hư): âm địa ở đâu (cả 2 âm địa mới trên Hư Hải), Vạn Cổ Trùng Quật và Trùng Vương, bảng dị hỏa phẩm cao của mod kèm trùm / sự kiện giữ từng ngọn (✓ =…"
+     ]
+    },
     {
      "v": "8.60.1",
      "d": "",
@@ -201,26 +208,16 @@
       "Nút Đánh thử với hỏa linh (và khi uống đan) trước khi luyện hóa. Đã có lửa nhập thân thì hiện tỉ lệ thôn phệ và hỏa độc.",
       "Tab Ý cảnh (nhóm Tu luyện):"
      ]
-    },
-    {
-     "v": "8.58.1",
-     "d": "",
-     "notes": [
-      "Sửa \"Chợ quanh đây\" báo sai món bán kèm. Ví dụ Toái Bích Đan ở Phường thị tu sĩ: Trợ lý báo cả 8 Phường thị \"đang bày\", tới nơi thì không thấy. Món kiểu này (lựa chọn \"Mua …\" cố định của tiệm) chỉ được game bày khi đủ hai điều kiện, và Trợ lý giờ kiểm cả ha…",
-      "Ngươi đạt điều kiện của món, ví dụ Toái Bích Đan cần từ Kết Đan. Có hàng mà chưa đạt thì vẫn hiện, kèm dòng đỏ \"Cần: … (chưa đạt nên vào tiệm không thấy món)\".",
-      "Năm ngươi tới nơi có hàng. Mỗi năm game tung riêng cho từng nơi, ví dụ Toái Bích Đan 20% mỗi năm. Năm tới nơi không có hàng thì món chuyển xuống \"Tiệm cố định có thể bày\", ghi các năm sau có hàng.",
-      "Áp cho cả \"Tìm nguồn\" lẫn bảng giá các chợ gần. Phường thị có khoảng 40 món kiểu này: Trúc Cơ Đan, Kết Kim Đan, Phá Chướng Đan, Bổ Khuyết Đan, Thông Mạch Đan, Thanh Bằng Sí, các đan lô / khí đỉnh…"
-     ]
     }
    ]
   },
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "2.3.1",
+   "version": "2.4.0",
    "file": "mods/vk_luyen_hu.zip",
-   "sha256": "d6602ac1368b7b51264bf864441bd8046d69c53b3a6502909684b553eeaf4588",
-   "size": 6409889,
+   "sha256": "787e43733778029af00a60f6aeb57f4ce1ec8e7b90f6be683d62ff6291161c09",
+   "size": 6423837,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
@@ -371,10 +368,10 @@
   {
    "id": "vk_dong_hoang",
    "name": "Vạn Kiếp Đông Hoang",
-   "version": "2.0.1",
+   "version": "2.1.0",
    "file": "mods/vk_dong_hoang.zip",
-   "sha256": "ed9316aee4d279e86a84399bb13160424773b5a28040a55106da964529ebcfaf",
-   "size": 9391070,
+   "sha256": "e952accb567b4b4c8965308e5329ea06c630217cab16275366f09db45f3256c0",
+   "size": 9396186,
    "rules": true,
    "desc": "Vẽ thêm đại lục Đông Hoang ngoài bờ đông bản đồ chính (qua bến đò): 5 vùng theo cảnh giới (Luyện Khí → Hóa Thần), 15 bãi săn, 5 boss vùng và 1 bá chủ Đông Hoang hồi sinh theo năm, cùng nguyên liệu, 5 bộ pháp khí và món Nghịch Thiê",
    "author": "Tác giả: Kdarknessk",

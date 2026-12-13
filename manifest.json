@@ -520,6 +520,27 @@
    ]
   },
   {
+   "id": "vk_di_hoa",
+   "name": "Vạn Kiếp Dị Hỏa",
+   "version": "1.0.0",
+   "file": "mods/vk_di_hoa.zip",
+   "sha256": "be5e260514c4d46e57b0fb72fec30ff747cc991b2aef19ff5c1697cedbba1724",
+   "size": 396132,
+   "rules": true,
+   "desc": "KHÔNG cài chung với Vạn Kiếp Luyện Hư hay Vạn Kiếp Đông Hoang (bật chung thì game không nạp mod này). 12 dị hỏa hai hệ mới trải từ Phàm Nhân tới Hóa Thần (phẩm 3 – 8), mỗi ngọn có một nơi gặp riêng ngoài hoang dã: đánh kẻ canh giữ, lẻn vào lấy hoặc đặt lò thu lửa. Luyện hóa, cho ăn, thôn phệ, hỏa độc theo đúng luật game.",
+   "author": "Tác giả: Kdarknessk",
+   "changes": [
+    {
+     "v": "1.0.0",
+     "d": "",
+     "notes": [
+      "Bản đầu: 12 dị hỏa (Hoang Sa Xích Diễm, Hàn Uyên Lam Diễm, Thanh Đế Mộc Diễm, Vụ Hải Phong Diễm, Huyền Minh Chân Thủy Hỏa, Hư Không Diễm, Hỗn Độn Thai Hỏa, Canh Kim Thần Diễm, Lôi Trạch Cuồng Diễm, Quy Khư U Hải Diễm, Cửu Kiếp Lôi Diễm, Thái Âm Minh Hỏa) câ…",
+      "Không chạy cùng Vạn Kiếp Luyện Hư / Vạn Kiếp Đông Hoang."
+     ]
+    }
+   ]
+  },
+  {
    "id": "vk_diem_luan_hoi",
    "name": "Vạn Kiếp Điểm Luân Hồi",
    "version": "1.0.0",

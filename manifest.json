@@ -165,14 +165,21 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.61.0",
+   "version": "8.61.1",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "5aeeff170f558fe7c1dfdf6ca8c2efe93d9458c46c3e794f82ea3cf70513ee57",
-   "size": 1387500,
+   "sha256": "54bccebc116a7383ad9e9cc7e68a4bae394d1ff900bb9a5c4b29b19a3f9de960",
+   "size": 1389536,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.61.1",
+     "d": "",
+     "notes": [
+      "Nếu trang còn một Trợ lý khác chạy trước (thường là bản cũ cài bằng Tampermonkey / tiện ích trình duyệt), Trợ lý vẫn tự hiện nút 助 của mình và hiện dòng nhắc tắt bản kia. Trước đây gặp trường hợp này thì không hiện nút nào (ví dụ Chrome có Tampermonkey thì…"
+     ]
+    },
     {
      "v": "8.61.0",
      "d": "",
@@ -196,28 +203,16 @@
       "Đột phá: có dòng hỏa độc thì gợi ý cách tán hỏa độc.",
       "Lộ trình đã tính theo đồ rơi giảm của 0.3.3 (lấy thẳng từ game)."
      ]
-    },
-    {
-     "v": "8.59.0",
-     "d": "",
-     "notes": [
-      "Tab Dị hỏa (nhóm Tu luyện):",
-      "Lửa đang luyện: bậc / trần bậc, kinh nghiệm còn thiếu, độ hợp linh căn và uy cộng cho chiêu cùng hệ, kiểu lửa, hỏa độc đang trừ bao nhiêu tỉ lệ đột phá.",
-      "Món nào trong túi cho lửa ăn được, mỗi món bao nhiêu kinh nghiệm, có đủ lên trần không.",
-      "Mỗi ngọn lửa trong túi: uy ở bậc 1 và ở trần với linh căn của bạn; hỏa linh mạnh cỡ nào; thua thì phản phệ ra sao, tỉ lệ chết; đan hỗ trợ đang có.",
-      "Nút Đánh thử với hỏa linh (và khi uống đan) trước khi luyện hóa. Đã có lửa nhập thân thì hiện tỉ lệ thôn phệ và hỏa độc.",
-      "Tab Ý cảnh (nhóm Tu luyện):"
-     ]
     }
    ]
   },
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "2.4.0",
+   "version": "2.5.0",
    "file": "mods/vk_luyen_hu.zip",
-   "sha256": "787e43733778029af00a60f6aeb57f4ce1ec8e7b90f6be683d62ff6291161c09",
-   "size": 6423837,
+   "sha256": "05e0cfb09ab796ea52bf554f7b3160184da1fe32f6c1954fcf8ca658b1fa4e39",
+   "size": 6424666,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
@@ -368,10 +363,10 @@
   {
    "id": "vk_dong_hoang",
    "name": "Vạn Kiếp Đông Hoang",
-   "version": "2.1.0",
+   "version": "2.1.1",
    "file": "mods/vk_dong_hoang.zip",
-   "sha256": "e952accb567b4b4c8965308e5329ea06c630217cab16275366f09db45f3256c0",
-   "size": 9396186,
+   "sha256": "b0da668ffe1275ad912730a7f3207deb6699b780b31126435cf91433de797d7c",
+   "size": 9397988,
    "rules": true,
    "desc": "Vẽ thêm đại lục Đông Hoang ngoài bờ đông bản đồ chính (qua bến đò): 5 vùng theo cảnh giới (Luyện Khí → Hóa Thần), 15 bãi săn, 5 boss vùng và 1 bá chủ Đông Hoang hồi sinh theo năm, cùng nguyên liệu, 5 bộ pháp khí và món Nghịch Thiê",
    "author": "Tác giả: Kdarknessk",

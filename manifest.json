@@ -181,14 +181,22 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.63.1",
+   "version": "8.63.2",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "728ae5ef1e1b3a26ce8e1cab027afdb1aa836eaf6b9e408df90773cfda6d31de",
-   "size": 1406067,
+   "sha256": "a6d0f53214526da016d98da916ddd9a0e648210f6b329571e52c1cdacece7a13",
+   "size": 1412075,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.63.2",
+     "d": "",
+     "notes": [
+      "Chế độ Dồn món chính (Kinh mạch, Lộ trình, Tối ưu 3 bộ) có ô tick Giữ khung sống: bắt buộc đủ linh lực cho mọi chiêu, có chiêu hồi máu và chiêu thuẫn / chiêu thủ, đẩy máu hiệu dụng (khí huyết và hộ thể) và hồi linh lực lên cao, giữ đủ những thứ đó rồi mới d…",
+      "Kết quả Dồn món chính khi bật có thêm bảng Khung sống (hồi máu, thuẫn, linh lực / tổng phí chiêu, hộ thể, khí huyết, hồi linh lực — đang xếp so với bản mới); Lộ trình ghi tóm tắt ở từng chặng."
+     ]
+    },
     {
      "v": "8.63.1",
      "d": "",
@@ -211,13 +219,6 @@
      "d": "",
      "notes": [
       "Tab mới Wiki mod (nhóm Bản đồ): mỗi mod nội dung đang cài một mục. Sổ tay do mod tự khai (Vạn Kiếp Luyện Hư 2.6.0, Đông Hoang 2.2.0 trở lên): cách chơi, nơi chốn, cách đi. Món, bộ món, quái và trùm, dị hỏa của mod Trợ lý đọc thẳng từ dữ liệu game (luôn khớp…"
-     ]
-    },
-    {
-     "v": "8.61.1",
-     "d": "",
-     "notes": [
-      "Nếu trang còn một Trợ lý khác chạy trước (thường là bản cũ cài bằng Tampermonkey / tiện ích trình duyệt), Trợ lý vẫn tự hiện nút 助 của mình và hiện dòng nhắc tắt bản kia. Trước đây gặp trường hợp này thì không hiện nút nào (ví dụ Chrome có Tampermonkey thì…"
      ]
     }
    ]

@@ -181,14 +181,26 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.64.0",
+   "version": "8.65.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "7804690f65a4233c4cefa380a8a77709f7aff5c4fa5e313ae36aeabe4dda2933",
-   "size": 1425446,
+   "sha256": "2e1a130c052e03c97fb1ea3be99871c9604305e429bfd9f10736a1428c3473a5",
+   "size": 1471065,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.65.0",
+     "d": "",
+     "notes": [
+      "Lối build mới \"Thiên Cơ · dồn chủ lực\" (ý tưởng từ mod Kinh Mạch Thiên Cơ của Phuong Ngo, viết lại theo kiểu Trợ lý) — có ở Kinh mạch, Lộ trình (1 bộ, 3 bộ, Tối ưu nhiều bộ) và Xếp thử bên Tư vấn build. Chấm theo sát thương thật của chủ lực K (đã nhân pháp…",
+      "Tuỳ chọn: chủ lực K (chọn món, hoặc tự động = chiêu công mạnh nhất), hướng (Pháp tu / Kiếm–Binh khí / Thể tu / Ngự linh / Cân bằng / tự động theo K), tâm pháp ngự linh bắt buộc (bất kỳ hoặc từng loại), đường tu và \"tính như đã thuần thục\" dùng chung ô sẵn có.",
+      "Tự do: tính trên lưới giả định — tô lại màu ô cho hợp món (chỉ dùng màu đã có trên lưới) và dời các huyệt đang mở về chủ lực rồi các món mạnh (giữ nguyên số huyệt). Ra ảnh lưới giả định, ảnh chỉ màu + huyệt, danh sách ô cần đổi màu / huyệt cần dời, và so vớ…",
+      "Giảm nén sửa lại: không hạ pháp lực hiệu dụng, không thêm nghịch, giữ sát thương chủ lực ≥ 100 / 95 / 90%; mục tiêu là bớt % pháp lực bị mất. Hiện pháp lực thô, sức chứa, phần mất, tỉ lệ giữ và số linh lực mỗi lượt còn thiếu để hết nén.",
+      "Toạ độ theo toàn khuôn (cột chữ, hàng số như Kinh Mạch Thiên Cơ); viền nâu = đường kinh lộ của món chính / chủ lực.",
+      "Danh sách bố cục: sao chép bộ đang xem dạng \"K. Tên — A1, A2 — xoay 90°\"; thẻ mới \"Nạp danh sách bố cục\" dán danh sách đó (từ Thiên Cơ hoặc Trợ lý) để xem, rồi Cải thiện tiếp / Giảm nén tiếp."
+     ]
+    },
     {
      "v": "8.64.0",
      "d": "",
@@ -214,15 +226,6 @@
      "notes": [
       "Lộ trình: nút Tối ưu tối đa ở cảnh giới cao (Luyện Hư, Hợp Thể, Đại Thừa) chạy rất lâu, điện thoại hơn 10 phút vẫn chưa tới 30%. Nay chạy theo vòng: mỗi vòng khoảng 1,5 phút, bắt đầu từ bộ tốt nhất đang có, tối đa 4 vòng, tự dừng khi một vòng không mạnh hơn…",
       "\"Tối ưu thêm\" và \"Tối ưu tối đa\" không còn xếp lại từ lưới trống (vốn chậm nhất mà hiếm khi hơn), dồn giờ vào tinh chỉnh bộ đang có."
-     ]
-    },
-    {
-     "v": "8.63.0",
-     "d": "",
-     "notes": [
-      "Theo bản vá game 0.3.3 tối 13/12. Tab Dị hỏa: phần uy mỗi bậc đọc từ game (nay 5%); danh sách cho lửa ăn ghi hỏa độc từng món và tổng hỏa độc nếu ăn hết, kèm tỉ lệ đột phá bị trừ.",
-      "Tab Quỷ thị: theo luật mới chỉ nhận đồ thấp hơn món muốn lấy tối đa 2 phẩm. Kệ hàng ghi phẩm tối thiểu phải đưa; Gợi ý đồ đổi bỏ món quá thấp phẩm.",
-      "Đổi tên theo game: văn ngôn thành giới ngôn, kiếm xả thành kiếm khí, Dưỡng giai thành Thăng phẩm, Huyết bộc thành Huyết bạo, nét Bá / Chấn / Tẩm thành Đao bá / Trọng chấn / Tẩm độc."
      ]
     }
    ]

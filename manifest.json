@@ -181,14 +181,22 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.63.0",
+   "version": "8.63.1",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "61d76b5d9d571827b9bbcbd60f98ebbc606440a9ba8f8ed8af5c260b4b2a2e4a",
-   "size": 1403656,
+   "sha256": "728ae5ef1e1b3a26ce8e1cab027afdb1aa836eaf6b9e408df90773cfda6d31de",
+   "size": 1406067,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.63.1",
+     "d": "",
+     "notes": [
+      "Lộ trình: nút Tối ưu tối đa ở cảnh giới cao (Luyện Hư, Hợp Thể, Đại Thừa) chạy rất lâu, điện thoại hơn 10 phút vẫn chưa tới 30%. Nay chạy theo vòng: mỗi vòng khoảng 1,5 phút, bắt đầu từ bộ tốt nhất đang có, tối đa 4 vòng, tự dừng khi một vòng không mạnh hơn…",
+      "\"Tối ưu thêm\" và \"Tối ưu tối đa\" không còn xếp lại từ lưới trống (vốn chậm nhất mà hiếm khi hơn), dồn giờ vào tinh chỉnh bộ đang có."
+     ]
+    },
     {
      "v": "8.63.0",
      "d": "",
@@ -210,13 +218,6 @@
      "d": "",
      "notes": [
       "Nếu trang còn một Trợ lý khác chạy trước (thường là bản cũ cài bằng Tampermonkey / tiện ích trình duyệt), Trợ lý vẫn tự hiện nút 助 của mình và hiện dòng nhắc tắt bản kia. Trước đây gặp trường hợp này thì không hiện nút nào (ví dụ Chrome có Tampermonkey thì…"
-     ]
-    },
-    {
-     "v": "8.61.0",
-     "d": "",
-     "notes": [
-      "Bản đồ · Tìm nơi có thêm thẻ Nội dung mod: đi đâu, lấy gì (chỉ hiện khi cài mod Vạn Kiếp Đông Hoang / Luyện Hư): âm địa ở đâu (cả 2 âm địa mới trên Hư Hải), Vạn Cổ Trùng Quật và Trùng Vương, bảng dị hỏa phẩm cao của mod kèm trùm / sự kiện giữ từng ngọn (✓ =…"
      ]
     }
    ]

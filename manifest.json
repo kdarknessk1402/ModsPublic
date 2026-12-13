@@ -466,6 +466,28 @@
    ]
   },
   {
+   "id": "vk_phap_tu",
+   "name": "Make Phaptu Great Again",
+   "version": "1.0.0",
+   "file": "mods/vk_phap_tu.zip",
+   "sha256": "54d83badbc01a98d5fca88a4ce385ccb5a084161973d973a18896befbeb937f6",
+   "size": 1250905,
+   "rules": true,
+   "desc": "Đồ cho pháp tu từ Phàm Nhân tới Hóa Thần: mỗi cảnh giới một tâm pháp, một công pháp có chiêu, bốn pháp khí (đánh lan, khống chế, hồi linh lực hoặc nổ một mục tiêu, hộ thân) và một đan hồi linh lực giữa trận.",
+   "author": "Tác giả: Kdarknessk",
+   "changes": [
+    {
+     "v": "1.0.0",
+     "d": "",
+     "notes": [
+      "Đồ pháp tu Phàm Nhân → Hóa Thần (36 món + 6 đan), 2 bộ món, 2 thanh kiếm, sự kiện Vạn Kiếm Trủng, Huyền Linh thể và Huyền linh căn. Món dựng trên khuôn món game cùng vai (giữ hình kinh mạch, kiểu chiêu), đổi hệ và hiệu ứng cho hợp, uy và phí chiêu tính lại…",
+      "Ảnh riêng cho cả 44 món (36 món, 6 đan, 2 thanh kiếm).",
+      "Có trên Vạn Kiếp Hub."
+     ]
+    }
+   ]
+  },
+  {
    "id": "soi_de",
    "name": "Soi Đệ",
    "version": "1.0.0",

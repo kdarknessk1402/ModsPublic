@@ -5,14 +5,21 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.33.2",
+   "version": "4.33.3",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "dcce55e8fa9f6c4aa4c2199cea37d38004dc5efb56fd489c870cdea3b6aee2a0",
-   "size": 1205924,
+   "sha256": "af1b19338cc55da6dc5b4dc106e94bc1fd2d753ad43ba6e80e203c3b17e4ca1b",
+   "size": 1206867,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.33.3",
+     "d": "2026-12-13",
+     "notes": [
+      "Mục Trùng kết đạo cơ: ghi số đột phá dễ hiểu như mod Tỉ Lệ Đột Phá — mỗi dòng ghi bước đột phá (ví dụ Kết Đan → Nguyên Anh) và lần đột phá tới cần tỉ lệ trên bao nhiêu %."
+     ]
+    },
     {
      "v": "4.33.2",
      "d": "2026-12-13",
@@ -677,14 +684,21 @@
   {
    "id": "vk_ti_le_dot_pha",
    "name": "Vạn Kiếp Tỉ Lệ Đột Phá",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "file": "mods/vk_ti_le_dot_pha.zip",
-   "sha256": "4d7a79f4237e2ae845ab93f28039fb748d2ba7e36525b299fb3cbd6610fd1b8a",
-   "size": 27432,
+   "sha256": "5e7683e075fb58a110190e190c5f30a270e43c33bfeef455d8ea1975981af04d",
+   "size": 28370,
    "rules": false,
    "desc": "Xem tỉ lệ đột phá và trùng kết bằng con số % như bảng Đột phá của game, giải thích từng dòng cộng / trừ, gợi ý cách nâng tỉ lệ (đan, thiêu đốt, trận bàn, chữa thương, công pháp…) kèm số gieo đang chờ: số gieo nhỏ hơn tỉ lệ thì thành. Có bảng mọi cảnh giới. Chỉ đọc, không đổi save.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.1.1",
+     "d": "",
+     "notes": [
+      "Ghi số dễ hiểu hơn, giống mục đột phá của Đa Năng: bảng Mọi cảnh giới ghi rõ từng bước (ví dụ Kết Đan → Nguyên Anh) và cột Cần trên: lần đột phá tới cần tỉ lệ trên bao nhiêu %. Thẻ đột phá có thêm dòng \"lần đột phá tới cần tỉ lệ trên …\"."
+     ]
+    },
     {
      "v": "1.1.0",
      "d": "",

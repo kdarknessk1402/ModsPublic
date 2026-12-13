@@ -17,7 +17,7 @@ Có bản mới thì Hub báo khi vào game; mở bảng Hub để xem nội dun
 
 | Mod | Bản | Tác giả | Đổi luật (khóa Tỉ thí khi bật) |
 |---|---|---|---|
-| Vạn Kiếp Đa Năng (nút nổi) | 4.33.2 | Kdarknessk, Vĩnh Sinh Giả | có |
+| Vạn Kiếp Đa Năng (nút nổi) | 4.33.3 | Kdarknessk, Vĩnh Sinh Giả | có |
 | Trợ lý Vạn Kiếp | 8.63.0 | Kdarknessk | không |
 | Vạn Kiếp Luyện Hư | 2.6.1 | Kdarknessk | có |
 | Vạn Kiếp Đông Hoang | 2.2.2 | Kdarknessk | có |
@@ -30,7 +30,7 @@ Có bản mới thì Hub báo khi vào game; mở bảng Hub để xem nội dun
 | Nhẫn Trữ Vật Vạn Ô | 1.1.1 | Kdarknessk, Vĩnh Sinh Giả | có |
 | VK Mod Gọn | 1.0.2 | Kdarknessk | không |
 | Tự Trồng Trọt — Trận Bàn Dục Linh | 0.4.1 | RienTheCat | có |
-| Vạn Kiếp Tỉ Lệ Đột Phá | 1.1.0 | Kdarknessk | không |
+| Vạn Kiếp Tỉ Lệ Đột Phá | 1.1.1 | Kdarknessk | không |
 
 Mỗi mod có file tên cố định trong `mods/` và bản lưu theo số phiên bản trong `ban-cu/`.
 

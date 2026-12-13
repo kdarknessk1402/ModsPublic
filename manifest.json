@@ -632,14 +632,25 @@
   {
    "id": "vk_ti_le_dot_pha",
    "name": "Vạn Kiếp Tỉ Lệ Đột Phá",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "file": "mods/vk_ti_le_dot_pha.zip",
-   "sha256": "963773b173b9c52935a9a86458aac5fc2c605a956187a7a26edda9144413585a",
-   "size": 16191,
+   "sha256": "4d7a79f4237e2ae845ab93f28039fb748d2ba7e36525b299fb3cbd6610fd1b8a",
+   "size": 27432,
    "rules": false,
-   "desc": "Xem tỉ lệ đột phá và trùng kết bằng con số % như bảng Đột phá của game, kèm số gieo game đang chờ (số gieo nhỏ hơn tỉ lệ thì thành) để canh lúc đột phá; có bảng mọi cảnh giới, kể cả cảnh giới do mod khác thêm. Chỉ đọc, không đổi save.",
+   "desc": "Xem tỉ lệ đột phá và trùng kết bằng con số % như bảng Đột phá của game, giải thích từng dòng cộng / trừ, gợi ý cách nâng tỉ lệ (đan, thiêu đốt, trận bàn, chữa thương, công pháp…) kèm số gieo đang chờ: số gieo nhỏ hơn tỉ lệ thì thành. Có bảng mọi cảnh giới. Chỉ đọc, không đổi save.",
    "author": "Tác giả: Kdarknessk",
-   "changes": []
+   "changes": [
+    {
+     "v": "1.1.0",
+     "d": "",
+     "notes": [
+      "Viết lại theo game 0.3.3: đọc đủ các dòng mới (đạo cơ chấn tổn, di chứng tẩu hỏa, hỏa độc, phản phệ, hộ pháp, đạo tâm chân linh…), mượn linh mạch, trận bàn, cầu phẩm, tâm ma, phân bố phẩm khi trùng kết.",
+      "Giải thích từng dòng và gợi ý cách nâng tỉ lệ (tính bằng hàm của game).",
+      "Sửa: bảng \"Mọi cảnh giới\" ở dòng cảnh giới kế tiếp từng hiện số gieo *sau* số đang chờ (đọc chuỗi gieo hai lần); nay khớp với số ở trên.",
+      "Đã thử trên game: 8/8 lần đột phá và 6/6 lần trùng kết dự đoán đúng thành / bại / phẩm."
+     ]
+    }
+   ]
   }
  ],
  "hub": {

@@ -360,10 +360,10 @@
   {
    "id": "vk_dong_hoang",
    "name": "Vạn Kiếp Đông Hoang",
-   "version": "2.2.0",
+   "version": "2.2.1",
    "file": "mods/vk_dong_hoang.zip",
-   "sha256": "e7278cd74796251fb5b1ef670a3c4d3d256223c3a553d9f2e2fe7d5f22a22e06",
-   "size": 9402700,
+   "sha256": "6188f2f88392026fc73d324ade3693f123a464a785b33c9630f508e13ea83853",
+   "size": 9485529,
    "rules": true,
    "desc": "Vẽ thêm đại lục Đông Hoang ngoài bờ đông bản đồ chính (qua bến đò): 5 vùng theo cảnh giới (Luyện Khí → Hóa Thần), 15 bãi săn, 5 boss vùng và 1 bá chủ Đông Hoang hồi sinh theo năm, cùng nguyên liệu, 5 bộ pháp khí và món Nghịch Thiê",
    "author": "Tác giả: Kdarknessk",

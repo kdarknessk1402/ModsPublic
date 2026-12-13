@@ -5,14 +5,23 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.33.1",
+   "version": "4.33.2",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "d4d6f3fb1fc168c1668c712287ab1caf090914c1d4058c863e87958f3d3b1b0a",
-   "size": 1205469,
+   "sha256": "dcce55e8fa9f6c4aa4c2199cea37d38004dc5efb56fd489c870cdea3b6aee2a0",
+   "size": 1205924,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.33.2",
+     "d": "2026-12-13",
+     "notes": [
+      "Sửa Vạn Pháp Đồng Nguyên không áp tương sinh hai chiều trên game 0.3.3 (khóa kinh mạch mới); hệ số huyệt của Huyết áp lại đúng.",
+      "Bỏ tùy chọn Cấp 10.000 điểm luân hồi; thêm điểm luân hồi nay dùng mod nhỏ Vạn Kiếp Điểm Luân Hồi trên Hub.",
+      "Theo bản vá game tối 13/12: Văn ngôn đổi thành Giới ngôn."
+     ]
+    },
     {
      "v": "4.29.1",
      "d": "2026-12-12",
@@ -165,14 +174,23 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.62.0",
+   "version": "8.63.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "c0905f9895d0549c7c8e0cab16d3b96088647f6643c2041b1184f2a96262ac7b",
-   "size": 1401675,
+   "sha256": "61d76b5d9d571827b9bbcbd60f98ebbc606440a9ba8f8ed8af5c260b4b2a2e4a",
+   "size": 1403656,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.63.0",
+     "d": "",
+     "notes": [
+      "Theo bản vá game 0.3.3 tối 13/12. Tab Dị hỏa: phần uy mỗi bậc đọc từ game (nay 5%); danh sách cho lửa ăn ghi hỏa độc từng món và tổng hỏa độc nếu ăn hết, kèm tỉ lệ đột phá bị trừ.",
+      "Tab Quỷ thị: theo luật mới chỉ nhận đồ thấp hơn món muốn lấy tối đa 2 phẩm. Kệ hàng ghi phẩm tối thiểu phải đưa; Gợi ý đồ đổi bỏ món quá thấp phẩm.",
+      "Đổi tên theo game: văn ngôn thành giới ngôn, kiếm xả thành kiếm khí, Dưỡng giai thành Thăng phẩm, Huyết bộc thành Huyết bạo, nét Bá / Chấn / Tẩm thành Đao bá / Trọng chấn / Tẩm độc."
+     ]
+    },
     {
      "v": "8.62.0",
      "d": "",
@@ -193,27 +211,27 @@
      "notes": [
       "Bản đồ · Tìm nơi có thêm thẻ Nội dung mod: đi đâu, lấy gì (chỉ hiện khi cài mod Vạn Kiếp Đông Hoang / Luyện Hư): âm địa ở đâu (cả 2 âm địa mới trên Hư Hải), Vạn Cổ Trùng Quật và Trùng Vương, bảng dị hỏa phẩm cao của mod kèm trùm / sự kiện giữ từng ngọn (✓ =…"
      ]
-    },
-    {
-     "v": "8.60.1",
-     "d": "",
-     "notes": [
-      "Lộ trình · lưới các cảnh giới sau: sửa lỗi lưới không theo cảnh giới với thể chất không có lớp ô Luyện Hư (gần như mọi thể chất). \"Khai thông hết ô\" trước đây mở luôn cả vùng của các cảnh giới xa (Luyện Khí đã ra ~106 ô); \"Giữ ô đang mở\" thì không bao giờ t…"
-     ]
     }
    ]
   },
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "2.6.0",
+   "version": "2.6.1",
    "file": "mods/vk_luyen_hu.zip",
-   "sha256": "61a6bcf2dc05668b51d31c6659696bcf2fae9d7326bae7ec139d31a29d234e1a",
-   "size": 6428940,
+   "sha256": "a52ccec0600bf0af3033504107f591cef930cc982a41232f0bf6a1937c6e727f",
+   "size": 6429188,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "2.6.1",
+     "d": "2026-12-13",
+     "notes": [
+      "Theo bản vá game 0.3.3 tối 13/12: đổi chữ văn ngôn thành giới ngôn như game (Thánh Ngôn Hạo Nhiên Kinh, Thiên Địa Chính Khí Bút). Cách hoạt động không đổi."
+     ]
+    },
     {
      "v": "2.1.0",
      "d": "2026-12-12",
@@ -360,14 +378,21 @@
   {
    "id": "vk_dong_hoang",
    "name": "Vạn Kiếp Đông Hoang",
-   "version": "2.2.1",
+   "version": "2.2.2",
    "file": "mods/vk_dong_hoang.zip",
-   "sha256": "6188f2f88392026fc73d324ade3693f123a464a785b33c9630f508e13ea83853",
-   "size": 9485529,
+   "sha256": "fabae1ec0696bc17c001c268370eaf99373e52731604eda609b4c267de753b0e",
+   "size": 9485994,
    "rules": true,
    "desc": "Vẽ thêm đại lục Đông Hoang ngoài bờ đông bản đồ chính (qua bến đò): 5 vùng theo cảnh giới (Luyện Khí → Hóa Thần), 15 bãi săn, 5 boss vùng và 1 bá chủ Đông Hoang hồi sinh theo năm, cùng nguyên liệu, 5 bộ pháp khí và món Nghịch Thiê",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "2.2.2",
+     "d": "2026-12-13",
+     "notes": [
+      "Theo bản vá game 0.3.3 tối 13/12: đổi chữ văn ngôn thành giới ngôn như game. Cách hoạt động không đổi."
+     ]
+    },
     {
      "v": "1.7.1",
      "d": "2026-12-12",
@@ -483,6 +508,26 @@
       "Đồ pháp tu Phàm Nhân → Hóa Thần (36 món + 6 đan), 2 bộ món, 2 thanh kiếm, sự kiện Vạn Kiếm Trủng, Huyền Linh thể và Huyền linh căn. Món dựng trên khuôn món game cùng vai (giữ hình kinh mạch, kiểu chiêu), đổi hệ và hiệu ứng cho hợp, uy và phí chiêu tính lại…",
       "Ảnh riêng cho cả 44 món (36 món, 6 đan, 2 thanh kiếm).",
       "Có trên Vạn Kiếp Hub."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vk_diem_luan_hoi",
+   "name": "Vạn Kiếp Điểm Luân Hồi",
+   "version": "1.0.0",
+   "file": "mods/vk_diem_luan_hoi.zip",
+   "sha256": "af184189c14a84f7755cedc6897378d027035c47d6f8f23c447680ef1d41c227",
+   "size": 7810,
+   "rules": true,
+   "desc": "Nhập số điểm luân hồi muốn thêm rồi bấm Áp dụng. Mở bảng \"Điểm luân hồi\". Ghi bằng cách game tự lưu điểm ở Bến Vong Xuyên, lưu bản sao save trước mỗi lần ghi.",
+   "author": "Tác giả: Kdarknessk",
+   "changes": [
+    {
+     "v": "1.0.0",
+     "d": "",
+     "notes": [
+      "Bản đầu tiên: thêm điểm luân hồi bằng cách nhập số rồi bấm Áp dụng (thay cho tùy chọn cấp 10.000 điểm đã bỏ khỏi Đa Năng 4.33.2). Có bản sao save trước mỗi lần ghi."
      ]
     }
    ]

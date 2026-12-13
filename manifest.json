@@ -1,6 +1,6 @@
 {
  "name": "Vạn Kiếp Mods",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "mods": [
   {
    "id": "hon_don_dao_thai",
@@ -165,14 +165,21 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.60.0",
+   "version": "8.60.1",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "8c75d0a25bf569962146b8096ce5dd5bf57d0b28185a087de70ac04a421596c1",
-   "size": 1382303,
+   "sha256": "7a84dc6c6b6ac947b3b4f626b43ce5711211ac5fafec12751bd96d722a58e4ca",
+   "size": 1382823,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.60.1",
+     "d": "",
+     "notes": [
+      "Lộ trình · lưới các cảnh giới sau: sửa lỗi lưới không theo cảnh giới với thể chất không có lớp ô Luyện Hư (gần như mọi thể chất). \"Khai thông hết ô\" trước đây mở luôn cả vùng của các cảnh giới xa (Luyện Khí đã ra ~106 ô); \"Giữ ô đang mở\" thì không bao giờ t…"
+     ]
+    },
     {
      "v": "8.60.0",
      "d": "",
@@ -203,18 +210,6 @@
       "Ngươi đạt điều kiện của món, ví dụ Toái Bích Đan cần từ Kết Đan. Có hàng mà chưa đạt thì vẫn hiện, kèm dòng đỏ \"Cần: … (chưa đạt nên vào tiệm không thấy món)\".",
       "Năm ngươi tới nơi có hàng. Mỗi năm game tung riêng cho từng nơi, ví dụ Toái Bích Đan 20% mỗi năm. Năm tới nơi không có hàng thì món chuyển xuống \"Tiệm cố định có thể bày\", ghi các năm sau có hàng.",
       "Áp cho cả \"Tìm nguồn\" lẫn bảng giá các chợ gần. Phường thị có khoảng 40 món kiểu này: Trúc Cơ Đan, Kết Kim Đan, Phá Chướng Đan, Bổ Khuyết Đan, Thông Mạch Đan, Thanh Bằng Sí, các đan lô / khí đỉnh…"
-     ]
-    },
-    {
-     "v": "8.58.0",
-     "d": "",
-     "notes": [
-      "Thẻ món hiện các thuộc tính mới của 0.3.3, dùng chữ mô tả của chính game:",
-      "Vũ khí (Kiếm / Đao / Trọng binh / Ám khí) và đặc tính của loại đó (Kiếm thế, uy theo máu mất, phá thuẫn…).",
-      "Nét đặc tính: hiệu ứng tự kích trong trận khi món nằm trên lưới, ví dụ \"Dẫn bạo nổ xong: +1 Kiếm thế\".",
-      "Bị động Pháp lực và uy chiêu vũ khí.",
-      "Bị động phái (uy phù, phí phù, trận lực, huyết năng).",
-      "Kiểu dị hỏa, kèm nhắc phải luyện hóa mới dùng được."
      ]
     }
    ]

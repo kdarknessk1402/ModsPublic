@@ -733,14 +733,22 @@
   {
    "id": "vk_ti_le_dot_pha",
    "name": "Vạn Kiếp Tỉ Lệ Đột Phá",
-   "version": "1.1.1",
+   "version": "1.1.2",
    "file": "mods/vk_ti_le_dot_pha.zip",
-   "sha256": "5e7683e075fb58a110190e190c5f30a270e43c33bfeef455d8ea1975981af04d",
-   "size": 28370,
+   "sha256": "171ac301d1489fb87899e1e52cc640792c134c930162eb4f9adc287b46ec8651",
+   "size": 36375,
    "rules": false,
-   "desc": "Xem tỉ lệ đột phá và trùng kết bằng con số % như bảng Đột phá của game, giải thích từng dòng cộng / trừ, gợi ý cách nâng tỉ lệ (đan, thiêu đốt, trận bàn, chữa thương, công pháp…) kèm số gieo đang chờ: số gieo nhỏ hơn tỉ lệ thì thành. Có bảng mọi cảnh giới. Chỉ đọc, không đổi save.",
+   "desc": "Xem tỉ lệ đột phá và trùng kết bằng con số % như bảng Đột phá của game, giải thích từng dòng cộng / trừ, gợi ý cách nâng tỉ lệ (đan, thiêu đốt, trận bàn, chữa thương, công pháp…) kèm số gieo đang chờ: số gieo nhỏ hơn tỉ lệ thì thành. Soi luôn lần này bại thì ra sao: chết, tẩu hỏa, tụt cảnh hay chỉ hao tu vi. Có bảng mọi cảnh giới. Chỉ đọc, không đổi save.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.1.2",
+     "d": "",
+     "notes": [
+      "Soi kết cục nếu bại: thẻ đột phá có dòng \"Nếu lần này bại: CHẾT / TẨU HỎA / TỤT CẢNH / HAO TU VI\" kèm hậu quả bằng lời, và một câu nói thẳng lần này bại có chết không, làm sao tránh chết. Từ Nguyên Anh có thêm dòng \"Nếu thua trận tâm ma\". Bảng Mọi cảnh giới…",
+      "Tính theo đúng hàm thất bại của game, độ khó và thương thế hiện tại."
+     ]
+    },
     {
      "v": "1.1.1",
      "d": "",

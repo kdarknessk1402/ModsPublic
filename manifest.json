@@ -189,14 +189,24 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.65.1",
+   "version": "8.65.2",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "a99c616d7c5969dc58c7edabdde5848565f4b0f75885aabaf9744eaf1858b074",
-   "size": 1472656,
+   "sha256": "2c9c95a8650649c8ec084e8fffe1c7c041abdb24edae7c3052d6c21728c13913",
+   "size": 1478895,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.65.2",
+     "d": "",
+     "notes": [
+      "Tab Lộ trình mở lại nhanh hơn nhiều (nhất là lộ trình 3 bộ qua nhiều cảnh giới, trên điện thoại): bảng lộ trình đã lưu nay giữ luôn kết quả chấm từng cảnh giới, mở lại không phải đánh thử lại cả thang trận. Lộ trình lưu từ bản cũ chỉ chấm lại một lần ở lần…",
+      "Khung tab (tùy chọn, nút) hiện ngay; bảng lộ trình mở dần, có số chặng đã xong (\"Đang mở lộ trình đã lưu… 5/15\"), máy không bị đứng ở \"Đang chuẩn bị…\".",
+      "Lưới kinh mạch và chi tiết của từng cảnh giới / từng bộ chỉ dựng khi bạn bấm mở mục đó.",
+      "Sửa: lộ trình khôi phục từ bản lưu từng ghi \"thắng 11/undefined thang trận\"."
+     ]
+    },
     {
      "v": "8.65.1",
      "d": "",
@@ -226,14 +236,6 @@
       "Dồn món chính chấm theo uy thật khi giao chiến (đã nhân pháp lực). Trước đây tool bỏ qua pháp lực nên đánh giá thấp món cộng pháp lực.",
       "Bảng Món chính thêm: pháp lực / sức chứa / phần nén, uy thật, phí linh lực / hồi chiêu, linh lực mỗi lượt, điểm nghịch, số mảnh sinh yếu.",
       "Ảnh lưới có toạ độ (cột chữ A, B, C…, hàng số 1, 2, 3…), chú thích ghi ô của từng món, món chính đánh dấu ★ vàng."
-     ]
-    },
-    {
-     "v": "8.63.2",
-     "d": "",
-     "notes": [
-      "Chế độ Dồn món chính (Kinh mạch, Lộ trình, Tối ưu 3 bộ) có ô tick Giữ khung sống: bắt buộc đủ linh lực cho mọi chiêu, có chiêu hồi máu và chiêu thuẫn / chiêu thủ, đẩy máu hiệu dụng (khí huyết và hộ thể) và hồi linh lực lên cao, giữ đủ những thứ đó rồi mới d…",
-      "Kết quả Dồn món chính khi bật có thêm bảng Khung sống (hồi máu, thuẫn, linh lực / tổng phí chiêu, hộ thể, khí huyết, hồi linh lực — đang xếp so với bản mới); Lộ trình ghi tóm tắt ở từng chặng."
      ]
     }
    ]

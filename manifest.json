@@ -189,14 +189,21 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.66.0",
+   "version": "8.66.1",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "e224b983a557ded71910c998c767d12cae52138e844c925b417101a76302d759",
-   "size": 1501813,
+   "sha256": "d9de117325005d41866dad6b04ed28b3942b470cc9d9059ead3bac74a18bb821",
+   "size": 1502615,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.66.1",
+     "d": "",
+     "notes": [
+      "Sửa: kiểu xếp Cấu rỉa · hút máu đếm nhầm chiêu đốt ma niệm của tà công (Quỷ Khốc Thuật, Thi Sát Trảo…) là chiêu gây sát thương theo lượt, nên hay xếp các chiêu này lên trước. Nay chỉ tính hiệu ứng Độc / Thiêu đốt / Xuất huyết thật, theo tỉ lệ trúng, sức và…"
+     ]
+    },
     {
      "v": "8.66.0",
      "d": "",
@@ -225,16 +232,6 @@
       "Lộ trình 3 bộ: chạy lại riêng một bộ. Dưới bảng có nút \"Chạy lại riêng một bộ: Bộ 1 / Bộ 2 / Bộ 3\". Bấm bộ nào thì chỉ tính lại bộ đó theo cấu hình bộ đó đang chọn (kiểu xếp, món chính…) và khoảng cảnh giới, tốc độ, giới hạn giờ đang chọn; 2 bộ kia giữ nguy…",
       "Dồn món chính theo từng chặng, vẫn nối tiếp. Lập từng chặng mà đổi món chính giữa các lần lập (1 bộ hay 3 bộ) thì lộ trình nối tiếp: chặng sau xuất phát từ bộ của cảnh giới liền trước, mỗi cảnh giới giữ món chính đã dùng lúc tính nó và ghi \"★ Món chính chặn…",
       "Sửa: ở chế độ 3 bộ, có lúc bảng cũ bị thay mà không báo gì. Nay nếu không ghép được thì ghi rõ \"đã lập mới — bảng cũ được thay\"."
-     ]
-    },
-    {
-     "v": "8.65.2",
-     "d": "",
-     "notes": [
-      "Tab Lộ trình mở lại nhanh hơn nhiều (nhất là lộ trình 3 bộ qua nhiều cảnh giới, trên điện thoại): bảng lộ trình đã lưu nay giữ luôn kết quả chấm từng cảnh giới, mở lại không phải đánh thử lại cả thang trận. Lộ trình lưu từ bản cũ chỉ chấm lại một lần ở lần…",
-      "Khung tab (tùy chọn, nút) hiện ngay; bảng lộ trình mở dần, có số chặng đã xong (\"Đang mở lộ trình đã lưu… 5/15\"), máy không bị đứng ở \"Đang chuẩn bị…\".",
-      "Lưới kinh mạch và chi tiết của từng cảnh giới / từng bộ chỉ dựng khi bạn bấm mở mục đó.",
-      "Sửa: lộ trình khôi phục từ bản lưu từng ghi \"thắng 11/undefined thang trận\"."
      ]
     }
    ]

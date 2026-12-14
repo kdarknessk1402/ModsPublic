@@ -734,14 +734,21 @@
   {
    "id": "vk_ti_le_dot_pha",
    "name": "Vạn Kiếp Tỉ Lệ Đột Phá",
-   "version": "1.1.2",
+   "version": "1.1.3",
    "file": "mods/vk_ti_le_dot_pha.zip",
-   "sha256": "171ac301d1489fb87899e1e52cc640792c134c930162eb4f9adc287b46ec8651",
-   "size": 36375,
+   "sha256": "83705c80221db79a72bec2a91f47e8cc2fa99125a9fff4853abce0a6d5d6db97",
+   "size": 39849,
    "rules": false,
    "desc": "Xem tỉ lệ đột phá và trùng kết bằng con số % như bảng Đột phá của game, giải thích từng dòng cộng / trừ, gợi ý cách nâng tỉ lệ (đan, thiêu đốt, trận bàn, chữa thương, công pháp…) kèm số gieo đang chờ: số gieo nhỏ hơn tỉ lệ thì thành. Soi luôn lần này bại thì ra sao: chết, tẩu hỏa, tụt cảnh hay chỉ hao tu vi. Có bảng mọi cảnh giới. Chỉ đọc, không đổi save.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.1.3",
+     "d": "",
+     "notes": [
+      "Mục thu gọn Chi tiết cách game tính có thêm bảng nếu bại thì khả năng ra từng kết cục (chết / tẩu hỏa / tụt cảnh / hao tu vi) cho từng lần đột phá còn lại, theo độ khó và thương thế hiện tại; từ Nguyên Anh có thêm hàng \"nếu thua trận tâm ma\". Kèm khả năng c…"
+     ]
+    },
     {
      "v": "1.1.2",
      "d": "",

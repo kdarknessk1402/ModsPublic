@@ -198,14 +198,22 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.66.2",
+   "version": "8.66.3",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "00d6ae0b2d5f5c603d5ce3f9cee97a351d012e7f2671f593ee0e7874795f7251",
-   "size": 1505444,
+   "sha256": "351c05e0a0d4cb56be5f49d29c83a58a1df6de388d8a48c6a76520a3dfb4200f",
+   "size": 1507066,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.66.3",
+     "d": "",
+     "notes": [
+      "Đường chỉ dẫn không còn dẫn qua tử địa (viền tím). Đường vẽ trên bản đồ của Kế hoạch đi và tab Chỉ đường cắt quãng đường thành các chặng ngắn để khỏi bị chặn giữa đường; trước đây các chỗ dừng giữa chặng vẫn có thể là nơi tử địa (chỉ bị tính \"xa hơn\" một ch…",
+      "Không còn chỗ dừng an toàn thì tool cho đi một chặng dài và ghi \"chặng dài, có thể bị chặn giữa đường\" thay vì dẫn qua ô tím."
+     ]
+    },
     {
      "v": "8.66.2",
      "d": "",
@@ -230,15 +238,6 @@
       "Khống chế và Đánh lan chọn được phạm vi (đơn / lan / cả đám); Hồi máu chọn hồi bản thân hay cả đồng đội / đệ.",
       "Ô mới Ưu tiên chiêu ăn khớp: chiêu mạnh hơn khi địch đang Xuất huyết, mang ấn, bị khống chế, mất thuẫn, hay Dẫn bạo đúng loại, chỉ được cộng khi trong bộ có chiêu tạo đúng điều kiện đó.",
       "Bảng \"So với mẫu của bạn\" ghi thêm số chiêu từng loại hiệu ứng, ấn gắn / kích nổ, số chiêu ăn khớp."
-     ]
-    },
-    {
-     "v": "8.65.4",
-     "d": "",
-     "notes": [
-      "Kế hoạch đi không còn đưa vào tử địa (viền tím). Trước đây lộ trình có thể ghé một nơi tử địa nếu ở đó có tiệm bán món trong danh sách săn, việc đã nhận, hảo hữu, dấu dò hỏi hay bụi thuốc không ai canh. Ở tử địa, quái và biến cố theo linh áp của nơi đó; thu…",
-      "Ô mới ⚠ Tránh nơi nguy hiểm (mặc định bật): bỏ mọi nơi tử địa; ở Nghịch Thiên / Tuyệt Mệnh bỏ cả vùng Nguy hiểm (đỏ). Ở Tuyệt Mệnh tử địa luôn bị bỏ, kể cả khi tắt ô này.",
-      "Mỗi điểm dừng có nhãn mức nguy hiểm; mục mới \"Bỏ vì nguy hiểm\" liệt kê nơi bị loại và việc ở đó."
      ]
     }
    ]

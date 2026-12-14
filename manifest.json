@@ -189,14 +189,23 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.65.3",
+   "version": "8.65.4",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "9f59e548b4785f2795da316437d936c86aced1adade50a518031a3d04bc11c9c",
-   "size": 1485397,
+   "sha256": "d9f4545d26a18e0cf654f98e76a6d73c841fec8977e6436e22500300c2243cfd",
+   "size": 1488814,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.65.4",
+     "d": "",
+     "notes": [
+      "Kế hoạch đi không còn đưa vào tử địa (viền tím). Trước đây lộ trình có thể ghé một nơi tử địa nếu ở đó có tiệm bán món trong danh sách săn, việc đã nhận, hảo hữu, dấu dò hỏi hay bụi thuốc không ai canh. Ở tử địa, quái và biến cố theo linh áp của nơi đó; thu…",
+      "Ô mới ⚠ Tránh nơi nguy hiểm (mặc định bật): bỏ mọi nơi tử địa; ở Nghịch Thiên / Tuyệt Mệnh bỏ cả vùng Nguy hiểm (đỏ). Ở Tuyệt Mệnh tử địa luôn bị bỏ, kể cả khi tắt ô này.",
+      "Mỗi điểm dừng có nhãn mức nguy hiểm; mục mới \"Bỏ vì nguy hiểm\" liệt kê nơi bị loại và việc ở đó."
+     ]
+    },
     {
      "v": "8.65.3",
      "d": "",
@@ -222,18 +231,6 @@
      "notes": [
       "Theo bản game 14/12: dòng Được / Mất dưới lựa chọn sự kiện nay gộp phần \"một phần\" vào % bại khi lựa chọn đó không có kết quả \"một phần\" riêng (game tính là bại). Trước đây % bại ghi thấp hơn thật.",
       "Tab Dị hỏa và thẻ Cách nâng tỉ lệ đột phá: ghi rõ hỏa độc giảm chậm hơn ở cảnh giới cao (game 14/12: ×2 ở Nguyên Anh, ×4 ở Hóa Thần; số đọc thẳng từ game, có mod thêm cảnh giới thì theo số của mod)."
-     ]
-    },
-    {
-     "v": "8.65.0",
-     "d": "",
-     "notes": [
-      "Lối build mới \"Thiên Cơ · dồn chủ lực\" (ý tưởng từ mod Kinh Mạch Thiên Cơ của Phuong Ngo, viết lại theo kiểu Trợ lý) — có ở Kinh mạch, Lộ trình (1 bộ, 3 bộ, Tối ưu nhiều bộ) và Xếp thử bên Tư vấn build. Chấm theo sát thương thật của chủ lực K (đã nhân pháp…",
-      "Tuỳ chọn: chủ lực K (chọn món, hoặc tự động = chiêu công mạnh nhất), hướng (Pháp tu / Kiếm–Binh khí / Thể tu / Ngự linh / Cân bằng / tự động theo K), tâm pháp ngự linh bắt buộc (bất kỳ hoặc từng loại), đường tu và \"tính như đã thuần thục\" dùng chung ô sẵn có.",
-      "Tự do: tính trên lưới giả định — tô lại màu ô cho hợp món (chỉ dùng màu đã có trên lưới) và dời các huyệt đang mở về chủ lực rồi các món mạnh (giữ nguyên số huyệt). Ra ảnh lưới giả định, ảnh chỉ màu + huyệt, danh sách ô cần đổi màu / huyệt cần dời, và so vớ…",
-      "Giảm nén sửa lại: không hạ pháp lực hiệu dụng, không thêm nghịch, giữ sát thương chủ lực ≥ 100 / 95 / 90%; mục tiêu là bớt % pháp lực bị mất. Hiện pháp lực thô, sức chứa, phần mất, tỉ lệ giữ và số linh lực mỗi lượt còn thiếu để hết nén.",
-      "Toạ độ theo toàn khuôn (cột chữ, hàng số như Kinh Mạch Thiên Cơ); viền nâu = đường kinh lộ của món chính / chủ lực.",
-      "Danh sách bố cục: sao chép bộ đang xem dạng \"K. Tên — A1, A2 — xoay 90°\"; thẻ mới \"Nạp danh sách bố cục\" dán danh sách đó (từ Thiên Cơ hoặc Trợ lý) để xem, rồi Cải thiện tiếp / Giảm nén tiếp."
      ]
     }
    ]

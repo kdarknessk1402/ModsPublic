@@ -189,14 +189,26 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.65.4",
+   "version": "8.66.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "d9f4545d26a18e0cf654f98e76a6d73c841fec8977e6436e22500300c2243cfd",
-   "size": 1488814,
+   "sha256": "e224b983a557ded71910c998c767d12cae52138e844c925b417101a76302d759",
+   "size": 1501813,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.66.0",
+     "d": "",
+     "notes": [
+      "\"Theo mẫu của tôi\" chi tiết hơn (dùng chung ở Kinh mạch, Lộ trình, Thử món):",
+      "Các hàng hiệu ứng lẻ gộp thành Chiêu có hiệu ứng. Đặt \"ít nhất\" ≥ 1 thì hiện ô tick chọn nhiều loại: gây lên địch (Độc, Thiêu đốt, Xuất huyết, Phá giáp, Hàn khí, Tuyệt hồi, Phá thuẫn, Chậm chiêu, Đoạt linh, Dẫn bạo) và cho bản thân (Hồi xuân, Cường hóa, Ngự…",
+      "Ấn ký: đặt Gắn hoặc Kích nổ ≥ 1 thì chọn được loại ấn (Lôi ấn, Hồn ấn, Huyết ấn, Ẩm ấn, Kiếm ấn, các loại phù…, đọc từ dữ liệu game nên có cả món mod). Ô Kích nổ phải cùng loại với ấn đã gắn (mặc định bật).",
+      "Khống chế và Đánh lan chọn được phạm vi (đơn / lan / cả đám); Hồi máu chọn hồi bản thân hay cả đồng đội / đệ.",
+      "Ô mới Ưu tiên chiêu ăn khớp: chiêu mạnh hơn khi địch đang Xuất huyết, mang ấn, bị khống chế, mất thuẫn, hay Dẫn bạo đúng loại, chỉ được cộng khi trong bộ có chiêu tạo đúng điều kiện đó.",
+      "Bảng \"So với mẫu của bạn\" ghi thêm số chiêu từng loại hiệu ứng, ấn gắn / kích nổ, số chiêu ăn khớp."
+     ]
+    },
     {
      "v": "8.65.4",
      "d": "",
@@ -223,14 +235,6 @@
       "Khung tab (tùy chọn, nút) hiện ngay; bảng lộ trình mở dần, có số chặng đã xong (\"Đang mở lộ trình đã lưu… 5/15\"), máy không bị đứng ở \"Đang chuẩn bị…\".",
       "Lưới kinh mạch và chi tiết của từng cảnh giới / từng bộ chỉ dựng khi bạn bấm mở mục đó.",
       "Sửa: lộ trình khôi phục từ bản lưu từng ghi \"thắng 11/undefined thang trận\"."
-     ]
-    },
-    {
-     "v": "8.65.1",
-     "d": "",
-     "notes": [
-      "Theo bản game 14/12: dòng Được / Mất dưới lựa chọn sự kiện nay gộp phần \"một phần\" vào % bại khi lựa chọn đó không có kết quả \"một phần\" riêng (game tính là bại). Trước đây % bại ghi thấp hơn thật.",
-      "Tab Dị hỏa và thẻ Cách nâng tỉ lệ đột phá: ghi rõ hỏa độc giảm chậm hơn ở cảnh giới cao (game 14/12: ×2 ở Nguyên Anh, ×4 ở Hóa Thần; số đọc thẳng từ game, có mod thêm cảnh giới thì theo số của mod)."
      ]
     }
    ]

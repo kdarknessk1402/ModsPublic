@@ -17,8 +17,8 @@ Có bản mới thì Hub báo khi vào game; mở bảng Hub để xem nội dun
 
 | Mod | Bản | Tác giả | Đổi luật (khóa Tỉ thí khi bật) |
 |---|---|---|---|
-| Vạn Kiếp Đa Năng (nút nổi) | 4.33.4 | Kdarknessk, Vĩnh Sinh Giả | có |
-| Trợ lý Vạn Kiếp | 8.66.1 | Kdarknessk | không |
+| Vạn Kiếp Đa Năng (nút nổi) | 4.33.5 | Kdarknessk, Vĩnh Sinh Giả | có |
+| Trợ lý Vạn Kiếp | 8.66.2 | Kdarknessk | không |
 | Vạn Kiếp Luyện Hư | 2.6.2 | Kdarknessk | có |
 | Vạn Kiếp Đông Hoang | 2.2.2 | Kdarknessk | có |
 | Vạn Kiếp Luyện Ngục | 1.0.2 | Kdarknessk | có |

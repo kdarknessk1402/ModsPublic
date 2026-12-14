@@ -5,14 +5,23 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.33.4",
+   "version": "4.33.5",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "d21af54d0dad888959b936165771ac6d4f4634fb0aec4a8f46de8af3088ddfc8",
-   "size": 1210523,
+   "sha256": "6874f3ec86728546958a448a9346d1352e40539784f068d464d147ed4a87321a",
+   "size": 1228073,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.33.5",
+     "d": "2026-12-14",
+     "notes": [
+      "Vật phẩm khởi đầu → Thêm nhanh theo nhóm lọc chi tiết hơn: tên có / bỏ chữ (gõ không dấu được), cảnh giới cần, hệ (một trong / đủ / chỉ gồm / không hệ).",
+      "Mục Lọc chi tiết: có chiêu hay không, kiểu chiêu, hiệu ứng chiêu, đánh trúng, nhãn và bỏ nhãn, binh khí, nguồn (game gốc / từng mod), xếp theo phẩm / cảnh giới / tên / giá / loại.",
+      "Kết quả là danh sách có ô tích: bỏ tích món không muốn rồi mới thêm; nút Tích hết, Bỏ tích hết, Xóa lọc. Bộ lọc được nhớ cho lần sau."
+     ]
+    },
     {
      "v": "4.33.4",
      "d": "2026-12-14",
@@ -189,14 +198,21 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.66.1",
+   "version": "8.66.2",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "d9de117325005d41866dad6b04ed28b3942b470cc9d9059ead3bac74a18bb821",
-   "size": 1502615,
+   "sha256": "00d6ae0b2d5f5c603d5ce3f9cee97a351d012e7f2671f593ee0e7874795f7251",
+   "size": 1505444,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.66.2",
+     "d": "",
+     "notes": [
+      "Tab Tổng quan, dưới dòng Linh căn: thêm mục Sinh khắc linh căn tóm gọn từng hệ linh căn sinh gì, được gì sinh, khắc gì, bị gì khắc (hệ biến dị tính theo gốc như game: Lôi, Phong theo Mộc; Băng, Âm theo Thủy). Kèm gợi ý: hệ món nên dùng (hợp màu ô), món hệ n…"
+     ]
+    },
     {
      "v": "8.66.1",
      "d": "",
@@ -223,15 +239,6 @@
       "Kế hoạch đi không còn đưa vào tử địa (viền tím). Trước đây lộ trình có thể ghé một nơi tử địa nếu ở đó có tiệm bán món trong danh sách săn, việc đã nhận, hảo hữu, dấu dò hỏi hay bụi thuốc không ai canh. Ở tử địa, quái và biến cố theo linh áp của nơi đó; thu…",
       "Ô mới ⚠ Tránh nơi nguy hiểm (mặc định bật): bỏ mọi nơi tử địa; ở Nghịch Thiên / Tuyệt Mệnh bỏ cả vùng Nguy hiểm (đỏ). Ở Tuyệt Mệnh tử địa luôn bị bỏ, kể cả khi tắt ô này.",
       "Mỗi điểm dừng có nhãn mức nguy hiểm; mục mới \"Bỏ vì nguy hiểm\" liệt kê nơi bị loại và việc ở đó."
-     ]
-    },
-    {
-     "v": "8.65.3",
-     "d": "",
-     "notes": [
-      "Lộ trình 3 bộ: chạy lại riêng một bộ. Dưới bảng có nút \"Chạy lại riêng một bộ: Bộ 1 / Bộ 2 / Bộ 3\". Bấm bộ nào thì chỉ tính lại bộ đó theo cấu hình bộ đó đang chọn (kiểu xếp, món chính…) và khoảng cảnh giới, tốc độ, giới hạn giờ đang chọn; 2 bộ kia giữ nguy…",
-      "Dồn món chính theo từng chặng, vẫn nối tiếp. Lập từng chặng mà đổi món chính giữa các lần lập (1 bộ hay 3 bộ) thì lộ trình nối tiếp: chặng sau xuất phát từ bộ của cảnh giới liền trước, mỗi cảnh giới giữ món chính đã dùng lúc tính nó và ghi \"★ Món chính chặn…",
-      "Sửa: ở chế độ 3 bộ, có lúc bảng cũ bị thay mà không báo gì. Nay nếu không ghép được thì ghi rõ \"đã lập mới — bảng cũ được thay\"."
      ]
     }
    ]

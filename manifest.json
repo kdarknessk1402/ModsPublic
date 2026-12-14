@@ -198,14 +198,25 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.66.3",
+   "version": "8.66.4",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "351c05e0a0d4cb56be5f49d29c83a58a1df6de388d8a48c6a76520a3dfb4200f",
-   "size": 1507066,
+   "sha256": "0215bdea7a75e1dee499147041c4dabca7284a1a8d7da7e1625d3738e9297fc1",
+   "size": 1513293,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.66.4",
+     "d": "",
+     "notes": [
+      "Lộ trình luôn nối tiếp. Trước đây chỉ cần lệch một tùy chọn so với lần lập trước (kể cả ô \"Phong cách\" ở trên cùng như \"Theo mẫu của tôi\", ô Đường, ô hệ đang tắt) là tool xoá cả bảng rồi lập lại từ đầu. Nay đổi món chính, đổi kiểu một bộ hay đổi tùy chọn vẫ…",
+      "Chế độ 3 bộ ẩn các ô chỉ dùng cho 1 bộ (phong cách, đường, kiểu trận, ma niệm…) — chọn riêng cho từng bộ ở dưới. Hộp \"Theo mẫu của tôi\" hiện khi có bộ chọn kiểu đó.",
+      "Ô Từ … đến, Nhanh / Vừa / Kỹ và giới hạn giờ chuyển xuống ngay dưới khu chọn 3 bộ.",
+      "Chạy lại riêng một bộ không còn đòi tùy chọn chung như lúc lập.",
+      "Lên cảnh giới rồi, các cảnh giới đã qua vẫn giữ trong mục Cảnh giới đã qua để xem lại (không tính vào món cần kiếm)."
+     ]
+    },
     {
      "v": "8.66.3",
      "d": "",
@@ -226,18 +237,6 @@
      "d": "",
      "notes": [
       "Sửa: kiểu xếp Cấu rỉa · hút máu đếm nhầm chiêu đốt ma niệm của tà công (Quỷ Khốc Thuật, Thi Sát Trảo…) là chiêu gây sát thương theo lượt, nên hay xếp các chiêu này lên trước. Nay chỉ tính hiệu ứng Độc / Thiêu đốt / Xuất huyết thật, theo tỉ lệ trúng, sức và…"
-     ]
-    },
-    {
-     "v": "8.66.0",
-     "d": "",
-     "notes": [
-      "\"Theo mẫu của tôi\" chi tiết hơn (dùng chung ở Kinh mạch, Lộ trình, Thử món):",
-      "Các hàng hiệu ứng lẻ gộp thành Chiêu có hiệu ứng. Đặt \"ít nhất\" ≥ 1 thì hiện ô tick chọn nhiều loại: gây lên địch (Độc, Thiêu đốt, Xuất huyết, Phá giáp, Hàn khí, Tuyệt hồi, Phá thuẫn, Chậm chiêu, Đoạt linh, Dẫn bạo) và cho bản thân (Hồi xuân, Cường hóa, Ngự…",
-      "Ấn ký: đặt Gắn hoặc Kích nổ ≥ 1 thì chọn được loại ấn (Lôi ấn, Hồn ấn, Huyết ấn, Ẩm ấn, Kiếm ấn, các loại phù…, đọc từ dữ liệu game nên có cả món mod). Ô Kích nổ phải cùng loại với ấn đã gắn (mặc định bật).",
-      "Khống chế và Đánh lan chọn được phạm vi (đơn / lan / cả đám); Hồi máu chọn hồi bản thân hay cả đồng đội / đệ.",
-      "Ô mới Ưu tiên chiêu ăn khớp: chiêu mạnh hơn khi địch đang Xuất huyết, mang ấn, bị khống chế, mất thuẫn, hay Dẫn bạo đúng loại, chỉ được cộng khi trong bộ có chiêu tạo đúng điều kiện đó.",
-      "Bảng \"So với mẫu của bạn\" ghi thêm số chiêu từng loại hiệu ứng, ấn gắn / kích nổ, số chiêu ăn khớp."
      ]
     }
    ]

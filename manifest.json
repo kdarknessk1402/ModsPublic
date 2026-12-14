@@ -1,18 +1,26 @@
 {
  "name": "Vạn Kiếp Mods",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "mods": [
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.33.3",
+   "version": "4.33.4",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "af1b19338cc55da6dc5b4dc106e94bc1fd2d753ad43ba6e80e203c3b17e4ca1b",
-   "size": 1206867,
+   "sha256": "d21af54d0dad888959b936165771ac6d4f4634fb0aec4a8f46de8af3088ddfc8",
+   "size": 1210523,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.33.4",
+     "d": "2026-12-14",
+     "notes": [
+      "Theo bản game 14/12: Lá chắn thể chất chạy lại được (từ khi game đổi cách nén save nó không đổi được gì, kể cả trên web); nay dùng bộ mã save của game.",
+      "Lá chắn và các chỗ Đa Năng tự sửa bản lưu đọc / ghi đúng chỗ game lưu save: bản desktop và app Android của game từ 14/12 lưu save ra file riêng. Chơi trên web thì như cũ."
+     ]
+    },
     {
      "v": "4.33.3",
      "d": "2026-12-13",
@@ -181,14 +189,22 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.65.0",
+   "version": "8.65.1",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "2e1a130c052e03c97fb1ea3be99871c9604305e429bfd9f10736a1428c3473a5",
-   "size": 1471065,
+   "sha256": "a99c616d7c5969dc58c7edabdde5848565f4b0f75885aabaf9744eaf1858b074",
+   "size": 1472656,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.65.1",
+     "d": "",
+     "notes": [
+      "Theo bản game 14/12: dòng Được / Mất dưới lựa chọn sự kiện nay gộp phần \"một phần\" vào % bại khi lựa chọn đó không có kết quả \"một phần\" riêng (game tính là bại). Trước đây % bại ghi thấp hơn thật.",
+      "Tab Dị hỏa và thẻ Cách nâng tỉ lệ đột phá: ghi rõ hỏa độc giảm chậm hơn ở cảnh giới cao (game 14/12: ×2 ở Nguyên Anh, ×4 ở Hóa Thần; số đọc thẳng từ game, có mod thêm cảnh giới thì theo số của mod)."
+     ]
+    },
     {
      "v": "8.65.0",
      "d": "",
@@ -219,28 +235,27 @@
       "Chế độ Dồn món chính (Kinh mạch, Lộ trình, Tối ưu 3 bộ) có ô tick Giữ khung sống: bắt buộc đủ linh lực cho mọi chiêu, có chiêu hồi máu và chiêu thuẫn / chiêu thủ, đẩy máu hiệu dụng (khí huyết và hộ thể) và hồi linh lực lên cao, giữ đủ những thứ đó rồi mới d…",
       "Kết quả Dồn món chính khi bật có thêm bảng Khung sống (hồi máu, thuẫn, linh lực / tổng phí chiêu, hộ thể, khí huyết, hồi linh lực — đang xếp so với bản mới); Lộ trình ghi tóm tắt ở từng chặng."
      ]
-    },
-    {
-     "v": "8.63.1",
-     "d": "",
-     "notes": [
-      "Lộ trình: nút Tối ưu tối đa ở cảnh giới cao (Luyện Hư, Hợp Thể, Đại Thừa) chạy rất lâu, điện thoại hơn 10 phút vẫn chưa tới 30%. Nay chạy theo vòng: mỗi vòng khoảng 1,5 phút, bắt đầu từ bộ tốt nhất đang có, tối đa 4 vòng, tự dừng khi một vòng không mạnh hơn…",
-      "\"Tối ưu thêm\" và \"Tối ưu tối đa\" không còn xếp lại từ lưới trống (vốn chậm nhất mà hiếm khi hơn), dồn giờ vào tinh chỉnh bộ đang có."
-     ]
     }
    ]
   },
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "2.6.1",
+   "version": "2.6.2",
    "file": "mods/vk_luyen_hu.zip",
-   "sha256": "a52ccec0600bf0af3033504107f591cef930cc982a41232f0bf6a1937c6e727f",
-   "size": 6429188,
+   "sha256": "1d3aaf3cdb50e2363ba2bf568dc823caac3a12a77c9e088d431fa48b1a837794",
+   "size": 6430468,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "2.6.2",
+     "d": "2026-12-14",
+     "notes": [
+      "Theo bản game 14/12 (hỏa độc giảm chậm hơn ở cảnh giới cao: Nguyên Anh ×2, Hóa Thần ×4): đặt số riêng cho cảnh giới mới — Luyện Hư ×6, Hợp Thể ×8, Đại Thừa ×10, Độ Kiếp ×12. Bản game cũ chưa có luật này thì mod bỏ qua."
+     ]
+    },
     {
      "v": "2.6.1",
      "d": "2026-12-13",

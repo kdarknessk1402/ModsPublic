@@ -207,14 +207,21 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.67.0",
+   "version": "8.67.1",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "a510f13873a3df46cca08ae4de7e77f9bf8dfee98f10e0a4b0af102ab112e939",
-   "size": 1532309,
+   "sha256": "f007a7c0cb9fcc084893cbc2630e7ee0573218c585ca58366f5dbd17ae323379",
+   "size": 1535633,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.67.1",
+     "d": "",
+     "notes": [
+      "Kế hoạch đi bỏ việc phải giết loài mang nhân quả: nơi hái thuốc có Hạc canh giữ, bãi săn mà con kế tiếp là Hạc (Bạch Hạc Linh, Thanh Vũ Hạc, Lăng Vân Hạc, Đan Đỉnh Hạc: 30% mất 1 khí vận; Cửu Cao Tiên Hạc: 50%) không còn đưa vào lộ trình. Kết quả có mục \"Bỏ…"
+     ]
+    },
     {
      "v": "8.67.0",
      "d": "",
@@ -241,14 +248,6 @@
       "Ô Từ … đến, Nhanh / Vừa / Kỹ và giới hạn giờ chuyển xuống ngay dưới khu chọn 3 bộ.",
       "Chạy lại riêng một bộ không còn đòi tùy chọn chung như lúc lập.",
       "Lên cảnh giới rồi, các cảnh giới đã qua vẫn giữ trong mục Cảnh giới đã qua để xem lại (không tính vào món cần kiếm)."
-     ]
-    },
-    {
-     "v": "8.66.3",
-     "d": "",
-     "notes": [
-      "Đường chỉ dẫn không còn dẫn qua tử địa (viền tím). Đường vẽ trên bản đồ của Kế hoạch đi và tab Chỉ đường cắt quãng đường thành các chặng ngắn để khỏi bị chặn giữa đường; trước đây các chỗ dừng giữa chặng vẫn có thể là nơi tử địa (chỉ bị tính \"xa hơn\" một ch…",
-      "Không còn chỗ dừng an toàn thì tool cho đi một chặng dài và ghi \"chặng dài, có thể bị chặn giữa đường\" thay vì dẫn qua ô tím."
      ]
     }
    ]

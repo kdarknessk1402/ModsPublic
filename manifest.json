@@ -5,14 +5,22 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.33.8",
+   "version": "4.33.9",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "19d207f408fed5f56490d4af71f4534e37ab86a24da44a62cd15bc22e7ca801d",
-   "size": 1270953,
+   "sha256": "71f085b8a86eea907a20187d261ffd37cf67c9972f7567b0d349a68ecf23e1f7",
+   "size": 1277890,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.33.9",
+     "d": "2026-12-15",
+     "notes": [
+      "Thêm nhanh theo nhóm (Vật phẩm khởi đầu) có hàng Nhãn riêng, luôn hiện dưới hàng Hệ: bấm nhãn 1 lần = cần có, 2 lần = loại bỏ, 3 lần = bỏ chọn; chọn được nhiều nhãn cùng lúc (vd cần Kiếm tu, loại Ma tu).",
+      "Cách khớp: có một nhãn / có đủ / chỉ gồm các nhãn đã chọn / chỉ món không nhãn / món có nhãn bất kỳ. Số cạnh nhãn tính theo loại đang chọn, có ô tìm nhãn, mỗi dòng kết quả ghi nhãn của món."
+     ]
+    },
     {
      "v": "4.33.8",
      "d": "2026-12-15",

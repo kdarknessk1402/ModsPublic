@@ -207,14 +207,23 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.68.0",
+   "version": "8.68.1",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "22b1bd32507ff27fe449e926075e2c500df5d4152c383869330a569f7724041c",
-   "size": 1569285,
+   "sha256": "d599dad872a575bec8fd8435d1c6e0e58bb432376f31a5de7297903493386ea2",
+   "size": 1570677,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.68.1",
+     "d": "",
+     "notes": [
+      "Sửa: chọn \"Chống chịu · hồi máu\" hoặc tick \"Giảm dame nhận vào càng nhiều càng tốt\" mà xếp ra hộ thể / khí huyết rất thấp. Trước đây hộ thể gần như không được tính khi chấm (lấy 0,25 thay vì 25%), còn ô \"Giảm dame\" của mẫu chỉ cộng rất ít và bỏ qua khí huyế…",
+      "Nay tool chấm theo máu hiệu dụng = khí huyết ÷ (1 − hộ thể), dùng đúng hộ thể game tính (dưới 30% giữ nguyên, trên 30% nén dần về trần 60%). Chống chịu cộng thêm theo từng % hộ thể; ở mẫu, +10% hộ thể đáng ngang một chiêu. Mẫu vẫn giữ đủ số chiêu tối thiểu…",
+      "Bảng so sánh kinh mạch: hộ thể ghi theo %, thêm dòng Máu hiệu dụng trước → sau."
+     ]
+    },
     {
      "v": "8.68.0",
      "d": "",
@@ -242,13 +251,6 @@
       "Tab mới Thập Đại Trùng Bảng (nhóm Chiến đấu): 10 loài trong Kỳ trùng bảng của game theo hạng, đã gặp chưa, đang nuôi, lời đồn, trứng riêng của loài rơi từ quái / sự kiện nào (kèm tỉ lệ, điều kiện), đường tiến hóa và liệu cho ăn (đánh dấu liệu đã đủ), loài t…",
       "Tab Thể chất: lưới kinh mạch chỉ vẽ khi mở thẻ (mở tab nhanh hơn). Bản cá nhân: sửa bấm mục Thể chất lại mở ra Tra cứu sự kiện · quái (hai mục trùng mã).",
       "Ngự linh tra cứu (bản cá nhân): kỳ trùng ghi rõ không bắt được, không rơi trứng (trước ghi nhầm tỉ lệ bắt)."
-     ]
-    },
-    {
-     "v": "8.66.5",
-     "d": "",
-     "notes": [
-      "Đối thủ của lựa chọn sự kiện luôn hiện: dòng \"Được / Mất\" dưới lựa chọn (và thẻ Sự kiện đang mở) ghi rõ *Giao chiến: tên đối thủ (cảnh giới) · độ hiểm*, kể cả khi thần thức chưa đủ (game chỉ ghi \"thần thức không dò ra\"). Có cả trận chỉ xảy ra khi bại / khi…"
      ]
     }
    ]

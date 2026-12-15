@@ -207,14 +207,21 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.66.4",
+   "version": "8.66.5",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "0215bdea7a75e1dee499147041c4dabca7284a1a8d7da7e1625d3738e9297fc1",
-   "size": 1513293,
+   "sha256": "945e3b1627dfa1c38a238ad7bc4b7aa341cd5f1d712ca7e608aa4fc385dcabe2",
+   "size": 1516163,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.66.5",
+     "d": "",
+     "notes": [
+      "Đối thủ của lựa chọn sự kiện luôn hiện: dòng \"Được / Mất\" dưới lựa chọn (và thẻ Sự kiện đang mở) ghi rõ *Giao chiến: tên đối thủ (cảnh giới) · độ hiểm*, kể cả khi thần thức chưa đủ (game chỉ ghi \"thần thức không dò ra\"). Có cả trận chỉ xảy ra khi bại / khi…"
+     ]
+    },
     {
      "v": "8.66.4",
      "d": "",
@@ -239,13 +246,6 @@
      "d": "",
      "notes": [
       "Tab Tổng quan, dưới dòng Linh căn: thêm mục Sinh khắc linh căn tóm gọn từng hệ linh căn sinh gì, được gì sinh, khắc gì, bị gì khắc (hệ biến dị tính theo gốc như game: Lôi, Phong theo Mộc; Băng, Âm theo Thủy). Kèm gợi ý: hệ món nên dùng (hợp màu ô), món hệ n…"
-     ]
-    },
-    {
-     "v": "8.66.1",
-     "d": "",
-     "notes": [
-      "Sửa: kiểu xếp Cấu rỉa · hút máu đếm nhầm chiêu đốt ma niệm của tà công (Quỷ Khốc Thuật, Thi Sát Trảo…) là chiêu gây sát thương theo lượt, nên hay xếp các chiêu này lên trước. Nay chỉ tính hiệu ứng Độc / Thiêu đốt / Xuất huyết thật, theo tỉ lệ trúng, sức và…"
      ]
     }
    ]

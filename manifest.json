@@ -5,14 +5,23 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.33.6",
+   "version": "4.33.7",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "4125645990c8cab06861d6fa14c9560c5c044bd8e632134028f9515b8ad070df",
-   "size": 1232533,
+   "sha256": "87093fb2acbbd2c0c39f745b8a8dbd6e91c2dfb4b3576b0671a8dd16a60d04fc",
+   "size": 1263230,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.33.7",
+     "d": "2026-12-15",
+     "notes": [
+      "Tinh chỉnh vật phẩm có phần Tùy chọn như Tạo đồ từ đầu: sửa thẳng tên, mô tả, tên chiêu; hệ và hình mảnh 5×5; có / không chiêu; dạng chiêu, phạm vi, tỉ lệ và số lượt khống chế; vũ khí, giới ngôn, tế huyết, huyết tế; nhãn phái / tà; gợi ý Bảo lục ở phẩm 8; Pháp lực % và chỉ số cộng theo điểm.",
+      "Khung hợp lệ hiện ngay khi sửa và nút Kiểm bằng game; khi Lưu vẫn kiểm bằng bộ kiểm của game và đưa uy / phí về khung của phẩm. Giới ngôn tự thêm nhãn Nho, tế huyết / huyết tế tự thêm nhãn Ma. Loại chỉ đổi được ở món tự tạo.",
+      "Đổi hình món đang gắn kinh mạch: nhắc trước khi lưu; tải lại xong món không còn vừa được dời chỗ hoặc về túi (Trả bố cục cũ để lấy lại). Sửa: Liễm tức tính bằng điểm (trước hiện như %)."
+     ]
+    },
     {
      "v": "4.33.6",
      "d": "2026-12-14",

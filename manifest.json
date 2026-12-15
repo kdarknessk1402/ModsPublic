@@ -207,14 +207,26 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.68.1",
+   "version": "8.69.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "d599dad872a575bec8fd8435d1c6e0e58bb432376f31a5de7297903493386ea2",
-   "size": 1570677,
+   "sha256": "de85e91987253cda85fc8720248aec9bfa4c9e25309428917ee841f20d757482",
+   "size": 1588191,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.69.0",
+     "d": "",
+     "notes": [
+      "Bí cảnh: hướng dẫn từng bước. Lộ trình tối ưu có thêm khung ▶ Bước tiếp theo: bấm vào khu nào trên bản đồ bí cảnh, đi mấy ngày, trên đường đi ngang chỗ nào.",
+      "Mỗi chặng có dòng 👉 Tới nơi chọn \"…\": lựa chọn nên bấm trong sự kiện của khu, kèm cách làm:",
+      "Trò (Giải trận, Phá cơ quan, Truy tung, Tiềm hành, Điều tra, Tranh đoạt): luật chơi tóm tắt, được gì khi làm tốt nhất, mất gì khi hỏng, và tỉ lệ nếu phó mặc (để game tự giải) tính bằng đúng hàm game theo chỉ số của bạn.",
+      "Phép thử: tỉ lệ thành thật. Khu phải đánh: đối thủ và độ khó.",
+      "Các lựa chọn còn lại xem trong \"Lựa chọn khác\".",
+      "Sửa: khung lời giải Truy tung báo \"chưa mở hàm\" trên game bản 15/12 (game dời hàm), nay chạy lại."
+     ]
+    },
     {
      "v": "8.68.1",
      "d": "",
@@ -241,16 +253,6 @@
      "d": "",
      "notes": [
       "Kế hoạch đi bỏ việc phải giết loài mang nhân quả: nơi hái thuốc có Hạc canh giữ, bãi săn mà con kế tiếp là Hạc (Bạch Hạc Linh, Thanh Vũ Hạc, Lăng Vân Hạc, Đan Đỉnh Hạc: 30% mất 1 khí vận; Cửu Cao Tiên Hạc: 50%) không còn đưa vào lộ trình. Kết quả có mục \"Bỏ…"
-     ]
-    },
-    {
-     "v": "8.67.0",
-     "d": "",
-     "notes": [
-      "Chế độ máy yếu (ô ⚡ cuối tab Tổng quan; bản cá nhân có thêm ở tab Hệ thống): nhắc việc / báo đạo chướng / báo món muốn có kiểm thưa hơn, tắt gợi ý nước đi nổi trong trận và tự dò Gợi ý mua ở chợ, Tổng quan chỉ tự tính Việc nên làm (gợi ý trận + kết quả lựa…",
-      "Tab mới Thập Đại Trùng Bảng (nhóm Chiến đấu): 10 loài trong Kỳ trùng bảng của game theo hạng, đã gặp chưa, đang nuôi, lời đồn, trứng riêng của loài rơi từ quái / sự kiện nào (kèm tỉ lệ, điều kiện), đường tiến hóa và liệu cho ăn (đánh dấu liệu đã đủ), loài t…",
-      "Tab Thể chất: lưới kinh mạch chỉ vẽ khi mở thẻ (mở tab nhanh hơn). Bản cá nhân: sửa bấm mục Thể chất lại mở ra Tra cứu sự kiện · quái (hai mục trùng mã).",
-      "Ngự linh tra cứu (bản cá nhân): kỳ trùng ghi rõ không bắt được, không rơi trứng (trước ghi nhầm tỉ lệ bắt)."
      ]
     }
    ]

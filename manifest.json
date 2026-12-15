@@ -207,14 +207,26 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.67.1",
+   "version": "8.68.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "f007a7c0cb9fcc084893cbc2630e7ee0573218c585ca58366f5dbd17ae323379",
-   "size": 1535633,
+   "sha256": "22b1bd32507ff27fe449e926075e2c500df5d4152c383869330a569f7724041c",
+   "size": 1569285,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.68.0",
+     "d": "",
+     "notes": [
+      "Tab Bí cảnh tối ưu hơn. Khi đang ở trong bí cảnh có thêm Lộ trình tối ưu, chọn được 3 kiểu:",
+      "An toàn: chỉ ghé khu dễ thắng hoặc không có trận, bỏ khu Nguy hiểm / Tử địa, khu rút máu, khu chưa rõ, khu sắp bị thú triều / sét quét; chừa 2 ngày.",
+      "Vơ đồ: ghé được càng nhiều khu đáng giá càng tốt trong số ngày còn lại, chỉ bỏ khu Tử địa; chừa 1 ngày.",
+      "Nhanh: chỉ mảnh mục tiêu, ấn cơ duyên, khu đích (và chủ lõi nếu cửa cần) rồi ra.",
+      "Nhãn nhánh: game chia bản đồ bí cảnh thành nhiều nhánh, mỗi nhánh một kiểu — Chiến (nhiều hang quái, tinh anh dày), Dược (nhiều vườn thuốc, điện cổ), Hiểm (nhiều cấm chế, ngục giam, hiệu ứng xấu, khu chưa rõ), Ngắn (ít khu nhưng tinh anh dày nhất). Trợ lý g…",
+      "Đánh thử khu có trận (tinh anh, hang quái, chủ lõi…): Dễ thắng / Ngang sức / Nguy hiểm / Tử địa theo đúng phép tính của game, kèm tên và cảnh giới đối thủ, phần sức bị ép (áp chế theo tầng, thiếu mảnh, vùng áp chế). Bảng \"Tất cả khu còn lại\" có ngày đi, ngà…"
+     ]
+    },
     {
      "v": "8.67.1",
      "d": "",
@@ -237,17 +249,6 @@
      "d": "",
      "notes": [
       "Đối thủ của lựa chọn sự kiện luôn hiện: dòng \"Được / Mất\" dưới lựa chọn (và thẻ Sự kiện đang mở) ghi rõ *Giao chiến: tên đối thủ (cảnh giới) · độ hiểm*, kể cả khi thần thức chưa đủ (game chỉ ghi \"thần thức không dò ra\"). Có cả trận chỉ xảy ra khi bại / khi…"
-     ]
-    },
-    {
-     "v": "8.66.4",
-     "d": "",
-     "notes": [
-      "Lộ trình luôn nối tiếp. Trước đây chỉ cần lệch một tùy chọn so với lần lập trước (kể cả ô \"Phong cách\" ở trên cùng như \"Theo mẫu của tôi\", ô Đường, ô hệ đang tắt) là tool xoá cả bảng rồi lập lại từ đầu. Nay đổi món chính, đổi kiểu một bộ hay đổi tùy chọn vẫ…",
-      "Chế độ 3 bộ ẩn các ô chỉ dùng cho 1 bộ (phong cách, đường, kiểu trận, ma niệm…) — chọn riêng cho từng bộ ở dưới. Hộp \"Theo mẫu của tôi\" hiện khi có bộ chọn kiểu đó.",
-      "Ô Từ … đến, Nhanh / Vừa / Kỹ và giới hạn giờ chuyển xuống ngay dưới khu chọn 3 bộ.",
-      "Chạy lại riêng một bộ không còn đòi tùy chọn chung như lúc lập.",
-      "Lên cảnh giới rồi, các cảnh giới đã qua vẫn giữ trong mục Cảnh giới đã qua để xem lại (không tính vào món cần kiếm)."
      ]
     }
    ]

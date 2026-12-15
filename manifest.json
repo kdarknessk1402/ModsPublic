@@ -207,14 +207,24 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.66.5",
+   "version": "8.67.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "945e3b1627dfa1c38a238ad7bc4b7aa341cd5f1d712ca7e608aa4fc385dcabe2",
-   "size": 1516163,
+   "sha256": "a510f13873a3df46cca08ae4de7e77f9bf8dfee98f10e0a4b0af102ab112e939",
+   "size": 1532309,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.67.0",
+     "d": "",
+     "notes": [
+      "Chế độ máy yếu (ô ⚡ cuối tab Tổng quan; bản cá nhân có thêm ở tab Hệ thống): nhắc việc / báo đạo chướng / báo món muốn có kiểm thưa hơn, tắt gợi ý nước đi nổi trong trận và tự dò Gợi ý mua ở chợ, Tổng quan chỉ tự tính Việc nên làm (gợi ý trận + kết quả lựa…",
+      "Tab mới Thập Đại Trùng Bảng (nhóm Chiến đấu): 10 loài trong Kỳ trùng bảng của game theo hạng, đã gặp chưa, đang nuôi, lời đồn, trứng riêng của loài rơi từ quái / sự kiện nào (kèm tỉ lệ, điều kiện), đường tiến hóa và liệu cho ăn (đánh dấu liệu đã đủ), loài t…",
+      "Tab Thể chất: lưới kinh mạch chỉ vẽ khi mở thẻ (mở tab nhanh hơn). Bản cá nhân: sửa bấm mục Thể chất lại mở ra Tra cứu sự kiện · quái (hai mục trùng mã).",
+      "Ngự linh tra cứu (bản cá nhân): kỳ trùng ghi rõ không bắt được, không rơi trứng (trước ghi nhầm tỉ lệ bắt)."
+     ]
+    },
     {
      "v": "8.66.5",
      "d": "",
@@ -239,13 +249,6 @@
      "notes": [
       "Đường chỉ dẫn không còn dẫn qua tử địa (viền tím). Đường vẽ trên bản đồ của Kế hoạch đi và tab Chỉ đường cắt quãng đường thành các chặng ngắn để khỏi bị chặn giữa đường; trước đây các chỗ dừng giữa chặng vẫn có thể là nơi tử địa (chỉ bị tính \"xa hơn\" một ch…",
       "Không còn chỗ dừng an toàn thì tool cho đi một chặng dài và ghi \"chặng dài, có thể bị chặn giữa đường\" thay vì dẫn qua ô tím."
-     ]
-    },
-    {
-     "v": "8.66.2",
-     "d": "",
-     "notes": [
-      "Tab Tổng quan, dưới dòng Linh căn: thêm mục Sinh khắc linh căn tóm gọn từng hệ linh căn sinh gì, được gì sinh, khắc gì, bị gì khắc (hệ biến dị tính theo gốc như game: Lôi, Phong theo Mộc; Băng, Âm theo Thủy). Kèm gợi ý: hệ món nên dùng (hợp màu ô), món hệ n…"
      ]
     }
    ]

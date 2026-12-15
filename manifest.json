@@ -1,6 +1,6 @@
 {
  "name": "Vạn Kiếp Mods",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "mods": [
   {
    "id": "hon_don_dao_thai",
@@ -786,6 +786,28 @@
       "Giải thích từng dòng và gợi ý cách nâng tỉ lệ (tính bằng hàm của game).",
       "Sửa: bảng \"Mọi cảnh giới\" ở dòng cảnh giới kế tiếp từng hiện số gieo *sau* số đang chờ (đọc chuỗi gieo hai lần); nay khớp với số ở trên.",
       "Đã thử trên game: 8/8 lần đột phá và 6/6 lần trùng kết dự đoán đúng thành / bại / phẩm."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vk_muot",
+   "name": "Vạn Kiếp Mượt",
+   "version": "1.0.0",
+   "file": "mods/vk_muot.zip",
+   "sha256": "5158144f5324b67208fbb6731fb853ed4ed2fafc77ca30864f7f888acb92c58a",
+   "size": 21261,
+   "rules": false,
+   "desc": "Giảm giật lag cho máy yếu: hạ trần khung hình bản đồ (tới 15, game chỉ cho từ 30), làm chậm hoặc tắt mây / chim / sóng / hạt trên bản đồ, tự hạ thêm khi treo máy, dừng vẽ bản đồ khi có bảng che trên điện thoại; tắt chữ số bay, hình chiêu bay, rung trong trận, màn đột phá gọn, dừng hiệu ứng lặp, bỏ làm mờ nền. Nút Máy yếu bật hết một lần, có khung đo khung hình và số ô túi đồ. Đổi là có tác dụng ngay. Không đổi save, không đổi luật.",
+   "author": "Tác giả: Kdarknessk",
+   "changes": [
+    {
+     "v": "1.0.0",
+     "d": "",
+     "notes": [
+      "Bản đầu: trần khung hình bản đồ 15–45, làm chậm / tắt hoạt cảnh bản đồ, hạ thêm khi treo máy, dừng vẽ bản đồ khi có bảng che trên điện thoại.",
+      "Tắt chữ số bay, hình chiêu bay, rung trong trận; màn đột phá gọn; giảm chuyển động giao diện; bỏ làm mờ nền.",
+      "Nút Máy yếu bật hết một lần, nhắc tải lại trang sau nhiều giờ, khung đo khung hình / số phần tử / số ô túi đồ."
      ]
     }
    ]

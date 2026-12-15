@@ -32,6 +32,7 @@ Có bản mới thì Hub báo khi vào game; mở bảng Hub để xem nội dun
 | VK Mod Gọn | 1.0.2 | Kdarknessk | không |
 | Tự Trồng Trọt — Trận Bàn Dục Linh | 0.4.1 | RienTheCat | có |
 | Vạn Kiếp Tỉ Lệ Đột Phá | 1.1.3 | Kdarknessk | không |
+| Vạn Kiếp Mượt | 1.0.0 | Kdarknessk | không |
 
 Mỗi mod có file tên cố định trong `mods/` và bản lưu theo số phiên bản trong `ban-cu/`.
 

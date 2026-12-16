@@ -1,6 +1,6 @@
 {
  "name": "Vạn Kiếp Mods",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "mods": [
   {
    "id": "hon_don_dao_thai",
@@ -232,14 +232,26 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.69.0",
+   "version": "8.70.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "de85e91987253cda85fc8720248aec9bfa4c9e25309428917ee841f20d757482",
-   "size": 1588191,
+   "sha256": "6976eec454ef11e6e123b81d6a80c8e3903195a1dd14ea7c230bbae448d68b2e",
+   "size": 1592145,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.70.0",
+     "d": "",
+     "notes": [
+      "Dòng \"Được / Mất\" dưới lựa chọn sự kiện tính đúng hơn:",
+      "Lựa chọn dẫn vào trận (săn yêu, lùng con đầu đàn, ra tay…): Trợ lý chạy thử luôn trận thắng nên ghi được phần thưởng, đánh dấu (nếu thắng): yêu đan, yêu tài, linh thạch, tu vi.",
+      "Nay hiện cả danh vọng (trước luôn thiếu), cống tích tông môn, vào / rời tông, đổi thể chất, linh căn, điểm ý cảnh, dị hỏa.",
+      "Sự kiện có người qua đường (lão, ông bà…): linh thạch trước ghi gấp khoảng 3 lần thật, nay khớp.",
+      "Dòng khớp với nút theo cả câu trước, nên hai nút mở đầu giống nhau không bị đặt nhầm.",
+      "Săn yêu ở hoang dã: gặp con khác thì dòng tính lại theo con mới (trước giữ dòng của con cũ vì cùng sự kiện, cùng năm)."
+     ]
+    },
     {
      "v": "8.69.0",
      "d": "",
@@ -271,13 +283,6 @@
       "Nhanh: chỉ mảnh mục tiêu, ấn cơ duyên, khu đích (và chủ lõi nếu cửa cần) rồi ra.",
       "Nhãn nhánh: game chia bản đồ bí cảnh thành nhiều nhánh, mỗi nhánh một kiểu — Chiến (nhiều hang quái, tinh anh dày), Dược (nhiều vườn thuốc, điện cổ), Hiểm (nhiều cấm chế, ngục giam, hiệu ứng xấu, khu chưa rõ), Ngắn (ít khu nhưng tinh anh dày nhất). Trợ lý g…",
       "Đánh thử khu có trận (tinh anh, hang quái, chủ lõi…): Dễ thắng / Ngang sức / Nguy hiểm / Tử địa theo đúng phép tính của game, kèm tên và cảnh giới đối thủ, phần sức bị ép (áp chế theo tầng, thiếu mảnh, vùng áp chế). Bảng \"Tất cả khu còn lại\" có ngày đi, ngà…"
-     ]
-    },
-    {
-     "v": "8.67.1",
-     "d": "",
-     "notes": [
-      "Kế hoạch đi bỏ việc phải giết loài mang nhân quả: nơi hái thuốc có Hạc canh giữ, bãi săn mà con kế tiếp là Hạc (Bạch Hạc Linh, Thanh Vũ Hạc, Lăng Vân Hạc, Đan Đỉnh Hạc: 30% mất 1 khí vận; Cửu Cao Tiên Hạc: 50%) không còn đưa vào lộ trình. Kết quả có mục \"Bỏ…"
      ]
     }
    ]

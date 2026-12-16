@@ -257,14 +257,21 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.71.0",
+   "version": "8.71.1",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "53e14eb93a961ca9e32ff0923f26159cf3fee51368ee7a290d303077fedb31ed",
-   "size": 1605692,
+   "sha256": "4a7377f12a165531945e7e185b1dfcacb1fcda512b1c3b230736c8c8a52b625d",
+   "size": 1610631,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.71.1",
+     "d": "",
+     "notes": [
+      "Lộ trình ở Luyện Hư, Hợp Thể, Đại Thừa thấy lưới kinh mạch đã nới khi bật Vạn Kiếp Luyện Hư (kinh mạch \"Mở rộng\"), cả khi nhân vật còn dưới Luyện Hư. Trước đây Luyện Hư chỉ nới lưới thật khi nhân vật đã lên Luyện Hư, nên Lộ trình vẽ ba cảnh giới cuối trên k…"
+     ]
+    },
     {
      "v": "8.71.0",
      "d": "",
@@ -289,14 +296,6 @@
      "d": "",
      "notes": [
       "Hái thuốc dại: Kế hoạch đi, tab Hái thuốc và nhắc \"Vườn thuốc ngay chỗ đứng\" không còn chỉ vào động phủ (của mình hay của người khác), thôn, trấn, linh mạch… Dữ liệu game vẫn có vườn thuốc ở đó nhưng game chỉ cho hái thuốc dại ở nơi hoang dã."
-     ]
-    },
-    {
-     "v": "8.70.1",
-     "d": "",
-     "notes": [
-      "Sự kiện phá chướng: Trợ lý quét thêm danh sách sự kiện riêng của từng thôn / trấn / thành / kinh đô đã ghé (phần lớn sự kiện tâm cảnh nằm ở đây, trước chỉ quét sự kiện rải trên bản đồ). Có ở đâu thì ghi tên nơi, đường đi, khi nào danh sách đổi, và báo ở \"Vi…",
-      "Chưa có ở đâu: chỉ vài nơi gần nhất đúng loại để ghé thử (game bốc danh sách sự kiện của nơi đó lúc bạn bước vào)."
      ]
     }
    ]

@@ -5,14 +5,23 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.33.9",
+   "version": "4.33.10",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "71f085b8a86eea907a20187d261ffd37cf67c9972f7567b0d349a68ecf23e1f7",
-   "size": 1277890,
+   "sha256": "13237b7ca7aa74abb051e632c23d6af33943fa1cb1ed94045e8a2c574aa4f060",
+   "size": 1281070,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.33.10",
+     "d": "2026-12-16",
+     "notes": [
+      "Theo bản game 16/12: Hệ số huyệt và Liên kết ảo / Tương sinh hai chiều tăng cả uy vũ khí (uy chiêu kiếm, đao… từ đồ và tâm pháp) theo hệ số mảnh, như game mới tính.",
+      "Kinh mạch → Thể chất tự tạo có ô Tên kim đan: Kết Đan từ Thượng phẩm trở lên thì kim đan mang tên này. Không ghi thì như cũ; tên đi kèm khi xuất / nhập file thể chất.",
+      "Đã kiểm trên game 16/12: các hàm Đa Năng thay vẫn khớp mã kiểm."
+     ]
+    },
     {
      "v": "4.33.9",
      "d": "2026-12-15",
@@ -232,14 +241,26 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.70.3",
+   "version": "8.71.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "3aa74a6dcd2b91aa12698e0db4cf221488c02ec2e3e590236d10011b6376cec6",
-   "size": 1597411,
+   "sha256": "53e14eb93a961ca9e32ff0923f26159cf3fee51368ee7a290d303077fedb31ed",
+   "size": 1605692,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.71.0",
+     "d": "",
+     "notes": [
+      "Theo bản game 16/12, tab Linh thú:",
+      "Học chiêu của bạn: linh thú ra sân xem bạn ra chiêu công pháp / pháp khí, đủ lượt thì học được chiêu đó. Thẻ mỗi con ghi số chiêu đã học / tối đa, chiêu đang xem (lượt đã xem / cần), chiêu học được ngay, hoặc lý do chưa học được (hết ô chiêu, đã đủ số chiêu…",
+      "Hóa hình: con tới lúc hóa hình thì thẻ ghi còn thiếu gì (thân thiết, cảnh giới, nơi phải về, chờ kiếp trước…), liệu cần có / đủ, vật quý của tộc, linh thạch kèm nghi thức và con phải đánh khi độ kiếp. Đọc thẳng điều kiện của game.",
+      "Khôi lỗi: thẻ ghi bộ phận đầu / thân / tay đang lắp, đủ bộ cùng dòng hay chưa, độ lệch khí huyết / sát thương / tốc độ và cách nhắm của đầu khôi.",
+      "Tộc yêu (thẻ mới): ngự thú sư xem tộc nào đã kết minh / quy phục, bao giờ tộc dâng con tiếp, còn vướng gì.",
+      "Dị hỏa: ghi thêm phần uy lửa mà chiêu Vô sắc nhận (game mới: 60%)."
+     ]
+    },
     {
      "v": "8.70.3",
      "d": "",
@@ -260,18 +281,6 @@
      "notes": [
       "Sự kiện phá chướng: Trợ lý quét thêm danh sách sự kiện riêng của từng thôn / trấn / thành / kinh đô đã ghé (phần lớn sự kiện tâm cảnh nằm ở đây, trước chỉ quét sự kiện rải trên bản đồ). Có ở đâu thì ghi tên nơi, đường đi, khi nào danh sách đổi, và báo ở \"Vi…",
       "Chưa có ở đâu: chỉ vài nơi gần nhất đúng loại để ghé thử (game bốc danh sách sự kiện của nơi đó lúc bạn bước vào)."
-     ]
-    },
-    {
-     "v": "8.70.0",
-     "d": "",
-     "notes": [
-      "Dòng \"Được / Mất\" dưới lựa chọn sự kiện tính đúng hơn:",
-      "Lựa chọn dẫn vào trận (săn yêu, lùng con đầu đàn, ra tay…): Trợ lý chạy thử luôn trận thắng nên ghi được phần thưởng, đánh dấu (nếu thắng): yêu đan, yêu tài, linh thạch, tu vi.",
-      "Nay hiện cả danh vọng (trước luôn thiếu), cống tích tông môn, vào / rời tông, đổi thể chất, linh căn, điểm ý cảnh, dị hỏa.",
-      "Sự kiện có người qua đường (lão, ông bà…): linh thạch trước ghi gấp khoảng 3 lần thật, nay khớp.",
-      "Dòng khớp với nút theo cả câu trước, nên hai nút mở đầu giống nhau không bị đặt nhầm.",
-      "Săn yêu ở hoang dã: gặp con khác thì dòng tính lại theo con mới (trước giữ dòng của con cũ vì cùng sự kiện, cùng năm)."
      ]
     }
    ]

@@ -5,14 +5,22 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.33.10",
+   "version": "4.33.11",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "13237b7ca7aa74abb051e632c23d6af33943fa1cb1ed94045e8a2c574aa4f060",
-   "size": 1281070,
+   "sha256": "7e1af7a2d8119e96eda332ac235da3219fef4fcca0c4265f16b14a8cda773923",
+   "size": 1285083,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.33.11",
+     "d": "2026-12-16",
+     "notes": [
+      "Kinh mạch → Thể chất tự tạo → Nhập thể chất từ file: chọn được nhiều file một lần, hoặc một file bộ chứa nhiều thể chất. Trùng mã thì hỏi một lần (ghi đè tất cả hoặc nhập thành bản mới); file lỗi bỏ qua, file khác vẫn nhập.",
+      "Thể chất tự tạo giữ được nét chiến đấu của game (ví dụ đầu lượt hồi khí huyết, chiêu trúng gán Hàn khí) và tông môn để ý: nhập, xuất, sửa bằng form không mất."
+     ]
+    },
     {
      "v": "4.33.10",
      "d": "2026-12-16",

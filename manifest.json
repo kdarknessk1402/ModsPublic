@@ -232,14 +232,22 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.70.0",
+   "version": "8.70.1",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "6976eec454ef11e6e123b81d6a80c8e3903195a1dd14ea7c230bbae448d68b2e",
-   "size": 1592145,
+   "sha256": "b302775b7466188bcae8a35e0fcef383512c76773f19fc7d603fd36138bba2e8",
+   "size": 1595520,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.70.1",
+     "d": "",
+     "notes": [
+      "Sự kiện phá chướng: Trợ lý quét thêm danh sách sự kiện riêng của từng thôn / trấn / thành / kinh đô đã ghé (phần lớn sự kiện tâm cảnh nằm ở đây, trước chỉ quét sự kiện rải trên bản đồ). Có ở đâu thì ghi tên nơi, đường đi, khi nào danh sách đổi, và báo ở \"Vi…",
+      "Chưa có ở đâu: chỉ vài nơi gần nhất đúng loại để ghé thử (game bốc danh sách sự kiện của nơi đó lúc bạn bước vào)."
+     ]
+    },
     {
      "v": "8.70.0",
      "d": "",
@@ -271,18 +279,6 @@
       "Sửa: chọn \"Chống chịu · hồi máu\" hoặc tick \"Giảm dame nhận vào càng nhiều càng tốt\" mà xếp ra hộ thể / khí huyết rất thấp. Trước đây hộ thể gần như không được tính khi chấm (lấy 0,25 thay vì 25%), còn ô \"Giảm dame\" của mẫu chỉ cộng rất ít và bỏ qua khí huyế…",
       "Nay tool chấm theo máu hiệu dụng = khí huyết ÷ (1 − hộ thể), dùng đúng hộ thể game tính (dưới 30% giữ nguyên, trên 30% nén dần về trần 60%). Chống chịu cộng thêm theo từng % hộ thể; ở mẫu, +10% hộ thể đáng ngang một chiêu. Mẫu vẫn giữ đủ số chiêu tối thiểu…",
       "Bảng so sánh kinh mạch: hộ thể ghi theo %, thêm dòng Máu hiệu dụng trước → sau."
-     ]
-    },
-    {
-     "v": "8.68.0",
-     "d": "",
-     "notes": [
-      "Tab Bí cảnh tối ưu hơn. Khi đang ở trong bí cảnh có thêm Lộ trình tối ưu, chọn được 3 kiểu:",
-      "An toàn: chỉ ghé khu dễ thắng hoặc không có trận, bỏ khu Nguy hiểm / Tử địa, khu rút máu, khu chưa rõ, khu sắp bị thú triều / sét quét; chừa 2 ngày.",
-      "Vơ đồ: ghé được càng nhiều khu đáng giá càng tốt trong số ngày còn lại, chỉ bỏ khu Tử địa; chừa 1 ngày.",
-      "Nhanh: chỉ mảnh mục tiêu, ấn cơ duyên, khu đích (và chủ lõi nếu cửa cần) rồi ra.",
-      "Nhãn nhánh: game chia bản đồ bí cảnh thành nhiều nhánh, mỗi nhánh một kiểu — Chiến (nhiều hang quái, tinh anh dày), Dược (nhiều vườn thuốc, điện cổ), Hiểm (nhiều cấm chế, ngục giam, hiệu ứng xấu, khu chưa rõ), Ngắn (ít khu nhưng tinh anh dày nhất). Trợ lý g…",
-      "Đánh thử khu có trận (tinh anh, hang quái, chủ lõi…): Dễ thắng / Ngang sức / Nguy hiểm / Tử địa theo đúng phép tính của game, kèm tên và cảnh giới đối thủ, phần sức bị ép (áp chế theo tầng, thiếu mảnh, vùng áp chế). Bảng \"Tất cả khu còn lại\" có ngày đi, ngà…"
      ]
     }
    ]

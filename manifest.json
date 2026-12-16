@@ -5,14 +5,22 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.33.11",
+   "version": "4.33.12",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "7e1af7a2d8119e96eda332ac235da3219fef4fcca0c4265f16b14a8cda773923",
-   "size": 1285083,
+   "sha256": "182ba815515d6ebc2f7154a77f903044d2c7af2ea3ef6f5b56cac1d337899739",
+   "size": 1287495,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.33.12",
+     "d": "2026-12-16",
+     "notes": [
+      "Sửa: chơi cùng Vạn Kiếp Luyện Hư, nhân vật dùng thể chất tự tạo (ví dụ bộ Thể chất mở rộng) lên Luyện Hư mà kinh mạch không nở thêm. Đa Năng không còn đè khuôn Luyện Hư đã nới, và chỉ tự sửa lưới lệch ô khi Luyện Hư đã tắt / gỡ.",
+      "Bật Cân bằng · Cộng chung thì thể chất trung gian theo đúng khuôn đã nới của thể chất gốc. Cần Vạn Kiếp Luyện Hư 2.7.2."
+     ]
+    },
     {
      "v": "4.33.11",
      "d": "2026-12-16",
@@ -296,14 +304,22 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "2.7.1",
+   "version": "2.7.2",
    "file": "mods/vk_luyen_hu.zip",
-   "sha256": "526aee5127235eda5b576105b191f23907b90ac21ece03d41b43cc64afea6af7",
-   "size": 7161298,
+   "sha256": "d8e2f4c74e800a7e3c0f5223b8d517948c59c6e5f1e3f90c4e4213afc94f648a",
+   "size": 7162459,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "2.7.2",
+     "d": "2026-12-16",
+     "notes": [
+      "Sửa: lên Luyện Hư mà kinh mạch không nở thêm khi chơi cùng Vạn Kiếp Đa Năng (thể chất tự tạo, hoặc đang bật Cân bằng · Cộng chung). Nay nới đúng như thể chất gốc: Luyện Hư, Hợp Thể, Đại Thừa mỗi cảnh giới thêm một lớp ô. Cần Đa Năng 4.33.12.",
+      "Nhân vật đã Luyện Hư trở lên mà lưới đang nhỏ: vào game là lưới tự nới đủ lớp theo cảnh giới hiện có."
+     ]
+    },
     {
      "v": "2.7.1",
      "d": "2026-12-15",

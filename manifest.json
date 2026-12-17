@@ -257,14 +257,21 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.72.1",
+   "version": "8.72.4",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "25f95366c3a783fdf2490d7ea9f02479edd382246ec0e9d1b43f4065f4523765",
-   "size": 1653819,
+   "sha256": "17a7b5982fa6d9d4657472e2b58f27f99101511e67741f914c967e3c7a7cdd86",
+   "size": 1655356,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.72.4",
+     "d": "",
+     "notes": [
+      "Lời giải Giải trò ghi đúng tên nút trong game. Tiềm hành: \"Lối vào … · Thời điểm Vào ngay / Chờ đêm / Đợi đổi gác → Lẻn vào\", rồi mỗi trạm \"Lách bóng\" hoặc \"Chờ sơ hở\", bật \"Nín khí\" / \"Ghé rương\" nếu cần, bấm \"Qua trạm\" (trước ghi \"lẻn qua\", \"chờ thời cơ\",…"
+     ]
+    },
     {
      "v": "8.72.1",
      "d": "",
@@ -289,18 +296,6 @@
      "d": "",
      "notes": [
       "Lộ trình ở Luyện Hư, Hợp Thể, Đại Thừa thấy lưới kinh mạch đã nới khi bật Vạn Kiếp Luyện Hư (kinh mạch \"Mở rộng\"), cả khi nhân vật còn dưới Luyện Hư. Trước đây Luyện Hư chỉ nới lưới thật khi nhân vật đã lên Luyện Hư, nên Lộ trình vẽ ba cảnh giới cuối trên k…"
-     ]
-    },
-    {
-     "v": "8.71.0",
-     "d": "",
-     "notes": [
-      "Theo bản game 16/12, tab Linh thú:",
-      "Học chiêu của bạn: linh thú ra sân xem bạn ra chiêu công pháp / pháp khí, đủ lượt thì học được chiêu đó. Thẻ mỗi con ghi số chiêu đã học / tối đa, chiêu đang xem (lượt đã xem / cần), chiêu học được ngay, hoặc lý do chưa học được (hết ô chiêu, đã đủ số chiêu…",
-      "Hóa hình: con tới lúc hóa hình thì thẻ ghi còn thiếu gì (thân thiết, cảnh giới, nơi phải về, chờ kiếp trước…), liệu cần có / đủ, vật quý của tộc, linh thạch kèm nghi thức và con phải đánh khi độ kiếp. Đọc thẳng điều kiện của game.",
-      "Khôi lỗi: thẻ ghi bộ phận đầu / thân / tay đang lắp, đủ bộ cùng dòng hay chưa, độ lệch khí huyết / sát thương / tốc độ và cách nhắm của đầu khôi.",
-      "Tộc yêu (thẻ mới): ngự thú sư xem tộc nào đã kết minh / quy phục, bao giờ tộc dâng con tiếp, còn vướng gì.",
-      "Dị hỏa: ghi thêm phần uy lửa mà chiêu Vô sắc nhận (game mới: 60%)."
      ]
     }
    ]

@@ -5,14 +5,23 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.33.14",
+   "version": "4.33.15",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "5652e67879429ef388702a6c08f39be19b06989379730232af283d31940283df",
-   "size": 1317615,
+   "sha256": "9a1efbe57b7b13c2a7cc1ec469e78ab8e92f5c2d49c5d0c20d84a788cebcf78c",
+   "size": 1324841,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.33.15",
+     "d": "2026-12-17",
+     "notes": [
+      "Sửa: đặc tính thể chất Giảm ngự lực thêm vào không có tác dụng. Dòng Giảm ngự lực nay có ô chọn loại con (Mọi loại, Ngự thú, Trùng, Khôi lỗi, Thi, Hồn), tối đa 30% mỗi loại; thể chất lưu bằng bản cũ được tự sửa thành giảm cho mọi loại.",
+      "Sửa: đặc tính Thọ nguyên mọi cảnh giới không có tác dụng khi đổi thể chất giữa kiếp. Nay đổi thể chất sẽ trừ phần thọ của thể chất cũ và cộng phần của thể chất mới (−50% đến +30% như game).",
+      "Kháng của thể chất vẫn giữ trần 30% của game."
+     ]
+    },
     {
      "v": "4.33.14",
      "d": "2026-12-17",

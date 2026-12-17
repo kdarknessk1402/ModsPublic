@@ -257,14 +257,22 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.72.0",
+   "version": "8.72.1",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "be189d81ba7df553445bb8f87c651104a7ddd1d7ef801dc6794134ee65dd48c5",
-   "size": 1644572,
+   "sha256": "25f95366c3a783fdf2490d7ea9f02479edd382246ec0e9d1b43f4065f4523765",
+   "size": 1653819,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.72.1",
+     "d": "",
+     "notes": [
+      "Đạo chướng: chỉ đúng nơi gặp được sự kiện phá chướng, không phải ghé từng nơi. Khung mới 🎯 Nơi có thể gặp: với các nơi đúng loại gần nhất (kể cả nơi chưa ghé), tool chạy thử chính hàm bốc sự kiện của game trên bản sao nhiều lượt, tính lúc bạn tới nơi, rồi g…",
+      "Sửa: báo \"Sự kiện phá chướng đang có\" mà vào không thấy. Nay chỉ báo sự kiện game thật sự cho hiện (đủ điều kiện, dựng được nhân vật). Có trong danh sách mà không hiện thì ghi lý do, ví dụ \"Gánh kiếp thay: cần đạo lữ đi cùng hoặc đang ở gần nơi này\". Danh s…"
+     ]
+    },
     {
      "v": "8.72.0",
      "d": "",
@@ -293,13 +301,6 @@
       "Khôi lỗi: thẻ ghi bộ phận đầu / thân / tay đang lắp, đủ bộ cùng dòng hay chưa, độ lệch khí huyết / sát thương / tốc độ và cách nhắm của đầu khôi.",
       "Tộc yêu (thẻ mới): ngự thú sư xem tộc nào đã kết minh / quy phục, bao giờ tộc dâng con tiếp, còn vướng gì.",
       "Dị hỏa: ghi thêm phần uy lửa mà chiêu Vô sắc nhận (game mới: 60%)."
-     ]
-    },
-    {
-     "v": "8.70.3",
-     "d": "",
-     "notes": [
-      "Tìm đồ · Đấu giá: chỉ báo khi món đang bày thật ở phiên đấu giá đã mở. Bỏ phần đoán phiên lúc bạn tới, các phiên sau, \"Đấu giá có thể có\" và \"nếu đạt điều kiện\" vì dễ hiểu lầm là có hàng."
      ]
     }
    ]

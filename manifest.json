@@ -5,14 +5,22 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.33.13",
+   "version": "4.33.14",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "52decde9655dee36ba7ab4829ad7f78456c934fe517907446a161decbe9d635f",
-   "size": 1303244,
+   "sha256": "5652e67879429ef388702a6c08f39be19b06989379730232af283d31940283df",
+   "size": 1317615,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.33.14",
+     "d": "2026-12-17",
+     "notes": [
+      "Ngự linh → Bản năng: khung sửa đệ hiện đúng bản năng game tính; đổi được bản năng dòng cho riêng từng con (chọn dòng tộc yêu / họ quái bất kỳ, xem trước rồi dùng, có nút trả dòng gốc).",
+      "Trang mới Nghiệp & tâm ma: tâm ma tách nghiệp và tâm ma thường, đặt riêng từng phần, gỡ sạch nghiệp mà giữ tâm ma thường; ghi các cách game cho gỡ nghiệp và hạn việc thiện năm nay."
+     ]
+    },
     {
      "v": "4.33.13",
      "d": "2026-12-17",

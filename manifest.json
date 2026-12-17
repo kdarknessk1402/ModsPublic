@@ -308,14 +308,23 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "2.7.2",
+   "version": "2.7.3",
    "file": "mods/vk_luyen_hu.zip",
-   "sha256": "d8e2f4c74e800a7e3c0f5223b8d517948c59c6e5f1e3f90c4e4213afc94f648a",
-   "size": 7162459,
+   "sha256": "d19b01ea9f09990cdca13e3efbb8b27bba8c5bf8af64303659d687b029237c9e",
+   "size": 7167526,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "2.7.3",
+     "d": "2026-12-17",
+     "notes": [
+      "Lò Rèn (cường hóa) gọn hơn trên điện thoại, chức năng giữ nguyên: đầu trang một dòng, ba nút hướng A / B / C một hàng, giải thích gập lại, bỏ ô ảnh trống và hình trang trí, hàng nguyên liệu dễ bấm hơn.",
+      "Món đã +10 chỉ hiện chỉ số đang cộng và nút sang Tẩy Luyện / Lịch Sử.",
+      "Thanh dưới cùng trong tab Cường hóa không còn bị cắt chữ; chưa rèn được thì ghi lý do thay cho nút mờ."
+     ]
+    },
     {
      "v": "2.7.2",
      "d": "2026-12-16",

@@ -267,14 +267,21 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.72.4",
+   "version": "8.72.5",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "17a7b5982fa6d9d4657472e2b58f27f99101511e67741f914c967e3c7a7cdd86",
-   "size": 1655356,
+   "sha256": "2fe5b0c3a4233f5654962d76351b6c1cb1b36890fc6643d5b14f125611e95bfa",
+   "size": 1660112,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.72.5",
+     "d": "",
+     "notes": [
+      "Bán ngay (Dọn kho): ngưng bán khi chợ chớm ngập. Ô mới \"Ngưng bán khi chợ\": *chớm đồn đại* (chỉ bán món còn giá ×1), *chớm lạm phát* (chịu giá ×0,8) hoặc *không ngưng* (bán hết như trước). Tool dùng đúng hàm tính độ ngập chợ của game: món cùng nước, cùng lo…"
+     ]
+    },
     {
      "v": "8.72.4",
      "d": "",
@@ -299,13 +306,6 @@
       "Tàng Kinh Các / Bảo khố xem được kho tông bất kỳ, ở cấp bậc bất kỳ, không cần vào tông (giả làm đệ tử trên bản sao, save không đổi). Thẻ Món đang cần ở kho này (món trong Lộ trình, Đồ cần săn) hiện ngay, kèm cấp bậc, giá, còn thiếu bao nhiêu cống hiến. Nút…",
       "Tàng Kinh Các: lọc chỉ món đang cần / chỉ món đổi được ngay, và chọn mốc so: kinh mạch hiện tại (1 bộ), 3 bộ đã lưu (từng bộ mạnh thêm bao nhiêu, thay món nào) hoặc Lộ trình (món đáng dùng từ cảnh giới nào tới cảnh giới nào, thay món nào). Bảo khố đẩy món đ…",
       "Nhắc việc (Tổng quan): nhiệm vụ tông giao sắp hết hạn, thư tông, tội sắp bị xét án, ban thưởng chờ chọn, bí cảnh tông mở, đủ điều kiện thăng cấp, bổng lộc tích lâu chưa lĩnh."
-     ]
-    },
-    {
-     "v": "8.71.1",
-     "d": "",
-     "notes": [
-      "Lộ trình ở Luyện Hư, Hợp Thể, Đại Thừa thấy lưới kinh mạch đã nới khi bật Vạn Kiếp Luyện Hư (kinh mạch \"Mở rộng\"), cả khi nhân vật còn dưới Luyện Hư. Trước đây Luyện Hư chỉ nới lưới thật khi nhân vật đã lên Luyện Hư, nên Lộ trình vẽ ba cảnh giới cuối trên k…"
      ]
     }
    ]

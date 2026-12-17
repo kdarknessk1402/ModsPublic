@@ -267,14 +267,22 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.72.5",
+   "version": "8.73.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "2fe5b0c3a4233f5654962d76351b6c1cb1b36890fc6643d5b14f125611e95bfa",
-   "size": 1660112,
+   "sha256": "043a7af523d2e969e1ea1e1e2179feaa201bf6ab3b82d8146fe629cf86fa2abb",
+   "size": 1674938,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.73.0",
+     "d": "",
+     "notes": [
+      "Bí cảnh đỡ giật lag. Gợi ý nước đi nổi trong trận (bảng Trợ lý đóng) trước đây tính hết mọi cách đánh liền một mạch mỗi lượt, điện thoại đứng 1–2 giây. Nay tính từng mẩu nhỏ lúc máy rảnh, lượt đổi giữa chừng thì bỏ; trên điện thoại chỉ thử 12 cách đầu và tắ…",
+      "Chỉ đường bí cảnh không cần mở bảng. Trong bí cảnh có thẻ nhỏ 🧭 Bước tiếp ở góc trái: tới khu nào, còn trong mây thì đi qua chỗ nào trước, tới nơi chọn lựa chọn nào (như khung Bước tiếp theo ở tab Bí cảnh). Bản đồ bí cảnh vẽ tuyến vàng tới khu kế tiếp, đánh…"
+     ]
+    },
     {
      "v": "8.72.5",
      "d": "",
@@ -295,17 +303,6 @@
      "notes": [
       "Đạo chướng: chỉ đúng nơi gặp được sự kiện phá chướng, không phải ghé từng nơi. Khung mới 🎯 Nơi có thể gặp: với các nơi đúng loại gần nhất (kể cả nơi chưa ghé), tool chạy thử chính hàm bốc sự kiện của game trên bản sao nhiều lượt, tính lúc bạn tới nơi, rồi g…",
       "Sửa: báo \"Sự kiện phá chướng đang có\" mà vào không thấy. Nay chỉ báo sự kiện game thật sự cho hiện (đủ điều kiện, dựng được nhân vật). Có trong danh sách mà không hiện thì ghi lý do, ví dụ \"Gánh kiếp thay: cần đạo lữ đi cùng hoặc đang ở gần nơi này\". Danh s…"
-     ]
-    },
-    {
-     "v": "8.72.0",
-     "d": "",
-     "notes": [
-      "Tông môn làm lại. Mở tab là có ngay bảng trạng thái đọc thẳng từ game: cấp bậc, công tích, cống hiến; lên bậc kế còn thiếu gì và cần khoảng bao nhiêu việc tông; bổng lộc đang chờ lĩnh; quyên góp (giá linh thạch / cống hiến); cúng nạp năm nay còn nhận bao nh…",
-      "Đánh giá Tàng Kinh Các của tông mình không tự chạy khi mở tab nữa (lâu) — bấm Đánh giá. Tìm tông môn: nhận tông bằng hàm game nên dò nhanh hơn nhiều, chỉ chấm kỹ 10 tông hợp nhất (công pháp hợp hệ, món đang cần).",
-      "Tàng Kinh Các / Bảo khố xem được kho tông bất kỳ, ở cấp bậc bất kỳ, không cần vào tông (giả làm đệ tử trên bản sao, save không đổi). Thẻ Món đang cần ở kho này (món trong Lộ trình, Đồ cần săn) hiện ngay, kèm cấp bậc, giá, còn thiếu bao nhiêu cống hiến. Nút…",
-      "Tàng Kinh Các: lọc chỉ món đang cần / chỉ món đổi được ngay, và chọn mốc so: kinh mạch hiện tại (1 bộ), 3 bộ đã lưu (từng bộ mạnh thêm bao nhiêu, thay món nào) hoặc Lộ trình (món đáng dùng từ cảnh giới nào tới cảnh giới nào, thay món nào). Bảo khố đẩy món đ…",
-      "Nhắc việc (Tổng quan): nhiệm vụ tông giao sắp hết hạn, thư tông, tội sắp bị xét án, ban thưởng chờ chọn, bí cảnh tông mở, đủ điều kiện thăng cấp, bổng lộc tích lâu chưa lĩnh."
      ]
     }
    ]

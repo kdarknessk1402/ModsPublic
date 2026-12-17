@@ -293,14 +293,26 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.73.0",
+   "version": "8.74.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "043a7af523d2e969e1ea1e1e2179feaa201bf6ab3b82d8146fe629cf86fa2abb",
-   "size": 1674938,
+   "sha256": "3f3d296b5f732dd6645380a24e11280bc2a227a6e7af8dc8ae2e8f0738e96500",
+   "size": 1693043,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.74.0",
+     "d": "",
+     "notes": [
+      "Kế hoạch đi gom cả việc ở động phủ (ô mới 🏡, bật sẵn). Lộ trình tự chèn điểm về động phủ gần nhất, đúng lúc ô linh điền chín (chờ ô chín nếu còn kịp trong chuyến), rồi ghi việc làm ở đó:",
+      "🌾 Thu hoạch các ô chín trong chuyến rồi gieo lại đúng loại cũ, ô trống gieo thêm.",
+      "🔥 Nạp dị hỏa: chọn món trong túi ít hỏa độc nhất cho đủ lên trần bậc, ghi kinh nghiệm và hỏa độc tăng thêm.",
+      "🧊 Tiêu hỏa độc: uống đan giải hỏa độc có trong túi, bế quan ở động phủ nếu là nơi hệ băng / thủy; nơi khác thì chỉ chỗ băng / thủy gần nhất và số năm cần. Ô \"Năm ở động phủ\" để tự đặt thời gian ở lại.",
+      "🗡 Bản mệnh: thăng phẩm (số năm, thọ, linh thạch, tỉ lệ hỏng), huyết luyện, số lượt nuốt pháp khí còn lại.",
+      "Chưa có động phủ đi kịp thì dùng chỗ bế quan gần nhất (không phải hoang dã) cho dị hỏa và bản mệnh."
+     ]
+    },
     {
      "v": "8.73.0",
      "d": "",
@@ -321,14 +333,6 @@
      "d": "",
      "notes": [
       "Lời giải Giải trò ghi đúng tên nút trong game. Tiềm hành: \"Lối vào … · Thời điểm Vào ngay / Chờ đêm / Đợi đổi gác → Lẻn vào\", rồi mỗi trạm \"Lách bóng\" hoặc \"Chờ sơ hở\", bật \"Nín khí\" / \"Ghé rương\" nếu cần, bấm \"Qua trạm\" (trước ghi \"lẻn qua\", \"chờ thời cơ\",…"
-     ]
-    },
-    {
-     "v": "8.72.1",
-     "d": "",
-     "notes": [
-      "Đạo chướng: chỉ đúng nơi gặp được sự kiện phá chướng, không phải ghé từng nơi. Khung mới 🎯 Nơi có thể gặp: với các nơi đúng loại gần nhất (kể cả nơi chưa ghé), tool chạy thử chính hàm bốc sự kiện của game trên bản sao nhiều lượt, tính lúc bạn tới nơi, rồi g…",
-      "Sửa: báo \"Sự kiện phá chướng đang có\" mà vào không thấy. Nay chỉ báo sự kiện game thật sự cho hiện (đủ điều kiện, dựng được nhân vật). Có trong danh sách mà không hiện thì ghi lý do, ví dụ \"Gánh kiếp thay: cần đạo lữ đi cùng hoặc đang ở gần nơi này\". Danh s…"
      ]
     }
    ]

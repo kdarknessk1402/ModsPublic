@@ -5,14 +5,24 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.33.12",
+   "version": "4.33.13",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "182ba815515d6ebc2f7154a77f903044d2c7af2ea3ef6f5b56cac1d337899739",
-   "size": 1287495,
+   "sha256": "52decde9655dee36ba7ab4829ad7f78456c934fe517907446a161decbe9d635f",
+   "size": 1303244,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.33.13",
+     "d": "2026-12-17",
+     "notes": [
+      "Hộ mệnh và Bản lưu & chuyển máy có khung Năm bản lưu gần nhất: bấm Lưu bản ngay là giữ một bản tiến trình ngay trong trình duyệt, không cần tải file hay nhớ chỗ lưu. Mỗi bản có Khôi phục, Tải file (.vkt) và Xóa.",
+      "Giữ tối đa 5 bản, bản cũ nhất tự xóa. Trước mỗi lần khôi phục, mod tự giữ thêm một bản trước khi khôi phục để quay lại nếu bấm nhầm.",
+      "Tự lưu (tắt sẵn) mỗi 5 / 10 / 15 / 30 / 60 phút, chỉ khi đang trong kiếp, không trong trận và tiến trình có đổi.",
+      "Lưu bằng IndexedDB nên không vướng giới hạn ~5 MB. Gỡ game hoặc xóa dữ liệu trình duyệt là mất cả 5 bản: muốn giữ lâu hay chuyển máy thì vẫn bấm Tải file."
+     ]
+    },
     {
      "v": "4.33.12",
      "d": "2026-12-16",

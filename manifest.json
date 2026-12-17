@@ -1,6 +1,6 @@
 {
  "name": "Vạn Kiếp Mods",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "mods": [
   {
    "id": "hon_don_dao_thai",
@@ -257,14 +257,25 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.71.1",
+   "version": "8.72.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "4a7377f12a165531945e7e185b1dfcacb1fcda512b1c3b230736c8c8a52b625d",
-   "size": 1610631,
+   "sha256": "be189d81ba7df553445bb8f87c651104a7ddd1d7ef801dc6794134ee65dd48c5",
+   "size": 1644572,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.72.0",
+     "d": "",
+     "notes": [
+      "Tông môn làm lại. Mở tab là có ngay bảng trạng thái đọc thẳng từ game: cấp bậc, công tích, cống hiến; lên bậc kế còn thiếu gì và cần khoảng bao nhiêu việc tông; bổng lộc đang chờ lĩnh; quyên góp (giá linh thạch / cống hiến); cúng nạp năm nay còn nhận bao nh…",
+      "Đánh giá Tàng Kinh Các của tông mình không tự chạy khi mở tab nữa (lâu) — bấm Đánh giá. Tìm tông môn: nhận tông bằng hàm game nên dò nhanh hơn nhiều, chỉ chấm kỹ 10 tông hợp nhất (công pháp hợp hệ, món đang cần).",
+      "Tàng Kinh Các / Bảo khố xem được kho tông bất kỳ, ở cấp bậc bất kỳ, không cần vào tông (giả làm đệ tử trên bản sao, save không đổi). Thẻ Món đang cần ở kho này (món trong Lộ trình, Đồ cần săn) hiện ngay, kèm cấp bậc, giá, còn thiếu bao nhiêu cống hiến. Nút…",
+      "Tàng Kinh Các: lọc chỉ món đang cần / chỉ món đổi được ngay, và chọn mốc so: kinh mạch hiện tại (1 bộ), 3 bộ đã lưu (từng bộ mạnh thêm bao nhiêu, thay món nào) hoặc Lộ trình (món đáng dùng từ cảnh giới nào tới cảnh giới nào, thay món nào). Bảo khố đẩy món đ…",
+      "Nhắc việc (Tổng quan): nhiệm vụ tông giao sắp hết hạn, thư tông, tội sắp bị xét án, ban thưởng chờ chọn, bí cảnh tông mở, đủ điều kiện thăng cấp, bổng lộc tích lâu chưa lĩnh."
+     ]
+    },
     {
      "v": "8.71.1",
      "d": "",
@@ -289,13 +300,6 @@
      "d": "",
      "notes": [
       "Tìm đồ · Đấu giá: chỉ báo khi món đang bày thật ở phiên đấu giá đã mở. Bỏ phần đoán phiên lúc bạn tới, các phiên sau, \"Đấu giá có thể có\" và \"nếu đạt điều kiện\" vì dễ hiểu lầm là có hàng."
-     ]
-    },
-    {
-     "v": "8.70.2",
-     "d": "",
-     "notes": [
-      "Hái thuốc dại: Kế hoạch đi, tab Hái thuốc và nhắc \"Vườn thuốc ngay chỗ đứng\" không còn chỉ vào động phủ (của mình hay của người khác), thôn, trấn, linh mạch… Dữ liệu game vẫn có vườn thuốc ở đó nhưng game chỉ cho hái thuốc dại ở nơi hoang dã."
      ]
     }
    ]

@@ -330,14 +330,25 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.76.0",
+   "version": "8.77.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "ad544722d8e08afed20eef34b92deeac2c3f3dd75d5a8312f12f53999ed20cb5",
-   "size": 1723859,
+   "sha256": "52cf54aa5c55273453996a26988d4cf89dce707aa2c40ac9a65d218033a845e2",
+   "size": 1733532,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.77.0",
+     "d": "",
+     "notes": [
+      "Tab mới Việc định kỳ (nhóm Tổng quan) gom việc định kỳ của game 0.3.4 về một trang:",
+      "Tru Ma Lệnh: đang bị truy sát bậc mấy, bao nhiêu điểm, thêm mấy điểm thì lên bậc, mỗi lần cử mấy người (kẻ cầm đầu mạnh cỡ nào, chặn mọi nơi hay chỉ trong vùng), lần cử người kế, năm lệnh hạ bậc nếu không gây thêm vụ, các vụ còn tính.",
+      "Chính ma đại chiến: năm thứ mấy / còn mấy năm, tỉ số hai phe, minh chủ hai phe, công của bạn và hạng, mốc thưởng (còn bao nhiêu công tới mốc kế), thưởng cuối và danh hiệu đứng đầu bảng, tranh ghế minh chủ, bảng công phe mình.",
+      "Tông môn / gia tộc / bộ lạc bạn giữ ghế: việc nghị sự chờ xử (kèm hạn, biến cố, thỉnh cầu), cảnh báo mưu phản / khủng hoảng, người đang chạy việc cho bạn (xong năm nào), ngân khố.",
+      "Chỉ đọc save, dùng hàm xem của game."
+     ]
+    },
     {
      "v": "8.76.0",
      "d": "",
@@ -364,13 +375,6 @@
      "d": "",
      "notes": [
       "Lộ trình: bộ còn thiếu món vẫn có nút \"Áp dụng phần đã có\": đặt các món bạn đang có đúng chỗ của bộ đề xuất, chừa trống chỗ món thiếu (cả các bộ đi bắt đệ). Có đủ món thì nút áp dụng cả bộ hiện như cũ."
-     ]
-    },
-    {
-     "v": "8.74.1",
-     "d": "",
-     "notes": [
-      "Hợp game 0.3.3 (18/12): tab Ý cảnh lại hiện đủ tác dụng hai nhánh ý cảnh (game chuyển hàm ghi tác dụng nhánh sang chỗ khác nên bản trước để trống)."
      ]
     }
    ]

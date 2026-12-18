@@ -974,6 +974,50 @@
      ]
     }
    ]
+  },
+  {
+   "id": "vk_the_chat_duong_tu",
+   "name": "Vạn Kiếp Thể Chất Đường Tu",
+   "version": "1.0.0",
+   "file": "mods/vk_the_chat_duong_tu.zip",
+   "sha256": "4a6e04bc549febb65677b6cc7cba810d1fa033a3ecccf45f29fc6616de5d31b3",
+   "size": 383245,
+   "rules": true,
+   "desc": "28 thể chất cho 28 đường tu (Kiếm, Đao, Trọng binh, Thích khách, Thể, Phật, Nho, Nhạc, Đan, Khí, Phù, Trận, Ngự thú, Khôi lỗi, 7 đường pháp tu theo hệ, Ma, Huyết, Thi, Quỷ, Độc, Hợp hoan, Ám), cân theo đồ gốc game 0.3.3.",
+   "author": "Tác giả: Kdarknessk",
+   "changes": [
+    {
+     "v": "1.0.0",
+     "d": "",
+     "notes": [
+      "Bản đầu: 28 thể chất cho 28 đường tu theo đồ gốc game 0.3.3 (khuôn 68 ô), mỗi thể chất 100 điểm, khuôn kinh mạch riêng theo đường, cài được bằng link mà không cần Đa Năng.",
+      "Hệ đã rà theo đồ của từng đường: Nhạc tu Thiên Mộc, Quỷ tu Thiên Thủy (uy Thủy + Băng), Hợp hoan Thiên Thủy, Ma tu uy phụ Kim, Băng tu uy Thủy 20% + Băng 10%, Thích khách uy Kim + Phong.",
+      "Mở chọn ở Thiên mệnh kiếp mới (tắt được trong tùy chọn mod)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vk_the_chat_mo_rong",
+   "name": "Vạn Kiếp Thể Chất Đường Tu · Mở Rộng",
+   "version": "1.0.0",
+   "file": "mods/vk_the_chat_mo_rong.zip",
+   "sha256": "f1e81deae4ca854e7da2568cb15f3bded651a3ceb01dc06a00a3002dbf8eddb2",
+   "size": 475135,
+   "rules": true,
+   "desc": "28 thể chất cho 28 đường tu, cân theo đồ gốc cùng đồ của Vạn Kiếp Luyện Hư, Đông Hoang, Make Phaptu Great Again. Khuôn kinh mạch 86 ô (rộng hơn Phàm thể của game 25% trở lên ở mọi cảnh giới, có Luyện Hư thì nới tiếp tới 122 ô).",
+   "author": "Tác giả: Kdarknessk",
+   "changes": [
+    {
+     "v": "1.0.0",
+     "d": "",
+     "notes": [
+      "Bản đầu: 28 thể chất cho 28 đường tu theo đồ gốc + đồ mod Luyện Hư, Đông Hoang, Pháp tu (khuôn 86 ô, có Luyện Hư thì nới tới 122 ô), mỗi thể chất 100 điểm, khuôn kinh mạch riêng theo đường, cài được bằng link mà không cần Đa Năng.",
+      "Hệ đã rà theo đồ của từng đường: Nhạc tu Thiên Mộc, Quỷ tu Thiên Thủy (uy Thủy + Băng), Hợp hoan Thiên Thủy, Ma tu uy phụ Kim, Băng tu uy Thủy 20% + Băng 10%, Thích khách uy Kim + Phong.",
+      "Mở chọn ở Thiên mệnh kiếp mới (tắt được trong tùy chọn mod)."
+     ]
+    }
+   ]
   }
  ],
  "hub": {

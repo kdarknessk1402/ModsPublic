@@ -34,6 +34,8 @@ Có bản mới thì Hub báo khi vào game; mở bảng Hub để xem nội dun
 | Vạn Kiếp Tỉ Lệ Đột Phá | 1.1.3 | Kdarknessk | không |
 | Vạn Kiếp Mượt | 1.0.0 | Kdarknessk | không |
 | Vạn Kiếp Tự Hành | 1.1.0 | Kdarknessk | có |
+| Vạn Kiếp Thể Chất Đường Tu | 1.0.0 | Kdarknessk | có |
+| Vạn Kiếp Thể Chất Đường Tu · Mở Rộng | 1.0.0 | Kdarknessk | có |
 
 Mỗi mod có file tên cố định trong `mods/` và bản lưu theo số phiên bản trong `ban-cu/`.
 

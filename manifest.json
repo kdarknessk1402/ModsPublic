@@ -1,18 +1,26 @@
 {
  "name": "Vạn Kiếp Mods",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "mods": [
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.33.16",
+   "version": "4.33.17",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "cf250422fc501798fc0c2c8473aca345115d2987742707c7d082a26e1d709ea1",
-   "size": 1337897,
+   "sha256": "4be85855edd1ff0c460918a6680c4508c019b7d0768d6eea72bf2f658199b389",
+   "size": 1340805,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.33.17",
+     "d": "2026-12-18",
+     "notes": [
+      "Hợp game 0.3.3 (18/12): bản mệnh phẩm 8 lại được hệ số ×10 (game sửa hàm tính món bản mệnh nên bản trước bị game bỏ phần thay, báo \"bỏ thay natalItemOf\").",
+      "Dự phòng: nếu game mới lại bỏ phần Đa Năng thay ở các hàm bản mệnh, Đa Năng tự chuyển sang cách nhận biết cũ nên tính năng vẫn chạy; Tổng quan ghi rõ mục nào đang chạy dự phòng."
+     ]
+    },
     {
      "v": "4.33.16",
      "d": "2026-12-17",
@@ -293,14 +301,21 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.74.0",
+   "version": "8.74.1",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "3f3d296b5f732dd6645380a24e11280bc2a227a6e7af8dc8ae2e8f0738e96500",
-   "size": 1693043,
+   "sha256": "3446ab9904e57e2efc554faeba1d5494c8f7dc64412f9d2b316bc135bef29434",
+   "size": 1693374,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.74.1",
+     "d": "",
+     "notes": [
+      "Hợp game 0.3.3 (18/12): tab Ý cảnh lại hiện đủ tác dụng hai nhánh ý cảnh (game chuyển hàm ghi tác dụng nhánh sang chỗ khác nên bản trước để trống)."
+     ]
+    },
     {
      "v": "8.74.0",
      "d": "",
@@ -326,13 +341,6 @@
      "d": "",
      "notes": [
       "Bán ngay (Dọn kho): ngưng bán khi chợ chớm ngập. Ô mới \"Ngưng bán khi chợ\": *chớm đồn đại* (chỉ bán món còn giá ×1), *chớm lạm phát* (chịu giá ×0,8) hoặc *không ngưng* (bán hết như trước). Tool dùng đúng hàm tính độ ngập chợ của game: món cùng nước, cùng lo…"
-     ]
-    },
-    {
-     "v": "8.72.4",
-     "d": "",
-     "notes": [
-      "Lời giải Giải trò ghi đúng tên nút trong game. Tiềm hành: \"Lối vào … · Thời điểm Vào ngay / Chờ đêm / Đợi đổi gác → Lẻn vào\", rồi mỗi trạm \"Lách bóng\" hoặc \"Chờ sơ hở\", bật \"Nín khí\" / \"Ghé rương\" nếu cần, bấm \"Qua trạm\" (trước ghi \"lẻn qua\", \"chờ thời cơ\",…"
      ]
     }
    ]

@@ -5,14 +5,22 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.35.0",
+   "version": "4.36.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "d56342cf262ee6d956b2c960a10024d51d3ec23a88423a47566f7a72c811ccf2",
-   "size": 1383855,
+   "sha256": "4d35de7e4bdabf00298dc0e4ae5bde6f71d12f397443fb29ebfd6205c9a15d73",
+   "size": 1401191,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.36.0",
+     "d": "2026-12-18",
+     "notes": [
+      "Tinh chỉnh vật phẩm / Tạo món mới thêm nhóm Nội tại (8 loại game có sẵn: linh điền nhanh, hái thêm linh dược, luyện thêm đan, linh khí bế quan, giá mua, giá bán, nhìn thấu hàng giả, mang qua kiếp) và nhóm Nhạc cụ (đàn / sáo bậc 1–3).",
+      "Trang mới Sơn trang · chuỗi truyện · con nuôi: khai ao / chuồng / chỗ ủ miễn phí, đầy ổ, ủ ngấm ngay, linh điền chín ngay; chuyển bước / tới hạn ngay / bỏ / mở lại chuỗi truyện; nhận người quen làm con nuôi."
+     ]
+    },
     {
      "v": "4.35.0",
      "d": "2026-12-18",
@@ -330,14 +338,23 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.78.0",
+   "version": "8.79.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "3beac850380a087e698b671ea8f7d7184f2c853c2221e72f79352fdf431842e1",
-   "size": 1744163,
+   "sha256": "0a712ac6612fb1d7200f5c24edb7d67a94cdccb0cadcc250bf2274e97ba59f05",
+   "size": 1750367,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.79.0",
+     "d": "",
+     "notes": [
+      "Kế hoạch đi thêm ô 🎵 Diễn đàn sáo ở tửu lâu (bật sẵn, cần có nhạc cụ): ghép các tửu lâu trong tầm đi còn lượt diễn có thưởng năm nay (mỗi nơi 3 lượt / năm), kèm số linh thạch mỗi lượt nếu bỏ qua mini game.",
+      "Tab mới Gia đình (nhóm Tra cứu): gia phả của game (ai còn sống, ai đã mất, cảnh giới, bạn đời, con cháu), số con nuôi, thê thiếp / thị quân, danh sách kẻ thề báo thù bạn (cảnh giới, vì sao, treo thưởng từ năm nào).",
+      "Chỉ đọc save."
+     ]
+    },
     {
      "v": "8.78.0",
      "d": "",
@@ -370,15 +387,6 @@
       "Chỉ đọc save, dùng hàm của game (danh sách mối duyên, kiểm điều kiện, chữ tên người trong truyện).",
       "Sơn trang (game 0.3.4) trong Kế hoạch đi: thẻ tình trạng mọi động phủ — ổ ao / chuồng nào có món, ổ nào đã đầy (đầy thì thôi đẻ), mẻ ủ nào đã ngấm, mẻ kế ngấm năm nào, chỗ ủ trống, việc vặt của mùa.",
       "Điểm dừng ở động phủ có thêm việc 🐟 Sơn trang (tick \"kèm sơn trang\", bật sẵn): thu ao, chuồng (tính trước số món lúc bạn tới), lấy mẻ ủ đã ngấm, làm việc vặt; giá trị tính vào lộ trình."
-     ]
-    },
-    {
-     "v": "8.74.3",
-     "d": "",
-     "notes": [
-      "Hợp game 0.3.4: tab Đạo chướng lại đọc được cách phá Tham / Tình / Danh / Tri kiến chướng, danh sách sự kiện tâm cảnh và các ngộ (game đổi tên khóa dữ liệu nên bản trước báo \"Không đọc được\"). Sự kiện tâm cảnh ghi đúng số lần gặp mỗi kiếp (nay 2 lần, cách n…",
-      "Đạo chướng: ghi luật mới của game — đi ngoài đủ 5 năm chưa gặp chuyện hợp chướng thì game tự đặt sự kiện ở nơi gần nhất; tab hiện số năm đã đi và chỗ game đã đánh dấu (kèm nút chỉ đường).",
-      "Tab Bản mệnh: đủ 3 văn mới Phản Đòn, Hồi Xuân, Tịnh Hóa (bản mệnh thủ / hồi phục), Liệt cho cả chiêu thủ / hồi phục (½ mức), văn bẩm sinh bản mệnh hồi phục là Tụ Linh, số Kim Chung mới. Khung \"Nuốt món năm nay — ra văn nào\" lấy đúng hàm của game nên khớp cả…"
      ]
     }
    ]
@@ -988,14 +996,23 @@
   {
    "id": "vk_tu_hanh",
    "name": "Vạn Kiếp Tự Hành",
-   "version": "1.1.0",
+   "version": "1.2.0",
    "file": "mods/vk_tu_hanh.zip",
-   "sha256": "156ba2521cf0f8cceeb2bc4cdf4a3cd6a8865e2ec7447603cc3ad46ccda4978d",
-   "size": 61792,
+   "sha256": "6c704c05e58a1d6aa260d5c196bc8b0d271752f048c6451ceb24a3df393a1691",
+   "size": 73661,
    "rules": true,
    "desc": "Tự làm các việc lặp lại của một vòng tu luyện.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.2.0",
+     "d": "",
+     "notes": [
+      "Sơn trang tự làm (chạy ngầm và khi lộ trình ghé động phủ), ủ lại mẻ cũ nếu đủ liệu.",
+      "Lộ trình thêm 🎵 diễn đàn sáo ở tửu lâu (bỏ qua mini game, game tự chấm).",
+      "Tùy chọn nghị sự theo đa số hội đồng."
+     ]
+    },
     {
      "v": "1.1.0",
      "d": "",

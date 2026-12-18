@@ -5,14 +5,21 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.34.1",
+   "version": "4.34.2",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "24ad6e71ca88dc14693213f7ad26a602fa1fe03badca421ffab46c90750dda48",
-   "size": 1367606,
+   "sha256": "84d67b8a62326bfe9db07a1593f9c2f013f0be1cba009198c8baf76b57678e8a",
+   "size": 1371213,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.34.2",
+     "d": "2026-12-18",
+     "notes": [
+      "Hợp game 0.3.4: trình sửa bản mệnh có 3 văn mới Phản Đòn, Hồi Xuân, Tịnh Hóa (chỉ dùng được cho bản mệnh chiêu thủ / hồi phục), giá trị văn lấy theo bảng của game, văn bẩm sinh của bản mệnh hồi phục là Tụ Linh, Liệt cho chiêu thủ / hồi phục chỉ còn nửa giá trị."
+     ]
+    },
     {
      "v": "4.34.1",
      "d": "2026-12-18",
@@ -316,14 +323,23 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.74.2",
+   "version": "8.74.3",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "f2e7679e53bb9986679efc040cbebbce9d07f6864774a4175d5a280c304e7480",
-   "size": 1694843,
+   "sha256": "2ef9f8a0697c32e34cb85f4af172f6a02a877eb3e3eb8c2b99f5f3bd6572b549",
+   "size": 1701341,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.74.3",
+     "d": "",
+     "notes": [
+      "Hợp game 0.3.4: tab Đạo chướng lại đọc được cách phá Tham / Tình / Danh / Tri kiến chướng, danh sách sự kiện tâm cảnh và các ngộ (game đổi tên khóa dữ liệu nên bản trước báo \"Không đọc được\"). Sự kiện tâm cảnh ghi đúng số lần gặp mỗi kiếp (nay 2 lần, cách n…",
+      "Đạo chướng: ghi luật mới của game — đi ngoài đủ 5 năm chưa gặp chuyện hợp chướng thì game tự đặt sự kiện ở nơi gần nhất; tab hiện số năm đã đi và chỗ game đã đánh dấu (kèm nút chỉ đường).",
+      "Tab Bản mệnh: đủ 3 văn mới Phản Đòn, Hồi Xuân, Tịnh Hóa (bản mệnh thủ / hồi phục), Liệt cho cả chiêu thủ / hồi phục (½ mức), văn bẩm sinh bản mệnh hồi phục là Tụ Linh, số Kim Chung mới. Khung \"Nuốt món năm nay — ra văn nào\" lấy đúng hàm của game nên khớp cả…"
+     ]
+    },
     {
      "v": "8.74.2",
      "d": "",
@@ -348,14 +364,6 @@
       "🧊 Tiêu hỏa độc: uống đan giải hỏa độc có trong túi, bế quan ở động phủ nếu là nơi hệ băng / thủy; nơi khác thì chỉ chỗ băng / thủy gần nhất và số năm cần. Ô \"Năm ở động phủ\" để tự đặt thời gian ở lại.",
       "🗡 Bản mệnh: thăng phẩm (số năm, thọ, linh thạch, tỉ lệ hỏng), huyết luyện, số lượt nuốt pháp khí còn lại.",
       "Chưa có động phủ đi kịp thì dùng chỗ bế quan gần nhất (không phải hoang dã) cho dị hỏa và bản mệnh."
-     ]
-    },
-    {
-     "v": "8.73.0",
-     "d": "",
-     "notes": [
-      "Bí cảnh đỡ giật lag. Gợi ý nước đi nổi trong trận (bảng Trợ lý đóng) trước đây tính hết mọi cách đánh liền một mạch mỗi lượt, điện thoại đứng 1–2 giây. Nay tính từng mẩu nhỏ lúc máy rảnh, lượt đổi giữa chừng thì bỏ; trên điện thoại chỉ thử 12 cách đầu và tắ…",
-      "Chỉ đường bí cảnh không cần mở bảng. Trong bí cảnh có thẻ nhỏ 🧭 Bước tiếp ở góc trái: tới khu nào, còn trong mây thì đi qua chỗ nào trước, tới nơi chọn lựa chọn nào (như khung Bước tiếp theo ở tab Bí cảnh). Bản đồ bí cảnh vẽ tuyến vàng tới khu kế tiếp, đánh…"
      ]
     }
    ]

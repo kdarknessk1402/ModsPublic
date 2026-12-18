@@ -1029,14 +1029,23 @@
   {
    "id": "vk_the_chat_mo_rong",
    "name": "Vạn Kiếp Thể Chất Đường Tu · Mở Rộng",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "file": "mods/vk_the_chat_mo_rong.zip",
-   "sha256": "f1e81deae4ca854e7da2568cb15f3bded651a3ceb01dc06a00a3002dbf8eddb2",
-   "size": 475135,
+   "sha256": "5ee9333d12c5e815a27b624e1ee2a401726b67503d44e3ac3a68fcfafd463b79",
+   "size": 548049,
    "rules": true,
    "desc": "28 thể chất cho 28 đường tu, cân theo đồ gốc cùng đồ của Vạn Kiếp Luyện Hư, Đông Hoang, Make Phaptu Great Again. Khuôn kinh mạch 86 ô (rộng hơn Phàm thể của game 25% trở lên ở mọi cảnh giới, có Luyện Hư thì nới tiếp tới 122 ô).",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.1.0",
+     "d": "",
+     "notes": [
+      "Thêm 18 thể chất gốc của game làm lại cho bản Mở Rộng (mã `the_chat.vk_the_chat_mo_rong_goc_<tên>`, tên thêm “· Mở Rộng”): Bách Thảo, Thiết cốt, Kiếm cốt, Hoang Cổ, Cửu Âm, Âm Hồn, Huyền Vũ, Liệt Dương, Vạn Độc, Cửu U, Thú Tâm, Tử Lôi, Thanh Phong, Nhược Th…",
+      "Giữ hình khuôn, số huyệt, hệ, nét trận, kim đan; khuôn rộng hơn khuôn gốc 25% ở mọi cảnh giới; bỏ phản phệ, ép băng / ép ám và điểm trừ; cân 100 điểm như 28 thể chất đường tu. Kiếm cốt vẫn kinh lộ 7 (×1,7).",
+      "28 thể chất đường tu giữ nguyên. Mở chọn ở Thiên mệnh áp cho cả 46 thể chất."
+     ]
+    },
     {
      "v": "1.0.0",
      "d": "",

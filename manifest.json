@@ -330,14 +330,25 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.77.0",
+   "version": "8.78.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "52cf54aa5c55273453996a26988d4cf89dce707aa2c40ac9a65d218033a845e2",
-   "size": 1733532,
+   "sha256": "3beac850380a087e698b671ea8f7d7184f2c853c2221e72f79352fdf431842e1",
+   "size": 1744163,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.78.0",
+     "d": "",
+     "notes": [
+      "Tab mới Đàn sáo · đời phàm (nhóm Bản đồ):",
+      "Đàn sáo: nhạc cụ đang có (cây game dùng), tay nghề (từ ngộ tính, xuất thân Kẻ hát rong, công pháp âm), tự chơi được tối đa bao nhiêu điểm, bỏ qua mini game thì trung bình mấy điểm và chắc Đạt không, bảng linh thạch Tửu lâu / Hội hoa đăng theo bậc nhạc cụ và…",
+      "Người mê âm luật · tri âm: ai hợp tấu được, đã Tốt mấy lần (2 lần là tri âm), ai đã là tri âm.",
+      "Đời phàm nhân: đang sống thì ghi nơi, thân phận, năm thứ mấy, Sinh kế / Tình thân / Bình an, việc năm nay còn thiếu, người trong đời phàm; chưa sống thì ghi chỗ này nhập thế được chưa và vì sao.",
+      "Chỉ đọc save."
+     ]
+    },
     {
      "v": "8.77.0",
      "d": "",
@@ -368,13 +379,6 @@
       "Hợp game 0.3.4: tab Đạo chướng lại đọc được cách phá Tham / Tình / Danh / Tri kiến chướng, danh sách sự kiện tâm cảnh và các ngộ (game đổi tên khóa dữ liệu nên bản trước báo \"Không đọc được\"). Sự kiện tâm cảnh ghi đúng số lần gặp mỗi kiếp (nay 2 lần, cách n…",
       "Đạo chướng: ghi luật mới của game — đi ngoài đủ 5 năm chưa gặp chuyện hợp chướng thì game tự đặt sự kiện ở nơi gần nhất; tab hiện số năm đã đi và chỗ game đã đánh dấu (kèm nút chỉ đường).",
       "Tab Bản mệnh: đủ 3 văn mới Phản Đòn, Hồi Xuân, Tịnh Hóa (bản mệnh thủ / hồi phục), Liệt cho cả chiêu thủ / hồi phục (½ mức), văn bẩm sinh bản mệnh hồi phục là Tụ Linh, số Kim Chung mới. Khung \"Nuốt món năm nay — ra văn nào\" lấy đúng hàm của game nên khớp cả…"
-     ]
-    },
-    {
-     "v": "8.74.2",
-     "d": "",
-     "notes": [
-      "Lộ trình: bộ còn thiếu món vẫn có nút \"Áp dụng phần đã có\": đặt các món bạn đang có đúng chỗ của bộ đề xuất, chừa trống chỗ món thiếu (cả các bộ đi bắt đệ). Có đủ món thì nút áp dụng cả bộ hiện như cũ."
      ]
     }
    ]

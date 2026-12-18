@@ -301,14 +301,21 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.74.1",
+   "version": "8.74.2",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "3446ab9904e57e2efc554faeba1d5494c8f7dc64412f9d2b316bc135bef29434",
-   "size": 1693374,
+   "sha256": "f2e7679e53bb9986679efc040cbebbce9d07f6864774a4175d5a280c304e7480",
+   "size": 1694843,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.74.2",
+     "d": "",
+     "notes": [
+      "Lộ trình: bộ còn thiếu món vẫn có nút \"Áp dụng phần đã có\": đặt các món bạn đang có đúng chỗ của bộ đề xuất, chừa trống chỗ món thiếu (cả các bộ đi bắt đệ). Có đủ món thì nút áp dụng cả bộ hiện như cũ."
+     ]
+    },
     {
      "v": "8.74.1",
      "d": "",
@@ -334,13 +341,6 @@
      "notes": [
       "Bí cảnh đỡ giật lag. Gợi ý nước đi nổi trong trận (bảng Trợ lý đóng) trước đây tính hết mọi cách đánh liền một mạch mỗi lượt, điện thoại đứng 1–2 giây. Nay tính từng mẩu nhỏ lúc máy rảnh, lượt đổi giữa chừng thì bỏ; trên điện thoại chỉ thử 12 cách đầu và tắ…",
       "Chỉ đường bí cảnh không cần mở bảng. Trong bí cảnh có thẻ nhỏ 🧭 Bước tiếp ở góc trái: tới khu nào, còn trong mây thì đi qua chỗ nào trước, tới nơi chọn lựa chọn nào (như khung Bước tiếp theo ở tab Bí cảnh). Bản đồ bí cảnh vẽ tuyến vàng tới khu kế tiếp, đánh…"
-     ]
-    },
-    {
-     "v": "8.72.5",
-     "d": "",
-     "notes": [
-      "Bán ngay (Dọn kho): ngưng bán khi chợ chớm ngập. Ô mới \"Ngưng bán khi chợ\": *chớm đồn đại* (chỉ bán món còn giá ×1), *chớm lạm phát* (chịu giá ×0,8) hoặc *không ngưng* (bán hết như trước). Tool dùng đúng hàm tính độ ngập chợ của game: món cùng nước, cùng lo…"
      ]
     }
    ]

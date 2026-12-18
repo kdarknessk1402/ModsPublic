@@ -5,14 +5,21 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.34.2",
+   "version": "4.35.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "84d67b8a62326bfe9db07a1593f9c2f013f0be1cba009198c8baf76b57678e8a",
-   "size": 1371213,
+   "sha256": "d56342cf262ee6d956b2c960a10024d51d3ec23a88423a47566f7a72c811ccf2",
+   "size": 1383855,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.35.0",
+     "d": "2026-12-18",
+     "notes": [
+      "Mục mới Phá chướng (nhóm Nhân vật): đang vướng đạo chướng thì bấm Phá chướng ngay (dùng hàm của game, không cần tìm sự kiện hay chờ 5 năm) rồi chọn ngộ. Bù ngộ cho đại cảnh giới đã qua mà chưa phá chướng: chọn chướng và ngộ, mỗi đại cảnh giới một ngộ, giá trị theo bảng của game."
+     ]
+    },
     {
      "v": "4.34.2",
      "d": "2026-12-18",

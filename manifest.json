@@ -939,6 +939,33 @@
      ]
     }
    ]
+  },
+  {
+   "id": "vk_tu_hanh",
+   "name": "Vạn Kiếp Tự Hành",
+   "version": "1.1.0",
+   "file": "mods/vk_tu_hanh.zip",
+   "sha256": "156ba2521cf0f8cceeb2bc4cdf4a3cd6a8865e2ec7447603cc3ad46ccda4978d",
+   "size": 61792,
+   "rules": true,
+   "desc": "Tự làm các việc lặp lại của một vòng tu luyện.",
+   "author": "Tác giả: Kdarknessk",
+   "changes": [
+    {
+     "v": "1.1.0",
+     "d": "",
+     "notes": [
+      "Tự Hành chạy độc lập, không cần Trợ lý: tự lập lộ trình (hái thuốc, săn yêu, động phủ, việc đã nhận) bằng hàm đánh giá của game, chỉ đường từng điểm, nút \"Chỉ đi tới đây\"."
+     ]
+    },
+    {
+     "v": "1.0.0",
+     "d": "",
+     "notes": [
+      "Bản đầu: phần chạy ngầm (linh điền, dị hỏa, hỏa độc, bản mệnh) và nút 🧭 chạy lộ trình Kế hoạch đi của Trợ lý."
+     ]
+    }
+   ]
   }
  ],
  "hub": {

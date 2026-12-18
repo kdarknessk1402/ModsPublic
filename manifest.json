@@ -356,14 +356,21 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "2.7.3",
+   "version": "2.7.4",
    "file": "mods/vk_luyen_hu.zip",
-   "sha256": "d19b01ea9f09990cdca13e3efbb8b27bba8c5bf8af64303659d687b029237c9e",
-   "size": 7167526,
+   "sha256": "9028ce47596ec8c4b46af555a4092a6834ce38ef496b0a2bb23dda1eec68e7d5",
+   "size": 7170473,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "2.7.4",
+     "d": "2026-12-18",
+     "notes": [
+      "Lò Rèn trong tab Cường hóa vừa khung trên máy tính: hai nửa tự cuộn, lò co lại khi chật nên nút Cường hóa luôn thấy, không phải cuộn cả trang. Mô tả hướng trong tab mặc định gập. Cách cường hóa không đổi."
+     ]
+    },
     {
      "v": "2.7.3",
      "d": "2026-12-17",

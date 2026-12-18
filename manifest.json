@@ -5,14 +5,21 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.34.0",
+   "version": "4.34.1",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "bbc3ac4392c02b6669cdf801701d0f20b84dd3922057df374414445eec5af946",
-   "size": 1364669,
+   "sha256": "24ad6e71ca88dc14693213f7ad26a602fa1fe03badca421ffab46c90750dda48",
+   "size": 1367606,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.34.1",
+     "d": "2026-12-18",
+     "notes": [
+      "Khởi sinh, thẻ Linh căn & thể chất: thêm ô \"Chỉ hiện thể chất tự tạo (của mod)\". Bỏ tick chỉ hiện thể chất gốc của game; tick chỉ hiện thể chất do mod tạo. Lựa chọn được ghi nhớ; cấu hình đang dùng thể chất tự tạo thì ô tự tick theo."
+     ]
+    },
     {
      "v": "4.34.0",
      "d": "2026-12-18",

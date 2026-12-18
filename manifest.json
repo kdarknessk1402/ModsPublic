@@ -5,14 +5,22 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.33.17",
+   "version": "4.34.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "4be85855edd1ff0c460918a6680c4508c019b7d0768d6eea72bf2f658199b389",
-   "size": 1340805,
+   "sha256": "bbc3ac4392c02b6669cdf801701d0f20b84dd3922057df374414445eec5af946",
+   "size": 1364669,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.34.0",
+     "d": "2026-12-18",
+     "notes": [
+      "Trang mới Người quen & hồi sinh: hảo cảm 100, ngang cảnh giới, lực chiến người quen (đúng trần của game), theo hộ vệ (mãi / 10 / 50 năm) và tùy chọn số người hộ vệ tối đa.",
+      "Tin vui ngay với đạo lữ (chắc chắn, game vẫn kiểm cùng nơi, khác giới, đủ tuổi); sửa túi đồ người quen (trang bị, túi, đồ đoạt được, hành trang); hồi sinh người quen đã mất do bạn chọn, thêm thọ nếu đã quá thọ."
+     ]
+    },
     {
      "v": "4.33.17",
      "d": "2026-12-18",

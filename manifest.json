@@ -338,14 +338,26 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.80.0",
+   "version": "8.81.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "af91fe20d65bcefa4acc8bd651fbd4fac05bed70532e601aab1deaf6b49238c4",
-   "size": 1758831,
+   "sha256": "3c428a332e4d37e1b1d8cdf2e9447ada1880cdda507f3651bf0be090c37fb7e7",
+   "size": 1773347,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.81.0",
+     "d": "",
+     "notes": [
+      "Tổng quan → thẻ \"Nhắc tu luyện\" (đầu tab), mục tiêu luôn là Hoàn Mỹ:",
+      "Thương thế: chỉ đúng viên nào trong túi nên uống và mấy viên. Không có thì gợi ý đan chữa dùng được ở cảnh giới này, kèm nơi mua, Tàng Kinh Các, đan phương. Đan quá thấp mà game coi là \"đan lực quá yếu\" thì không gợi ý.",
+      "Đạo cơ chấn tổn sau lần đột phá thất bại: báo số lần và mức trừ tỉ lệ, chỉ đan chữa đúng cảnh giới (Ôn Cơ / Bổ Khuyết / Hoàn Nguyên / Bổ Thiên Đan).",
+      "Kinh mạch đứt gãy / chấn tắc: đếm số ô hỏng, chỉ cao chữa.",
+      "Đột phá: còn bao lâu bế quan tới Đại viên mãn, tỉ lệ với đan đang có, mỗi đan còn thiếu nâng lên bao nhiêu và kiếm ở đâu. Khi đã Đại viên mãn, tool chạy thử đột phá trên bản sao và báo trước sẽ ra phẩm gì. Chưa Hoàn Mỹ hoặc sẽ thất bại thì dặn khoan bấm.",
+      "Trùng kết: cảnh giới hiện tại chưa Hoàn Mỹ thì nhắc, kèm điều kiện, số năm, tỉ lệ tẩu hỏa, đan đang có, và ôn dưỡng nếu dùng được."
+     ]
+    },
     {
      "v": "8.80.0",
      "d": "",
@@ -374,17 +386,6 @@
       "Người mê âm luật · tri âm: ai hợp tấu được, đã Tốt mấy lần (2 lần là tri âm), ai đã là tri âm.",
       "Đời phàm nhân: đang sống thì ghi nơi, thân phận, năm thứ mấy, Sinh kế / Tình thân / Bình an, việc năm nay còn thiếu, người trong đời phàm; chưa sống thì ghi chỗ này nhập thế được chưa và vì sao.",
       "Chỉ đọc save."
-     ]
-    },
-    {
-     "v": "8.77.0",
-     "d": "",
-     "notes": [
-      "Tab mới Việc định kỳ (nhóm Tổng quan) gom việc định kỳ của game 0.3.4 về một trang:",
-      "Tru Ma Lệnh: đang bị truy sát bậc mấy, bao nhiêu điểm, thêm mấy điểm thì lên bậc, mỗi lần cử mấy người (kẻ cầm đầu mạnh cỡ nào, chặn mọi nơi hay chỉ trong vùng), lần cử người kế, năm lệnh hạ bậc nếu không gây thêm vụ, các vụ còn tính.",
-      "Chính ma đại chiến: năm thứ mấy / còn mấy năm, tỉ số hai phe, minh chủ hai phe, công của bạn và hạng, mốc thưởng (còn bao nhiêu công tới mốc kế), thưởng cuối và danh hiệu đứng đầu bảng, tranh ghế minh chủ, bảng công phe mình.",
-      "Tông môn / gia tộc / bộ lạc bạn giữ ghế: việc nghị sự chờ xử (kèm hạn, biến cố, thỉnh cầu), cảnh báo mưu phản / khủng hoảng, người đang chạy việc cho bạn (xong năm nào), ngân khố.",
-      "Chỉ đọc save, dùng hàm xem của game."
      ]
     }
    ]
@@ -695,14 +696,22 @@
   {
    "id": "van_kiep_luyen_nguc",
    "name": "Vạn Kiếp Luyện Ngục",
-   "version": "1.0.2",
+   "version": "1.1.0",
    "file": "mods/van_kiep_luyen_nguc.zip",
-   "sha256": "baefe020387cd5b318365355be5caad3c232ef4fb85b7b993232bf459ad5444a",
-   "size": 47223,
+   "sha256": "7807a30b90702092cc795114ad56235a7b696d9420edcd6ff433413ffff74bcf",
+   "size": 48179,
    "rules": true,
    "desc": "Tăng độ khó và chiều sâu cho quái (trí khôn, đồ, tinh anh biến dị mang đặc tính của game) và Lò luyện boss tự thiết kế, đánh thật có thưởng. Mặc định tắt. Là mod đổi luật nên Tỉ thí tạm khoá khi bật.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.1.0",
+     "d": "2026-12-19",
+     "notes": [
+      "Trần chỉnh nâng gấp 3: khí huyết địch tới ×30, sát thương ×18, tinh anh ×30/×18, boss Lò luyện khí huyết ×150, sát thương ×60.",
+      "Thêm mức Vô Gián = gấp 3 Địa ngục. Giữ giới hạn game: AI tối đa cấp 3, hộ thể tối đa 60%."
+     ]
+    },
     {
      "v": "1.0.2",
      "d": "2026-12-13",

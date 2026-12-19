@@ -1,6 +1,6 @@
 {
  "name": "Vạn Kiếp Mods",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "mods": [
   {
    "id": "hon_don_dao_thai",
@@ -338,14 +338,24 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.79.0",
+   "version": "8.80.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "0a712ac6612fb1d7200f5c24edb7d67a94cdccb0cadcc250bf2274e97ba59f05",
-   "size": 1750367,
+   "sha256": "af91fe20d65bcefa4acc8bd651fbd4fac05bed70532e601aab1deaf6b49238c4",
+   "size": 1758831,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.80.0",
+     "d": "",
+     "notes": [
+      "Lộ trình → Tối ưu tối đa giờ chạy tối đa 2 vòng, mỗi vòng = tối ưu rồi lấp kín ô trống; vòng nào không ra bộ mạnh hơn thì dừng.",
+      "Lấp ô lấy món từ dữ liệu game đang chạy (game gốc + mọi mod đang cài: Luyện Hư, Đông Hoang, Pháp Tu…), dùng được tới cảnh giới đó, kể cả món chưa có trong túi; ưu tiên món kín nhiều ô, đúng hệ ô, phẩm cao.",
+      "Chỉ đặt món không sinh không khắc với vùng cần lấp; kiểm bằng hàm kinh mạch của game: món mới thông, không mảnh nào giảm hệ số hay mất thông, điểm nghịch không tăng, linh lực không giảm. Món có chiêu thì đánh thử thêm, chỉ nhận khi điểm không giảm. Phần lấp…",
+      "Kết quả ghi \"lấp thêm N món vào ô trống\"; nguồn từng món (tiệm, rơi, sự kiện, mod) xem ở danh sách món của cảnh giới đó như trước."
+     ]
+    },
     {
      "v": "8.79.0",
      "d": "",
@@ -375,18 +385,6 @@
       "Chính ma đại chiến: năm thứ mấy / còn mấy năm, tỉ số hai phe, minh chủ hai phe, công của bạn và hạng, mốc thưởng (còn bao nhiêu công tới mốc kế), thưởng cuối và danh hiệu đứng đầu bảng, tranh ghế minh chủ, bảng công phe mình.",
       "Tông môn / gia tộc / bộ lạc bạn giữ ghế: việc nghị sự chờ xử (kèm hạn, biến cố, thỉnh cầu), cảnh báo mưu phản / khủng hoảng, người đang chạy việc cho bạn (xong năm nào), ngân khố.",
       "Chỉ đọc save, dùng hàm xem của game."
-     ]
-    },
-    {
-     "v": "8.76.0",
-     "d": "",
-     "notes": [
-      "Tab mới Chuỗi truyện (nhóm Bản đồ): mọi mối duyên đang mở trong kiếp — đang ở bước mấy / tổng mấy bước, bước kế là sự kiện gì, hiện ở đâu (đã hiện thì ghi nơi, nước và số năm đi tới), còn mấy năm mới tới hạn, còn thiếu điều kiện gì (ví dụ tuổi ≥ 30, cảnh gi…",
-      "Tick \"Hiện các lựa chọn của bước kế\" để xem trước mỗi lựa chọn dẫn tới đâu: món nhận, linh thạch, chỉ số, kẻ phải đánh, rẽ sang bước nào, xong chuỗi hay chuỗi đứt; màn điều tra / tranh đoạt ghi từng kết cục.",
-      "Kế hoạch đi thêm ô 🧵 Bước chuỗi truyện đã hiện trên bản đồ (bật sẵn): ghép các bước đã hiện trong tầm đi vào lộ trình.",
-      "Chỉ đọc save, dùng hàm của game (danh sách mối duyên, kiểm điều kiện, chữ tên người trong truyện).",
-      "Sơn trang (game 0.3.4) trong Kế hoạch đi: thẻ tình trạng mọi động phủ — ổ ao / chuồng nào có món, ổ nào đã đầy (đầy thì thôi đẻ), mẻ ủ nào đã ngấm, mẻ kế ngấm năm nào, chỗ ủ trống, việc vặt của mùa.",
-      "Điểm dừng ở động phủ có thêm việc 🐟 Sơn trang (tick \"kèm sơn trang\", bật sẵn): thu ao, chuồng (tính trước số món lúc bạn tới), lấy mẻ ủ đã ngấm, làm việc vặt; giá trị tính vào lộ trình."
      ]
     }
    ]

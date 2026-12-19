@@ -5,14 +5,21 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.36.0",
+   "version": "4.37.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "4d35de7e4bdabf00298dc0e4ae5bde6f71d12f397443fb29ebfd6205c9a15d73",
-   "size": 1401191,
+   "sha256": "ce5b7a521b9bac961ad47620501d5c733057a526ea7a9ce32403001a22249b4b",
+   "size": 1404812,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.37.0",
+     "d": "2026-12-19",
+     "notes": [
+      "Tùy chọn mới Chặn Hồng Loan Đại Kiếp (mặc định tắt): ai cài mod Thiên Mệnh Nghịch Thiên thì NPC không tự dùng Hồng Loan Phù lên mình nữa. Tự dùng Hồng Loan Phù, Tầm Duyên Phù, Ly Hôn Chứng vẫn bình thường."
+     ]
+    },
     {
      "v": "4.36.0",
      "d": "2026-12-18",

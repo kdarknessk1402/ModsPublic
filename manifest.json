@@ -338,14 +338,25 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.81.0",
+   "version": "8.82.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "3c428a332e4d37e1b1d8cdf2e9447ada1880cdda507f3651bf0be090c37fb7e7",
-   "size": 1773347,
+   "sha256": "4e8f61032068fe6c4f9914440034d021c6ad9c037447447ebb9256942c4e3859",
+   "size": 1782607,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.82.0",
+     "d": "",
+     "notes": [
+      "Tối ưu tối đa → mở đường cho ô bị pháp khí chắn. Pháp khí không dẫn thông (luật game), nên vùng ô trống chỉ giáp pháp khí thì món nào đặt vào cũng chết. Bước lấp giờ thử thêm:",
+      "dời pháp khí đang chắn sang chỗ khác (cùng món, mọi hướng) rồi lấp công pháp nối đường vào vùng đó, ưu tiên món kề pháp khí vừa dời để nó thông lại;",
+      "nhấc pháp khí ra, lấp đường trước rồi đặt pháp khí lại chỗ nó thông và có hệ số cao nhất.",
+      "Chỉ nhận khi mọi món cũ vẫn thông, điểm nghịch không tăng, kín hơn và đánh thử mạnh hơn bộ cũ. Thông báo ghi \"dời N pháp khí để mở đường\".",
+      "Thử trên một lưới có 11 ô bị chắn: dời Hàn Ngục Băng Quan, lấp thêm món, điểm 2681 → 2771."
+     ]
+    },
     {
      "v": "8.81.0",
      "d": "",
@@ -374,17 +385,6 @@
      "notes": [
       "Kế hoạch đi thêm ô 🎵 Diễn đàn sáo ở tửu lâu (bật sẵn, cần có nhạc cụ): ghép các tửu lâu trong tầm đi còn lượt diễn có thưởng năm nay (mỗi nơi 3 lượt / năm), kèm số linh thạch mỗi lượt nếu bỏ qua mini game.",
       "Tab mới Gia đình (nhóm Tra cứu): gia phả của game (ai còn sống, ai đã mất, cảnh giới, bạn đời, con cháu), số con nuôi, thê thiếp / thị quân, danh sách kẻ thề báo thù bạn (cảnh giới, vì sao, treo thưởng từ năm nào).",
-      "Chỉ đọc save."
-     ]
-    },
-    {
-     "v": "8.78.0",
-     "d": "",
-     "notes": [
-      "Tab mới Đàn sáo · đời phàm (nhóm Bản đồ):",
-      "Đàn sáo: nhạc cụ đang có (cây game dùng), tay nghề (từ ngộ tính, xuất thân Kẻ hát rong, công pháp âm), tự chơi được tối đa bao nhiêu điểm, bỏ qua mini game thì trung bình mấy điểm và chắc Đạt không, bảng linh thạch Tửu lâu / Hội hoa đăng theo bậc nhạc cụ và…",
-      "Người mê âm luật · tri âm: ai hợp tấu được, đã Tốt mấy lần (2 lần là tri âm), ai đã là tri âm.",
-      "Đời phàm nhân: đang sống thì ghi nơi, thân phận, năm thứ mấy, Sinh kế / Tình thân / Bình an, việc năm nay còn thiếu, người trong đời phàm; chưa sống thì ghi chỗ này nhập thế được chưa và vì sao.",
       "Chỉ đọc save."
      ]
     }

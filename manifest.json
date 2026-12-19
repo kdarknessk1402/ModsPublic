@@ -1088,6 +1088,30 @@
      ]
     }
    ]
+  },
+  {
+   "id": "vk_balance",
+   "name": "Vạn Kiếp Balance 0.3.3",
+   "version": "1.0.0",
+   "file": "mods/vk_balance.zip",
+   "sha256": "25f30215253d4432a046db255fcf057014a0f60121596a56a7e6f76479c7698b",
+   "size": 3734704,
+   "rules": true,
+   "desc": "Cân bằng đường tu cho game 0.3.3. Thêm 158 công pháp, pháp khí và 17 bộ món vào chỗ còn thiếu ở mọi cảnh giới (Phàm Nhân → Độ Kiếp), để khi max đồ thì đường tu nào, hệ nào, linh căn nào cũng có món ngang tầm.",
+   "author": "Tác giả: Kdarknessk",
+   "changes": [
+    {
+     "v": "1.0.0",
+     "d": "",
+     "notes": [
+      "Có trên Vạn Kiếp Hub.",
+      "158 món mới (51 tâm pháp, 107 pháp khí / công pháp có chiêu) và 17 bộ món, từ Phàm Nhân tới Độ Kiếp, ảnh riêng cho cả 158 món.",
+      "Mỗi món dựng trên khuôn món game cùng đường tu và vai (giữ hình kinh mạch, kiểu chiêu), đổi hệ và hiệu ứng đặc trưng cho hợp hệ.",
+      "Uy chiêu đặt ngang nhóm 5% món mạnh nhất cùng phẩm, không vượt món mạnh nhất; phí chiêu theo công thức của game; bị động lấp 96–99% ngân sách của game. Bộ kiểm nội dung của game: 0 lỗi.",
+      "Không sửa món cũ, không đụng PvP, không có phản phệ hay điểm nghịch (món khuôn có chỉ số trừ thì bỏ phần trừ)."
+     ]
+    }
+   ]
   }
  ],
  "hub": {

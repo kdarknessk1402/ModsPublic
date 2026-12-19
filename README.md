@@ -24,6 +24,7 @@ Có bản mới thì Hub báo khi vào game; mở bảng Hub để xem nội dun
 | Vạn Kiếp Luyện Ngục | 1.1.0 | Kdarknessk | có |
 | Make Phaptu Great Again | 1.0.0 | Kdarknessk | có |
 | Vạn Kiếp Dị Hỏa | 1.0.0 | Kdarknessk | có |
+| Vạn Kiếp Chưởng Thiên Bình | 1.1.0 | Kdarknessk | có |
 | Vạn Kiếp Điểm Luân Hồi | 1.0.0 | Kdarknessk | có |
 | Soi Đệ | 1.0.0 | Kdarknessk, Vĩnh Sinh Giả | không |
 | Thấu Nhân | 1.0.0 | Kdarknessk | không |

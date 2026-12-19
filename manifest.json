@@ -779,6 +779,34 @@
    ]
   },
   {
+   "id": "vk_chuong_thien_binh",
+   "name": "Vạn Kiếp Chưởng Thiên Bình",
+   "version": "1.1.0",
+   "file": "mods/vk_chuong_thien_binh.zip",
+   "sha256": "4c4b12c9eca65443077c1b0d94abfe2e4de695472a53f77e0c5b7a7987ad8bab",
+   "size": 37943,
+   "rules": true,
+   "desc": "Thêm dị bảo Nghịch Thiên Chưởng Thiên Bình (có ảnh riêng): pháp khí theo kiếp, chiêu hồi phục Lục Dịch Hồi Xuân, cây linh điền chín nhanh. Tùy chọn Cách nhận bình: nhặt ở sự kiện Bình xanh bên suối ngoài hoang dã, hoặc vào kiếp là có sẵn trong túi.",
+   "author": "Tác giả: Kdarknessk",
+   "changes": [
+    {
+     "v": "1.1.0",
+     "d": "",
+     "notes": [
+      "Có trên Vạn Kiếp Hub.",
+      "Tùy chọn mới Cách nhận bình: nhặt ở sự kiện bên suối (như cũ) hoặc vào thẳng túi khi vào kiếp (mỗi kiếp một lần, đã có thì thôi)."
+     ]
+    },
+    {
+     "v": "1.0.0",
+     "d": "",
+     "notes": [
+      "Bản đầu: dị bảo Chưởng Thiên Bình (có ảnh riêng) và sự kiện Bình xanh bên suối."
+     ]
+    }
+   ]
+  },
+  {
    "id": "vk_diem_luan_hoi",
    "name": "Vạn Kiếp Điểm Luân Hồi",
    "version": "1.0.0",

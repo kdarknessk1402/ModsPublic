@@ -345,14 +345,35 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.82.0",
+   "version": "8.84.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "4e8f61032068fe6c4f9914440034d021c6ad9c037447447ebb9256942c4e3859",
-   "size": 1782607,
+   "sha256": "c36857b48902a2ac0608c7a8347d2bf79fce4e0642afe248684a9f363316060d",
+   "size": 1794122,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.84.0",
+     "d": "",
+     "notes": [
+      "Đồ trong game: nhãn món mới của game gốc. Món game thêm ở bản 0.3.4 hiện nhãn 🆕 0.3.4 cạnh tên (12 món: 6 đàn sáo, 3 linh cầm Bạch Vũ Linh Kê / Ngọc Tỷ Linh Áp / Thanh Vũ Tiên Hạc và trứng, lông của chúng). Danh sách lấy bằng cách so dữ liệu game bản cũ và…",
+      "Bộ lọc có thêm ô \"🆕 Mới cập nhật / Mới ở bản game 0.3.4 / Mới thấy\" và kiểu xếp \"món mới lên đầu\".",
+      "Mới thấy: khi game vừa cập nhật mà Trợ lý chưa có bản mới, món chưa từng có trong dữ liệu lần trước tự hiện nhãn 🆕 mới thấy trong 14 ngày. Nếu cùng lúc vừa cài mod thì món mod cũng hiện nhãn này.",
+      "Gồm luôn các thay đổi của 8.83.0 (kinh mạch không còn vùng ô chết vì pháp khí chắn, ưu tiên kín ô)."
+     ]
+    },
+    {
+     "v": "8.83.0",
+     "d": "",
+     "notes": [
+      "Kinh mạch không còn vùng ô chết vì pháp khí chắn đường. Pháp khí không dẫn thông (luật game). Từ bản này, mọi phép chấm bộ (Lộ trình, Tối ưu thêm, Tối ưu tối đa, tab Kinh mạch, Tư vấn build) đều trừ điểm theo số ô trống bị chắn mà vẫn có món đặt vừa (mỗi ô…",
+      "Ít ô trống hơn: hai bộ mạnh gần ngang nhau thì chọn bộ kín ô hơn. Mức \"Đổi sức lấy kín\" chọn được cạnh nút Tối ưu tối đa: không / 1% (mặc định) / 3% / 5%.",
+      "Tối ưu tối đa dựng thêm các bộ khởi đầu kiểu cây (công pháp tỏa từ đan điền theo nhiều hướng quét và ô khó trước, pháp khí ở đầu cành) và xét thêm nhóm công pháp dẫn đường (mỗi cỡ 1–4 ô × mỗi hệ, kể cả vô sắc, từ dữ liệu game + mod).",
+      "Bỏ bước \"mở đường\" kiểu vá của 8.82.0.",
+      "Thử trên game 0.3.4: bộ có 11 ô chết sau Tối ưu tối đa thành kín 43/43, mạnh hơn 13%; 8 lần dựng Lộ trình ở hai cảnh giới đều 0 ô chết, kín hết lưới."
+     ]
+    },
     {
      "v": "8.82.0",
      "d": "",
@@ -374,25 +395,6 @@
       "Kinh mạch đứt gãy / chấn tắc: đếm số ô hỏng, chỉ cao chữa.",
       "Đột phá: còn bao lâu bế quan tới Đại viên mãn, tỉ lệ với đan đang có, mỗi đan còn thiếu nâng lên bao nhiêu và kiếm ở đâu. Khi đã Đại viên mãn, tool chạy thử đột phá trên bản sao và báo trước sẽ ra phẩm gì. Chưa Hoàn Mỹ hoặc sẽ thất bại thì dặn khoan bấm.",
       "Trùng kết: cảnh giới hiện tại chưa Hoàn Mỹ thì nhắc, kèm điều kiện, số năm, tỉ lệ tẩu hỏa, đan đang có, và ôn dưỡng nếu dùng được."
-     ]
-    },
-    {
-     "v": "8.80.0",
-     "d": "",
-     "notes": [
-      "Lộ trình → Tối ưu tối đa giờ chạy tối đa 2 vòng, mỗi vòng = tối ưu rồi lấp kín ô trống; vòng nào không ra bộ mạnh hơn thì dừng.",
-      "Lấp ô lấy món từ dữ liệu game đang chạy (game gốc + mọi mod đang cài: Luyện Hư, Đông Hoang, Pháp Tu…), dùng được tới cảnh giới đó, kể cả món chưa có trong túi; ưu tiên món kín nhiều ô, đúng hệ ô, phẩm cao.",
-      "Chỉ đặt món không sinh không khắc với vùng cần lấp; kiểm bằng hàm kinh mạch của game: món mới thông, không mảnh nào giảm hệ số hay mất thông, điểm nghịch không tăng, linh lực không giảm. Món có chiêu thì đánh thử thêm, chỉ nhận khi điểm không giảm. Phần lấp…",
-      "Kết quả ghi \"lấp thêm N món vào ô trống\"; nguồn từng món (tiệm, rơi, sự kiện, mod) xem ở danh sách món của cảnh giới đó như trước."
-     ]
-    },
-    {
-     "v": "8.79.0",
-     "d": "",
-     "notes": [
-      "Kế hoạch đi thêm ô 🎵 Diễn đàn sáo ở tửu lâu (bật sẵn, cần có nhạc cụ): ghép các tửu lâu trong tầm đi còn lượt diễn có thưởng năm nay (mỗi nơi 3 lượt / năm), kèm số linh thạch mỗi lượt nếu bỏ qua mini game.",
-      "Tab mới Gia đình (nhóm Tra cứu): gia phả của game (ai còn sống, ai đã mất, cảnh giới, bạn đời, con cháu), số con nuôi, thê thiếp / thị quân, danh sách kẻ thề báo thù bạn (cảnh giới, vì sao, treo thưởng từ năm nào).",
-      "Chỉ đọc save."
      ]
     }
    ]

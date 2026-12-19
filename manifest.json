@@ -851,14 +851,21 @@
   {
    "id": "thau_nhan",
    "name": "Thấu Nhân",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "file": "mods/thau_nhan.zip",
-   "sha256": "fbbc885ad8d552bc458d652be702d2c83cef8a0556e6c6eed09a8b20702268dc",
-   "size": 10999,
+   "sha256": "aee9ac877ff8e0b6bad2f55d9a2c5aabb11066b01aa90f736fbb2b5c364137ed",
+   "size": 11610,
    "rules": false,
-   "desc": "Bấm vào một người (thẻ Người ở đây, thẻ Nhân mạch) là thấy đủ thông tin người đó, không cần quen biết: cảnh giới thật, tuổi thật, thọ nguyên (thọ gốc, đan thọ, còn bao nhiêu năm / bao nhiêu phần trăm, cảnh báo khi sắp hết thọ), că",
+   "desc": "Bấm vào một người (thẻ Người ở đây, thẻ Nhân mạch) là thấy đủ thông tin người đó, không cần quen biết: cảnh giới thật, tuổi thật, thọ nguyên (thọ gốc, đan thọ, còn bao nhiêu năm / bao nhiêu phần trăm, cảnh báo khi người khác giới ",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.0.1",
+     "d": "2026-12-20",
+     "notes": [
+      "Cảnh báo đỏ \"Kết đạo lữ dễ sớm thành góa\" chỉ hiện khi người đó khác giới với nhân vật của bạn (so giới tính hiện tại của cả hai, đổi giới bằng mod khác cũng tính theo). Cùng giới thì chỉ tô đỏ số thọ còn lại."
+     ]
+    },
     {
      "v": "1.0.0",
      "d": "2026-12-12",

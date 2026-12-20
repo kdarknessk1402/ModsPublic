@@ -359,14 +359,22 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.84.0",
+   "version": "8.85.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "c36857b48902a2ac0608c7a8347d2bf79fce4e0642afe248684a9f363316060d",
-   "size": 1794122,
+   "sha256": "7e2fbc199734b07b44db22ffa4610dd35b8596c6ac2fea2caf46d0538daf69d7",
+   "size": 1795392,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.85.0",
+     "d": "",
+     "notes": [
+      "Nút nổi 助 tự mờ: 10 giây không chạm thì nút mờ dần còn khoảng 30% để đỡ che màn hình. Vẫn nhìn thấy, vẫn bấm, kéo và giữ để mở menu nhanh như thường.",
+      "Chạm, rê chuột lên nút, mở bảng Trợ lý hay menu nhanh là nút rõ lại ngay. Khi có chấm vàng gợi ý mua mới, nút cũng rõ lại để bạn thấy."
+     ]
+    },
     {
      "v": "8.84.0",
      "d": "",
@@ -397,18 +405,6 @@
       "nhấc pháp khí ra, lấp đường trước rồi đặt pháp khí lại chỗ nó thông và có hệ số cao nhất.",
       "Chỉ nhận khi mọi món cũ vẫn thông, điểm nghịch không tăng, kín hơn và đánh thử mạnh hơn bộ cũ. Thông báo ghi \"dời N pháp khí để mở đường\".",
       "Thử trên một lưới có 11 ô bị chắn: dời Hàn Ngục Băng Quan, lấp thêm món, điểm 2681 → 2771."
-     ]
-    },
-    {
-     "v": "8.81.0",
-     "d": "",
-     "notes": [
-      "Tổng quan → thẻ \"Nhắc tu luyện\" (đầu tab), mục tiêu luôn là Hoàn Mỹ:",
-      "Thương thế: chỉ đúng viên nào trong túi nên uống và mấy viên. Không có thì gợi ý đan chữa dùng được ở cảnh giới này, kèm nơi mua, Tàng Kinh Các, đan phương. Đan quá thấp mà game coi là \"đan lực quá yếu\" thì không gợi ý.",
-      "Đạo cơ chấn tổn sau lần đột phá thất bại: báo số lần và mức trừ tỉ lệ, chỉ đan chữa đúng cảnh giới (Ôn Cơ / Bổ Khuyết / Hoàn Nguyên / Bổ Thiên Đan).",
-      "Kinh mạch đứt gãy / chấn tắc: đếm số ô hỏng, chỉ cao chữa.",
-      "Đột phá: còn bao lâu bế quan tới Đại viên mãn, tỉ lệ với đan đang có, mỗi đan còn thiếu nâng lên bao nhiêu và kiếm ở đâu. Khi đã Đại viên mãn, tool chạy thử đột phá trên bản sao và báo trước sẽ ra phẩm gì. Chưa Hoàn Mỹ hoặc sẽ thất bại thì dặn khoan bấm.",
-      "Trùng kết: cảnh giới hiện tại chưa Hoàn Mỹ thì nhắc, kèm điều kiện, số năm, tỉ lệ tẩu hỏa, đan đang có, và ôn dưỡng nếu dùng được."
      ]
     }
    ]

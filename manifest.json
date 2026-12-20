@@ -5,14 +5,29 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.37.4",
+   "version": "4.37.5",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "02e5192939a9e8f15fd40f57c8127114023717f20167da8f16805b9e0bca63e8",
-   "size": 1453196,
+   "sha256": "43dfd124965260183f94708d9d67669ca6a737c08a4a006acfd6d68f0369abd1",
+   "size": 1459098,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.37.5",
+     "d": "2026-12-20",
+     "notes": [
+      "Đốt ma niệm cho ma tu: Tạo đồ từ đầu có ô Đốt ma niệm (1–30) cho chiêu, mỗi lần ra chiêu đốt bấy nhiêu ma niệm, uy × (1 + 2% mỗi điểm), ví dụ đốt 15 thì uy ×1,3, đốt 30 thì uy ×1,6. Tinh chỉnh vật phẩm có ô Đốt ma niệm cho món tà có chiêu (kể cả món có sẵn của game).",
+      "Đúng luật game: chỉ món tà (nhãn Ma, Luyện thi, Luyện hồn, Độc cổ, Hợp hoan, hoặc ngự linh Thi / Quỷ hồn); chiêu nạp ma niệm thì không đốt; chiêu tà đúng uy nền (tool tự đưa uy về). Chỉ ma tu đủ ma niệm mới ra được chiêu. Không có Ma hóa (phản phệ)."
+     ]
+    },
+    {
+     "v": "4.37.4",
+     "d": "2026-12-20",
+     "notes": [
+      "Kinh mạch đổi hệ được nhiều ô một lần: bật Chọn nhiều ô rồi bấm hoặc kéo qua các ô, Chọn cả mạch của ô, Chọn mọi ô cùng hệ (ví dụ đổi hết Thổ sang Hỏa), Bỏ chọn. Hoàn tác trả lại cả loạt; Đan điền giữ nguyên."
+     ]
+    },
     {
      "v": "4.37.3",
      "d": "2026-12-20",

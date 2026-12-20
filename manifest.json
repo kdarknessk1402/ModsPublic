@@ -715,14 +715,25 @@
   {
    "id": "van_kiep_luyen_nguc",
    "name": "Vạn Kiếp Luyện Ngục",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "file": "mods/van_kiep_luyen_nguc.zip",
-   "sha256": "7807a30b90702092cc795114ad56235a7b696d9420edcd6ff433413ffff74bcf",
-   "size": 48179,
+   "sha256": "a96d859e3bfb8abf2b5e30242be5d29da6d8c7b4aec6ef8a0ebf4de8533117ff",
+   "size": 53731,
    "rules": true,
    "desc": "Tăng độ khó và chiều sâu cho quái (trí khôn, đồ, tinh anh biến dị mang đặc tính của game) và Lò luyện boss tự thiết kế, đánh thật có thưởng. Mặc định tắt. Là mod đổi luật nên Tỉ thí tạm khoá khi bật.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.1.1",
+     "d": "2026-12-20",
+     "notes": [
+      "Sửa lỗi game bỏ boss Lò luyện khi tải trang (\"Bỏ mục enemy.van_kiep_luyen_nguc_boss_… lần kiểm trước báo lỗi\").",
+      "Thân pháp vẫn đặt tới 40: phần vượt khung game được cộng thẳng vào thân pháp trong trận.",
+      "Đệ tử theo hầu tối đa 3 (game cho tối đa 4 địch mỗi trận); có quái kèm thì đệ tử nay vẫn ra trận.",
+      "Viện binh không cao cảnh giới hơn boss; Tự bạo không đi cùng Niết bàn / Phân thân (boss cũ tự dời Tự bạo sang giai đoạn cuối).",
+      "Boss cũ tự sửa khi tải, không cần làm lại."
+     ]
+    },
     {
      "v": "1.1.0",
      "d": "2026-12-19",

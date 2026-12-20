@@ -5,14 +5,22 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.37.2",
+   "version": "4.37.3",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "850a84a4abb13a3e30d071e91102997bc66fae86c6108c5916c4d1faa86db494",
-   "size": 1409122,
+   "sha256": "7ef145391246dbba7bc7364728664aaec3b63ef7e73a7fc43c56e224e97dec81",
+   "size": 1441224,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.37.3",
+     "d": "2026-12-20",
+     "notes": [
+      "Thêm mục Hiệu ứng riêng (như dòng \"Hiệu ứng riêng\" của món game, ví dụ Khai Thiên Quyền: ra chiêu, chiêu của món này mỗi lần dùng uy +10%, tối đa 4 lần) vào Tạo đồ từ đầu, Tinh chỉnh vật phẩm (sửa được cả món có sẵn) và Thể chất tự tạo. Tối đa 3 dòng; chọn lúc kích hoạt (ra chiêu, chiêu trúng, bị đánh, đầu trận, đầu lượt, địch ngã, thuẫn vỡ…) và tác dụng (gán hiệu ứng, chiêu kế tăng uy, uy cộng dồn, hồi máu, thuẫn, thêm sát thương, hồi linh lực / huyết nguyên, mất máu bản thân, rút máu đồng đội, kéo dài hiệu ứng hại, rút hồi chiêu, tích thế, giải uy, gom thiêu, kích / chuyển ấn, giữ kiếm khí).",
+      "Lọc thêm: tỉ lệ kích hoạt, mỗi trận một lần, chỉ chiêu của món, hệ / dạng chiêu, loại vũ khí, điều kiện (mục tiêu dưới % máu, đang dính độc…). Mỗi dòng hiện chữ như trong game và kiểm bằng đúng bộ kiểm của game nên không vượt khung."
+     ]
+    },
     {
      "v": "4.37.2",
      "d": "2026-12-20",

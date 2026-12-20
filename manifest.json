@@ -1,18 +1,32 @@
 {
  "name": "Vạn Kiếp Mods",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "mods": [
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.37.0",
+   "version": "4.37.2",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "ce5b7a521b9bac961ad47620501d5c733057a526ea7a9ce32403001a22249b4b",
-   "size": 1404812,
+   "sha256": "850a84a4abb13a3e30d071e91102997bc66fae86c6108c5916c4d1faa86db494",
+   "size": 1409122,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.37.2",
+     "d": "2026-12-20",
+     "notes": [
+      "Nút nổi 改 tự mờ còn khoảng 30% sau 10 giây không chạm, đỡ che màn hình; vẫn thấy và bấm được. Chạm, rê chuột lên nút hoặc mở bảng là rõ lại ngay; đang mở bảng thì nút không mờ."
+     ]
+    },
+    {
+     "v": "4.37.1",
+     "d": "2026-12-19",
+     "notes": [
+      "Sửa lỗi chọn 4 món ở Bến Vong Xuyên mà sang kiếp vẫn mang hết đồ Bất diệt / Nghịch Thiên (túi đầy đồ mang theo). Tùy chọn mới Mang không giới hạn bảo vật qua kiếp, mặc định tắt: tắt là luật gốc, chọn tối đa 1 món + số nấc Bảo vật theo hồn (tối đa 4); ai muốn mang hết như cũ thì bật rồi tải lại. Độ Hồn Linh vẫn tự theo."
+     ]
+    },
     {
      "v": "4.37.0",
      "d": "2026-12-19",

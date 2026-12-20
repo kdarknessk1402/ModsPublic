@@ -359,14 +359,22 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.85.0",
+   "version": "8.85.1",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "7e2fbc199734b07b44db22ffa4610dd35b8596c6ac2fea2caf46d0538daf69d7",
-   "size": 1795392,
+   "sha256": "3787cbb4206d45730cbefa2a5dbfa747fac277478b7e200e54c7bb7907b52e98",
+   "size": 1797232,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.85.1",
+     "d": "",
+     "notes": [
+      "Bí cảnh: \"Bước tiếp theo\" chỉ từng bước có đánh số. Trước đây khi đã đứng ở khu, Trợ lý vẫn ghi \"Tới nơi chọn \"Mở hộp đá\"\" nên trông như có sẵn nút đó trên màn hình, trong khi lựa chọn chỉ hiện ra sau khi bấm việc chính của khu. Nay ghi rõ: 1. Đi tới khu (n…",
+      "Danh sách các khu trong lộ trình cũng ghi theo cùng kiểu: \"Bấm Khám điện → game hiện sự kiện Điện cổ → chọn …\"."
+     ]
+    },
     {
      "v": "8.85.0",
      "d": "",
@@ -394,17 +402,6 @@
       "Tối ưu tối đa dựng thêm các bộ khởi đầu kiểu cây (công pháp tỏa từ đan điền theo nhiều hướng quét và ô khó trước, pháp khí ở đầu cành) và xét thêm nhóm công pháp dẫn đường (mỗi cỡ 1–4 ô × mỗi hệ, kể cả vô sắc, từ dữ liệu game + mod).",
       "Bỏ bước \"mở đường\" kiểu vá của 8.82.0.",
       "Thử trên game 0.3.4: bộ có 11 ô chết sau Tối ưu tối đa thành kín 43/43, mạnh hơn 13%; 8 lần dựng Lộ trình ở hai cảnh giới đều 0 ô chết, kín hết lưới."
-     ]
-    },
-    {
-     "v": "8.82.0",
-     "d": "",
-     "notes": [
-      "Tối ưu tối đa → mở đường cho ô bị pháp khí chắn. Pháp khí không dẫn thông (luật game), nên vùng ô trống chỉ giáp pháp khí thì món nào đặt vào cũng chết. Bước lấp giờ thử thêm:",
-      "dời pháp khí đang chắn sang chỗ khác (cùng món, mọi hướng) rồi lấp công pháp nối đường vào vùng đó, ưu tiên món kề pháp khí vừa dời để nó thông lại;",
-      "nhấc pháp khí ra, lấp đường trước rồi đặt pháp khí lại chỗ nó thông và có hệ số cao nhất.",
-      "Chỉ nhận khi mọi món cũ vẫn thông, điểm nghịch không tăng, kín hơn và đánh thử mạnh hơn bộ cũ. Thông báo ghi \"dời N pháp khí để mở đường\".",
-      "Thử trên một lưới có 11 ô bị chắn: dời Hàn Ngục Băng Quan, lấp thêm món, điểm 2681 → 2771."
      ]
     }
    ]

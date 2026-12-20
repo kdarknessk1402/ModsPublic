@@ -5,14 +5,21 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.37.5",
+   "version": "4.37.6",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "43dfd124965260183f94708d9d67669ca6a737c08a4a006acfd6d68f0369abd1",
-   "size": 1459098,
+   "sha256": "f8ee899f7d3ee7f5231a643fe2443f1b21ceb18180d180a3326d34ae2c7a25f1",
+   "size": 1462119,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.37.6",
+     "d": "2026-12-20",
+     "notes": [
+      "Đổi tên người quen: mở mục Người quen, bấm vào một người, gõ tên mới rồi bấm Đổi tên (hoặc Enter). Tên mới hiện ở nhân mạch, sự kiện, trận, hộ vệ, đạo lữ và Thiên Kiêu Bảng đang hiện; nhật ký cũ giữ tên cũ. Tối đa 40 ký tự, đổi nhầm thì dùng Hoàn tác."
+     ]
+    },
     {
      "v": "4.37.5",
      "d": "2026-12-20",
@@ -382,14 +389,24 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.85.1",
+   "version": "8.86.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "3787cbb4206d45730cbefa2a5dbfa747fac277478b7e200e54c7bb7907b52e98",
-   "size": 1797232,
+   "sha256": "3aa78838aa41889a60e7f452179aa226dfcd6195a4d3ffe22c982299dc35e9d3",
+   "size": 1801227,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.86.0",
+     "d": "",
+     "notes": [
+      "Tìm đồ · Đấu giá đoán chắc các phiên tới. Danh mục mỗi phiên đấu giá do game định sẵn theo hạt giống của kiếp (nơi + kỳ), nên gọi đúng hàm game dựng phiên là biết trước được. Trợ lý nay xét mọi phiên trong 20 năm tới của 40 nhà đấu giá gần nhất và ghi rõ mó…",
+      "Đại hội đấu giá đã có hẹn (thế cục) cũng được đoán: game hẹn sẵn năm và nơi mở, Trợ lý dựng trước phiên đại hội đó để xem có món bạn tìm không.",
+      "Phiên lúc bạn tới nơi (chưa ai mở xem) cũng ghi luôn, không chỉ phiên đã mở như 8.70.3.",
+      "Chỉ lệch khi: lô có điều kiện (cảnh giới, nghề) mà lúc mở phiên bạn đã khác bây giờ; bật / tắt mod thêm đồ; đại hội không diễn ra đúng hẹn. Giá vẫn là ước tính vì người khác có thể trả cao hơn."
+     ]
+    },
     {
      "v": "8.85.1",
      "d": "",
@@ -414,17 +431,6 @@
       "Bộ lọc có thêm ô \"🆕 Mới cập nhật / Mới ở bản game 0.3.4 / Mới thấy\" và kiểu xếp \"món mới lên đầu\".",
       "Mới thấy: khi game vừa cập nhật mà Trợ lý chưa có bản mới, món chưa từng có trong dữ liệu lần trước tự hiện nhãn 🆕 mới thấy trong 14 ngày. Nếu cùng lúc vừa cài mod thì món mod cũng hiện nhãn này.",
       "Gồm luôn các thay đổi của 8.83.0 (kinh mạch không còn vùng ô chết vì pháp khí chắn, ưu tiên kín ô)."
-     ]
-    },
-    {
-     "v": "8.83.0",
-     "d": "",
-     "notes": [
-      "Kinh mạch không còn vùng ô chết vì pháp khí chắn đường. Pháp khí không dẫn thông (luật game). Từ bản này, mọi phép chấm bộ (Lộ trình, Tối ưu thêm, Tối ưu tối đa, tab Kinh mạch, Tư vấn build) đều trừ điểm theo số ô trống bị chắn mà vẫn có món đặt vừa (mỗi ô…",
-      "Ít ô trống hơn: hai bộ mạnh gần ngang nhau thì chọn bộ kín ô hơn. Mức \"Đổi sức lấy kín\" chọn được cạnh nút Tối ưu tối đa: không / 1% (mặc định) / 3% / 5%.",
-      "Tối ưu tối đa dựng thêm các bộ khởi đầu kiểu cây (công pháp tỏa từ đan điền theo nhiều hướng quét và ô khó trước, pháp khí ở đầu cành) và xét thêm nhóm công pháp dẫn đường (mỗi cỡ 1–4 ô × mỗi hệ, kể cả vô sắc, từ dữ liệu game + mod).",
-      "Bỏ bước \"mở đường\" kiểu vá của 8.82.0.",
-      "Thử trên game 0.3.4: bộ có 11 ô chết sau Tối ưu tối đa thành kín 43/43, mạnh hơn 13%; 8 lần dựng Lộ trình ở hai cảnh giới đều 0 ô chết, kín hết lưới."
      ]
     }
    ]

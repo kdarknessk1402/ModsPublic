@@ -5,14 +5,21 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.41.1",
+   "version": "4.41.2",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "f5bb857d42d30b98062eb01763a4f8163375c8648700eab28c4ab8f40973ad3c",
-   "size": 1525434,
+   "sha256": "59b9101bd3930bb761495bbc1bdd26077b0ca99d14ef987ab8909bbe6919ac4c",
+   "size": 1534199,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.41.2",
+     "d": "2026-12-21",
+     "notes": [
+      "Mọi hộp hỏi lại / thông báo (thêm đồ / đệ vào túi, xóa / ghi đè bộ và mẫu, gỡ nghiệp, đốt ma niệm, tán lửa, thông kinh mạch, nạp bản lưu…) nay hiện ngay trong trang: chữ to, nút to dễ bấm trên điện thoại, Esc để thôi, Enter để đồng ý."
+     ]
+    },
     {
      "v": "4.41.1",
      "d": "2026-12-21",
@@ -435,14 +442,23 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.86.0",
+   "version": "8.86.1",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "3aa78838aa41889a60e7f452179aa226dfcd6195a4d3ffe22c982299dc35e9d3",
-   "size": 1801227,
+   "sha256": "1c6d741ff9f2a8a715632349b523af97ec5497be27a8081f1159f9957c24210d",
+   "size": 1809660,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.86.1",
+     "d": "",
+     "notes": [
+      "Hộp hỏi lại và thông báo (xóa bộ xếp kinh mạch, xóa danh sách săn, mua / bán nhanh, nhập kết quả của kiếp khác, xếp kinh mạch vào game, trả cách xếp cũ, lỗi tải / xuất) nay hiện ngay trong trang thay hộp của trình duyệt: chữ to, nút to dễ bấm trên điện thoạ…",
+      "Nút tab Wiki mod (nhóm Bản đồ) từng hiện chữ \"undefined\", nay ghi đúng tên.",
+      "Wiki mod có sổ tay cho cả 7 mod nội dung: Balance, Pháp Tu, Dị Hỏa, Thể Chất Đường Tu (gốc và Mở Rộng), Chưởng Thiên Bình, Thấu Nhân (sổ tay nằm trong từng mod — cài bản mới của mod để thấy bản đầy đủ)."
+     ]
+    },
     {
      "v": "8.86.0",
      "d": "",
@@ -468,30 +484,28 @@
       "Nút nổi 助 tự mờ: 10 giây không chạm thì nút mờ dần còn khoảng 30% để đỡ che màn hình. Vẫn nhìn thấy, vẫn bấm, kéo và giữ để mở menu nhanh như thường.",
       "Chạm, rê chuột lên nút, mở bảng Trợ lý hay menu nhanh là nút rõ lại ngay. Khi có chấm vàng gợi ý mua mới, nút cũng rõ lại để bạn thấy."
      ]
-    },
-    {
-     "v": "8.84.0",
-     "d": "",
-     "notes": [
-      "Đồ trong game: nhãn món mới của game gốc. Món game thêm ở bản 0.3.4 hiện nhãn 🆕 0.3.4 cạnh tên (12 món: 6 đàn sáo, 3 linh cầm Bạch Vũ Linh Kê / Ngọc Tỷ Linh Áp / Thanh Vũ Tiên Hạc và trứng, lông của chúng). Danh sách lấy bằng cách so dữ liệu game bản cũ và…",
-      "Bộ lọc có thêm ô \"🆕 Mới cập nhật / Mới ở bản game 0.3.4 / Mới thấy\" và kiểu xếp \"món mới lên đầu\".",
-      "Mới thấy: khi game vừa cập nhật mà Trợ lý chưa có bản mới, món chưa từng có trong dữ liệu lần trước tự hiện nhãn 🆕 mới thấy trong 14 ngày. Nếu cùng lúc vừa cài mod thì món mod cũng hiện nhãn này.",
-      "Gồm luôn các thay đổi của 8.83.0 (kinh mạch không còn vùng ô chết vì pháp khí chắn, ưu tiên kín ô)."
-     ]
     }
    ]
   },
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "2.7.4",
+   "version": "2.7.6",
    "file": "mods/vk_luyen_hu.zip",
-   "sha256": "9028ce47596ec8c4b46af555a4092a6834ce38ef496b0a2bb23dda1eec68e7d5",
-   "size": 7170473,
+   "sha256": "cca73fa0002808c4e28319d552a8c64461cf6da2455e85eff782b649805a68c2",
+   "size": 7171670,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "2.7.6",
+     "d": "2026-12-21",
+     "notes": [
+      "Lò Rèn: nhóm nguyên liệu đã có món trong túi thì các món chưa có được gập sau nút \"＋ Xem N nguyên liệu chưa có trong túi\" — danh sách ngắn hẳn, trên điện thoại khỏi cuộn qua cả trăm dòng xám.",
+      "Kiểm lại trên điện thoại và màn 2K / 1080p."
+     ]
+    },
     {
      "v": "2.7.4",
      "d": "2026-12-18",
@@ -692,14 +706,21 @@
   {
    "id": "vk_dong_hoang",
    "name": "Vạn Kiếp Đông Hoang",
-   "version": "2.2.2",
+   "version": "2.2.3",
    "file": "mods/vk_dong_hoang.zip",
-   "sha256": "fabae1ec0696bc17c001c268370eaf99373e52731604eda609b4c267de753b0e",
-   "size": 9485994,
+   "sha256": "e4bf299b0650f4053aa306b4277982927308211ddf02382278c181dae663e23a",
+   "size": 9486472,
    "rules": true,
    "desc": "Vẽ thêm đại lục Đông Hoang ngoài bờ đông bản đồ chính (qua bến đò): 5 vùng theo cảnh giới (Luyện Khí → Hóa Thần), 15 bãi săn, 5 boss vùng và 1 bá chủ Đông Hoang hồi sinh theo năm, cùng nguyên liệu, 5 bộ pháp khí và món Nghịch Thiê",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "2.2.3",
+     "d": "2026-12-21",
+     "notes": [
+      "Tab Đông Hoang trên màn rộng (2K) chia thẻ thành nhiều cột thay vì một cột dòng chữ dài cả màn hình. Điện thoại giữ nguyên."
+     ]
+    },
     {
      "v": "2.2.2",
      "d": "2026-12-13",
@@ -787,14 +808,22 @@
   {
    "id": "van_kiep_luyen_nguc",
    "name": "Vạn Kiếp Luyện Ngục",
-   "version": "1.1.1",
+   "version": "1.1.2",
    "file": "mods/van_kiep_luyen_nguc.zip",
-   "sha256": "a96d859e3bfb8abf2b5e30242be5d29da6d8c7b4aec6ef8a0ebf4de8533117ff",
-   "size": 53731,
+   "sha256": "0bd81f42f056797bc11018b1751592e10d02004b43df4c3b86931bbd47e10e25",
+   "size": 62567,
    "rules": true,
    "desc": "Tăng độ khó và chiều sâu cho quái (trí khôn, đồ, tinh anh biến dị mang đặc tính của game) và Lò luyện boss tự thiết kế, đánh thật có thưởng. Mặc định tắt. Là mod đổi luật nên Tỉ thí tạm khoá khi bật.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.1.2",
+     "d": "2026-12-21",
+     "notes": [
+      "Giao diện dễ dùng hơn: gõ trong ô nhập không làm game nhảy phím tắt; trên điện thoại nút / ô chọn to hơn, ô nhập chữ 16px; nhớ mục mở / đóng; nút ? hướng dẫn ngắn ở đầu bảng.",
+      "Nhập / xuất mã boss và xoá boss dùng hộp trong trang thay hộp của trình duyệt (dán mã dài trên điện thoại dễ hơn)."
+     ]
+    },
     {
      "v": "1.1.1",
      "d": "2026-12-20",
@@ -876,14 +905,21 @@
   {
    "id": "vk_chuong_thien_binh",
    "name": "Vạn Kiếp Chưởng Thiên Bình",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "file": "mods/vk_chuong_thien_binh.zip",
-   "sha256": "4c4b12c9eca65443077c1b0d94abfe2e4de695472a53f77e0c5b7a7987ad8bab",
-   "size": 37943,
+   "sha256": "b3d1695092157daaaed990fbef47e168a59d2bd8fecadd9623f0dd90f99c3a4f",
+   "size": 39169,
    "rules": true,
    "desc": "Thêm dị bảo Nghịch Thiên Chưởng Thiên Bình (có ảnh riêng): pháp khí theo kiếp, chiêu hồi phục Lục Dịch Hồi Xuân, cây linh điền chín nhanh. Tùy chọn Cách nhận bình: nhặt ở sự kiện Bình xanh bên suối ngoài hoang dã, hoặc vào kiếp là có sẵn trong túi.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.1.1",
+     "d": "",
+     "notes": [
+      "Sổ tay trong tab Wiki mod của Trợ lý viết lại đủ: hai cách nhận bình, chỉ số, mẹo gieo linh điền, lưu ý."
+     ]
+    },
     {
      "v": "1.1.0",
      "d": "",
@@ -904,14 +940,21 @@
   {
    "id": "vk_diem_luan_hoi",
    "name": "Vạn Kiếp Điểm Luân Hồi",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "file": "mods/vk_diem_luan_hoi.zip",
-   "sha256": "af184189c14a84f7755cedc6897378d027035c47d6f8f23c447680ef1d41c227",
-   "size": 7810,
+   "sha256": "1f97db8f8b32da80980449d4762d1d2159ec5dd24c9f1bbd5659667f14255555",
+   "size": 16030,
    "rules": true,
    "desc": "Nhập số điểm luân hồi muốn thêm rồi bấm Áp dụng. Mở bảng \"Điểm luân hồi\". Ghi bằng cách game tự lưu điểm ở Bến Vong Xuyên, lưu bản sao save trước mỗi lần ghi.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.0.1",
+     "d": "",
+     "notes": [
+      "Giao diện dễ dùng hơn (bộ QoL chung): gõ trong ô nhập không làm game nhảy phím tắt; trên điện thoại nút / ô chọn to hơn, ô nhập chữ 16px (không bị phóng to khi gõ); nhớ mục mở / đóng; nút ? hướng dẫn ngắn ở đầu bảng."
+     ]
+    },
     {
      "v": "1.0.0",
      "d": "",
@@ -924,14 +967,21 @@
   {
    "id": "soi_de",
    "name": "Soi Đệ",
-   "version": "1.0.0",
+   "version": "1.1.1",
    "file": "mods/soi_de.zip",
-   "sha256": "0bf64ab1930a55e55daf60c1331a8b7da9d454a241cc41ccbd9df5028d6a29ed",
-   "size": 12730,
+   "sha256": "ff572facc6f2601a84c01c4fb3ea8a66bf62d44dea96bc02b2aee06de82357df",
+   "size": 26751,
    "rules": false,
-   "desc": "Xem trước đệ sẽ ra gì khi ấp trứng thú / linh thú, luyện khôi lỗi, luyện cổ, luyện thi, thu hồn — huyết mạch (chất luyện), đặc tính, khiếu, dòng, tính tình. Chỉ đọc, không đổi luật game.",
+   "desc": "Xem trước đệ sẽ ra gì khi ấp trứng thú / linh thú, luyện khôi lỗi, luyện cổ, luyện thi, thu hồn; tỉ lệ tiến hóa và nâng huyết mạch của đệ đang có — huyết mạch (chất luyện), đặc tính, khiếu, dòng, tính tình.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "1.1.1",
+     "d": "2026-12-21",
+     "notes": [
+      "Giao diện dễ dùng hơn: gõ trong ô nhập không làm game nhảy phím tắt; trên điện thoại nút / ô chọn to hơn, ô nhập chữ 16px; nhớ mục mở / đóng; nút ? hướng dẫn ngắn ở đầu bảng."
+     ]
+    },
     {
      "v": "1.0.0",
      "d": "",
@@ -944,14 +994,21 @@
   {
    "id": "thau_nhan",
    "name": "Thấu Nhân",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "file": "mods/thau_nhan.zip",
-   "sha256": "aee9ac877ff8e0b6bad2f55d9a2c5aabb11066b01aa90f736fbb2b5c364137ed",
-   "size": 11610,
+   "sha256": "4ebd518e864ef7cd5f7d55f79fe1e9f5ef2c55c01d0ed36fccd934e56e54f51c",
+   "size": 14121,
    "rules": false,
    "desc": "Bấm vào một người (thẻ Người ở đây, thẻ Nhân mạch) là thấy đủ thông tin người đó, không cần quen biết: cảnh giới thật, tuổi thật, thọ nguyên (thọ gốc, đan thọ, còn bao nhiêu năm / bao nhiêu phần trăm, cảnh báo khi người khác giới ",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.0.2",
+     "d": "2026-12-21",
+     "notes": [
+      "Có sổ tay trong tab Wiki mod của Trợ lý Vạn Kiếp: xem ở đâu, khung có gì, mẹo chọn đạo lữ, tùy chọn."
+     ]
+    },
     {
      "v": "1.0.1",
      "d": "2026-12-20",
@@ -971,14 +1028,22 @@
   {
    "id": "chan_dung_rieng",
    "name": "Chân Dung Riêng",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "file": "mods/chan_dung_rieng.zip",
-   "sha256": "b83c749c6236e65d124980046939166c0fdd7ae4aa733dd1dfff29ec8ed2bdbb",
-   "size": 22134,
+   "sha256": "776c8aca1d44fe734ed05028ad0441ecc9e2895c0be5af42c7f898f428fcb15b",
+   "size": 30678,
    "rules": false,
    "desc": "Gắn ảnh của bạn (chọn trong máy hoặc dán link) cho từng NPC cụ thể — đạo lữ, sư phụ, đồ đệ… — có khung kéo/phóng to để căn mặt. Chỉ đổi hiển thị, không sửa save.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "1.0.1",
+     "d": "2026-12-21",
+     "notes": [
+      "Giao diện dễ dùng hơn: gõ trong ô nhập không làm game nhảy phím tắt; trên điện thoại nút / ô chọn to hơn, ô nhập chữ 16px; nhớ mục mở / đóng; nút ? hướng dẫn ngắn ở đầu bảng.",
+      "Dán link ảnh dùng hộp nhập trong trang."
+     ]
+    },
     {
      "v": "1.0.0",
      "d": "",
@@ -991,14 +1056,21 @@
   {
    "id": "nhan_tru_vat_1000",
    "name": "Nhẫn Trữ Vật Vạn Ô",
-   "version": "1.1.1",
+   "version": "1.1.2",
    "file": "mods/nhan_tru_vat_1000.zip",
-   "sha256": "dfb04acc78d370f1b7b7fd29eab422c1bc4407f9dbdb3df09fdc1833437c7709",
-   "size": 9849,
+   "sha256": "7d3a14b02e197d4ccfe69cf3971d36aba74cbb360368f7f900bb4801081929e4",
+   "size": 18146,
    "rules": true,
    "desc": "Mỗi kiếp mới (kể cả ngay sau luân hồi) nhận nhẫn trữ vật Vạn Ô Giới, dùng được từ Phàm Nhân, tự đeo vào ô trữ vật. Bảng \"Vạn Ô Giới\" trong menu mod để bật / tắt tự nhận, nhập số ô và nhận ngay.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "1.1.2",
+     "d": "2026-12-21",
+     "notes": [
+      "Giao diện dễ dùng hơn: gõ trong ô nhập không làm game nhảy phím tắt; trên điện thoại nút / ô chọn to hơn, ô nhập chữ 16px; nhớ mục mở / đóng; nút ? hướng dẫn ngắn ở đầu bảng."
+     ]
+    },
     {
      "v": "1.1.1",
      "d": "2026-12-06",
@@ -1019,14 +1091,21 @@
   {
    "id": "vk_mod_gon",
    "name": "VK Mod Gọn",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "file": "mods/vk_mod_gon.zip",
-   "sha256": "53df1b5a13c207c577457ad15c187f85e5df93d86423b3f4d9499563715931fd",
-   "size": 24786,
+   "sha256": "b0487075892e17b62e9c627151101ee6411b135315477591d1a4fd500eafa07c",
+   "size": 33410,
    "rules": false,
    "desc": "Bản nhẹ cho máy yếu, chỉ có 3 việc: đổi linh căn, đổi thể chất (chọn tay hoặc gieo ngẫu nhiên như lúc vào kiếp) và thêm vật phẩm vào túi. Mở ở bảng \"VK Mod Gọn\". Không chạy ngầm, không vẽ thêm gì lên bản đồ. Tác giả: Kdarknessk.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.0.3",
+     "d": "",
+     "notes": [
+      "Giao diện dễ dùng hơn (bộ QoL chung): gõ trong ô nhập không làm game nhảy phím tắt; trên điện thoại nút / ô chọn to hơn, ô nhập chữ 16px (không bị phóng to khi gõ); nhớ mục mở / đóng; nút ? hướng dẫn ngắn ở đầu bảng; hỏi trước khi đổi / gieo thể chất dùng h…"
+     ]
+    },
     {
      "v": "1.0.2",
      "d": "",
@@ -1073,14 +1152,22 @@
   {
    "id": "vk_ti_le_dot_pha",
    "name": "Vạn Kiếp Tỉ Lệ Đột Phá",
-   "version": "1.1.3",
+   "version": "1.2.0",
    "file": "mods/vk_ti_le_dot_pha.zip",
-   "sha256": "83705c80221db79a72bec2a91f47e8cc2fa99125a9fff4853abce0a6d5d6db97",
-   "size": 39849,
+   "sha256": "b40cbb9e46671d1da954341b854576352c32a2adefea82719ea1f5f7984f59f8",
+   "size": 54765,
    "rules": false,
    "desc": "Xem tỉ lệ đột phá và trùng kết bằng con số % như bảng Đột phá của game, giải thích từng dòng cộng / trừ, gợi ý cách nâng tỉ lệ (đan, thiêu đốt, trận bàn, chữa thương, công pháp…) kèm số gieo đang chờ: số gieo nhỏ hơn tỉ lệ thì thành. Soi luôn lần này bại thì ra sao: chết, tẩu hỏa, tụt cảnh hay chỉ hao tu vi. Có bảng mọi cảnh giới. Chỉ đọc, không đổi save.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.2.0",
+     "d": "",
+     "notes": [
+      "Phẩm chất nếu thành, đúng theo lựa chọn. Game định sẵn phẩm (đạo cơ, kim đan mấy phẩm, loại anh, loại thần) theo hạt giống kiếp và tháng xong xung kích, nhưng bảng Đột phá chỉ ghi khoảng \"Hạ – Thượng\". Nay dòng Phẩm chất nếu thành trong bảng Đột phá của gam…",
+      "Giao diện dễ dùng hơn (bộ QoL chung): gõ trong ô nhập không làm game nhảy phím tắt; trên điện thoại nút / ô chọn to hơn, ô nhập chữ 16px (không bị phóng to khi gõ); nhớ mục mở / đóng; nút ? hướng dẫn ngắn ở đầu bảng."
+     ]
+    },
     {
      "v": "1.1.3",
      "d": "",
@@ -1102,30 +1189,27 @@
      "notes": [
       "Ghi số dễ hiểu hơn, giống mục đột phá của Đa Năng: bảng Mọi cảnh giới ghi rõ từng bước (ví dụ Kết Đan → Nguyên Anh) và cột Cần trên: lần đột phá tới cần tỉ lệ trên bao nhiêu %. Thẻ đột phá có thêm dòng \"lần đột phá tới cần tỉ lệ trên …\"."
      ]
-    },
-    {
-     "v": "1.1.0",
-     "d": "",
-     "notes": [
-      "Viết lại theo game 0.3.3: đọc đủ các dòng mới (đạo cơ chấn tổn, di chứng tẩu hỏa, hỏa độc, phản phệ, hộ pháp, đạo tâm chân linh…), mượn linh mạch, trận bàn, cầu phẩm, tâm ma, phân bố phẩm khi trùng kết.",
-      "Giải thích từng dòng và gợi ý cách nâng tỉ lệ (tính bằng hàm của game).",
-      "Sửa: bảng \"Mọi cảnh giới\" ở dòng cảnh giới kế tiếp từng hiện số gieo *sau* số đang chờ (đọc chuỗi gieo hai lần); nay khớp với số ở trên.",
-      "Đã thử trên game: 8/8 lần đột phá và 6/6 lần trùng kết dự đoán đúng thành / bại / phẩm."
-     ]
     }
    ]
   },
   {
    "id": "vk_muot",
    "name": "Vạn Kiếp Mượt",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "file": "mods/vk_muot.zip",
-   "sha256": "5158144f5324b67208fbb6731fb853ed4ed2fafc77ca30864f7f888acb92c58a",
-   "size": 21261,
+   "sha256": "4badd5b04d0f8c478699deaa55f8b6035e7b459528e0bb23a1b493f1139d97db",
+   "size": 29469,
    "rules": false,
    "desc": "Giảm giật lag cho máy yếu: hạ trần khung hình bản đồ (tới 15, game chỉ cho từ 30), làm chậm hoặc tắt mây / chim / sóng / hạt trên bản đồ, tự hạ thêm khi treo máy, dừng vẽ bản đồ khi có bảng che trên điện thoại; tắt chữ số bay, hình chiêu bay, rung trong trận, màn đột phá gọn, dừng hiệu ứng lặp, bỏ làm mờ nền. Nút Máy yếu bật hết một lần, có khung đo khung hình và số ô túi đồ. Đổi là có tác dụng ngay. Không đổi save, không đổi luật.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.0.1",
+     "d": "",
+     "notes": [
+      "Giao diện dễ dùng hơn (bộ QoL chung): gõ trong ô nhập không làm game nhảy phím tắt; trên điện thoại nút / ô chọn to hơn, ô nhập chữ 16px (không bị phóng to khi gõ); nhớ mục mở / đóng; nút ? hướng dẫn ngắn ở đầu bảng."
+     ]
+    },
     {
      "v": "1.0.0",
      "d": "",
@@ -1140,14 +1224,21 @@
   {
    "id": "vk_tu_hanh",
    "name": "Vạn Kiếp Tự Hành",
-   "version": "1.2.0",
+   "version": "1.2.1",
    "file": "mods/vk_tu_hanh.zip",
-   "sha256": "6c704c05e58a1d6aa260d5c196bc8b0d271752f048c6451ceb24a3df393a1691",
-   "size": 73661,
+   "sha256": "53c2d30c5cb86e14e1023c8d6f1289afd7781a93f11173fd9b172bf12e3b6ae0",
+   "size": 81878,
    "rules": true,
    "desc": "Tự làm các việc lặp lại của một vòng tu luyện.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.2.1",
+     "d": "",
+     "notes": [
+      "Giao diện dễ dùng hơn (bộ QoL chung): gõ trong ô nhập không làm game nhảy phím tắt; trên điện thoại nút / ô chọn to hơn, ô nhập chữ 16px; nhớ mục mở / đóng; nút ? hướng dẫn ngắn ở đầu bảng."
+     ]
+    },
     {
      "v": "1.2.0",
      "d": "",
@@ -1176,14 +1267,21 @@
   {
    "id": "vk_the_chat_duong_tu",
    "name": "Vạn Kiếp Thể Chất Đường Tu",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "file": "mods/vk_the_chat_duong_tu.zip",
-   "sha256": "4a6e04bc549febb65677b6cc7cba810d1fa033a3ecccf45f29fc6616de5d31b3",
-   "size": 383245,
+   "sha256": "af2a9fe7bc4f4014301fa2c8e45253f7b856ede39e2e877dc67d42c91847c9ba",
+   "size": 386267,
    "rules": true,
    "desc": "28 thể chất cho 28 đường tu (Kiếm, Đao, Trọng binh, Thích khách, Thể, Phật, Nho, Nhạc, Đan, Khí, Phù, Trận, Ngự thú, Khôi lỗi, 7 đường pháp tu theo hệ, Ma, Huyết, Thi, Quỷ, Độc, Hợp hoan, Ám), cân theo đồ gốc game 0.3.3.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.0.1",
+     "d": "",
+     "notes": [
+      "Sổ tay trong tab Wiki mod của Trợ lý viết lại đủ: bảng thể chất theo từng đường tu kèm linh căn gợi ý, cách đổi giữa kiếp, lưu ý khi tắt mod."
+     ]
+    },
     {
      "v": "1.0.0",
      "d": "",
@@ -1198,14 +1296,21 @@
   {
    "id": "vk_the_chat_mo_rong",
    "name": "Vạn Kiếp Thể Chất Đường Tu · Mở Rộng",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "file": "mods/vk_the_chat_mo_rong.zip",
-   "sha256": "5ee9333d12c5e815a27b624e1ee2a401726b67503d44e3ac3a68fcfafd463b79",
-   "size": 548049,
+   "sha256": "cea7b0be1c9461b33486a38c7a1705609143fb76b4c344b170c7286656409894",
+   "size": 553523,
    "rules": true,
    "desc": "28 thể chất cho 28 đường tu, cân theo đồ gốc cùng đồ của Vạn Kiếp Luyện Hư, Đông Hoang, Make Phaptu Great Again. Khuôn kinh mạch 86 ô (rộng hơn Phàm thể của game 25% trở lên ở mọi cảnh giới, có Luyện Hư thì nới tiếp tới 122 ô).",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.1.1",
+     "d": "",
+     "notes": [
+      "Sổ tay trong tab Wiki mod của Trợ lý viết lại đủ: bảng thể chất theo từng đường tu kèm linh căn gợi ý, 18 thể chất gốc làm lại, cách đổi giữa kiếp, lưu ý khi tắt mod."
+     ]
+    },
     {
      "v": "1.1.0",
      "d": "",

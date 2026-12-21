@@ -5,14 +5,22 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.37.7",
+   "version": "4.38.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "b5f1033c7e8ed9e40d2de7605ea3f4b0cbcc04556d47c07e790b20f78b4e2581",
-   "size": 1466922,
+   "sha256": "cdcda5429f9bb1ee7b63e9c70933c7335ce41d2a98f8c428f1b1586dcd1cc81f",
+   "size": 1470598,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.38.0",
+     "d": "2026-12-21",
+     "notes": [
+      "Ngự linh → Thêm đệ nhanh: nhập số con cho từng loài (ô số bên phải mỗi dòng, 1–99) và ô Mỗi loài thêm làm mặc định; túi đệ thiếu chỗ thì hỏi nới theo tổng số con.",
+      "Ngự linh → sửa đệ → Đặc tính: chọn từ danh sách thả xuống (xếp theo tên) thay cho ô gõ tìm."
+     ]
+    },
     {
      "v": "4.37.7",
      "d": "2026-12-21",

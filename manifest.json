@@ -5,14 +5,21 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.39.0",
+   "version": "4.40.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "bd29dc2e42c264c3976a169f250afb0f129fc17a0096067edf6902c0df7ee268",
-   "size": 1489100,
+   "sha256": "fb11c1152f0cadd53c4850af577db49ea716d6703f4e80f2681da259ef32ae57",
+   "size": 1499997,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.40.0",
+     "d": "2026-12-21",
+     "notes": [
+      "Tạo đồ & linh căn mới → Món mới mọi loại game cho: tạo món thuộc bất kỳ loại vật phẩm nào game có (phù lục, trận bàn, dụng cụ, phương tiện, trữ vật, đặc sản, lệnh bài, khôi lỗi, trận văn, trùng thú, dị hỏa…), lấy món game cùng loại làm mẫu rồi sửa mọi thuộc tính; bộ kiểm của game duyệt khi lưu."
+     ]
+    },
     {
      "v": "4.39.0",
      "d": "2026-12-21",

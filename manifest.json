@@ -1,18 +1,26 @@
 {
  "name": "Vạn Kiếp Mods",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "mods": [
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.37.6",
+   "version": "4.37.7",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "f8ee899f7d3ee7f5231a643fe2443f1b21ceb18180d180a3326d34ae2c7a25f1",
-   "size": 1462119,
+   "sha256": "b5f1033c7e8ed9e40d2de7605ea3f4b0cbcc04556d47c07e790b20f78b4e2581",
+   "size": 1466922,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.37.7",
+     "d": "2026-12-21",
+     "notes": [
+      "Đốt ma niệm: mục Nghiệp, tâm ma & ma niệm (Chỉnh nhân vật) có khung 🔥 Đốt ma niệm — xem ma niệm và trần khống ma (30 + 10 × cảnh giới + đạo tâm), Đặt ma niệm đúng số, Đốt phần vượt trần (giữ phần trong trần), Đốt sạch về 0.",
+      "Với ma tu, ma niệm của game chính là chỉ số tâm ma, nên chỉnh ở đây cũng là chỉnh tâm ma; nghiệp được kẹp theo mức mới."
+     ]
+    },
     {
      "v": "4.37.6",
      "d": "2026-12-20",

@@ -5,14 +5,22 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.38.0",
+   "version": "4.39.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "cdcda5429f9bb1ee7b63e9c70933c7335ce41d2a98f8c428f1b1586dcd1cc81f",
-   "size": 1470598,
+   "sha256": "bd29dc2e42c264c3976a169f250afb0f129fc17a0096067edf6902c0df7ee268",
+   "size": 1489100,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.39.0",
+     "d": "2026-12-21",
+     "notes": [
+      "Tạo mới → Đan dược mới: tạo viên đan từ đầu với mọi công dụng game cho đan (uống ngoài trận, nuốt trong trận, phụ trợ đột phá, đan tu luyện); bộ kiểm của game duyệt khi lưu, đan mới chọn được làm món ra của đan phương.",
+      "Màn Luyện chế của game: danh sách Phụ liệu / Dẫn dược có ô gõ tên để tìm (gõ không dấu được, Enter chọn món đầu)."
+     ]
+    },
     {
      "v": "4.38.0",
      "d": "2026-12-21",

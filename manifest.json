@@ -475,14 +475,23 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.89.3",
+   "version": "8.89.4",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "6debdd4d1961f4efe088fb82e06bbd7b3bbf35c062c377ffd2c85822744b2c3f",
-   "size": 1855087,
+   "sha256": "0f964f43052f252f6e8c29518cae81acae08291a55384336f51c4f115ab9e484",
+   "size": 1858739,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.89.4",
+     "d": "",
+     "notes": [
+      "Lưu phái đủ 28 đường tu như mod Thể Chất Đường Tu: Kiếm, Đao, Trọng binh, Thích khách, Thể, Phật, Nho, Nhạc (Âm), Đan, Khí, Phù, Trận, Ngự thú, Khôi lỗi, 7 đường pháp tu theo hệ (Kim, Mộc, Băng (Thủy · Băng), Hỏa, Thổ, Lôi, Phong), Ma, Huyết, Thi, Quỷ, Độc…",
+      "Đao / Trọng binh tính theo binh khí của món (đao, trọng binh); Thích khách tính cả món ám khí. Phái theo hệ tính như game: món không mang nhãn phái nào thì thuộc phái theo hệ của nó. Chọn \"Chỉ lưu phái Hỏa\" là chỉ dùng món Hỏa và món không hệ; các phái theo…",
+      "\"Âm\" đổi tên thành Nhạc (Âm) cho khỏi lẫn với Ám tu."
+     ]
+    },
     {
      "v": "8.89.3",
      "d": "",
@@ -505,17 +514,6 @@
      "notes": [
       "Điện thoại: thanh nhóm dưới đáy hết dải trống. Bỏ khoảng đệm \"chừa thanh vuốt\" (Chrome Android 15 báo khoảng này ~48px dù 3 nút của máy đã nằm riêng bên dưới), thanh nằm sát đáy như thanh menu của game.",
       "Thanh nhóm gọn hơn: nhãn ngắn một dòng (Tổng · Build · Đi đâu · Đánh · Tiền · Tông · Tra), cao 48px thay vì gần 70px — nội dung dài thêm 3–4 dòng. Để thanh ở trên (Aa → ⬆ Trên) thì vẫn nhãn đầy đủ như cũ."
-     ]
-    },
-    {
-     "v": "8.89.0",
-     "d": "",
-     "notes": [
-      "Nút Aa ở đầu khung (cạnh 📷): chỉnh cỡ chữ (A− / A+, 85% → 135%, áp cho phần nội dung), giao diện Sáng / 🌙 Tối / Theo máy, bật / tắt gợi ý bắt đầu. Lưu lại cho lần sau.",
-      "Điện thoại: thanh 7 nhóm chuyển xuống đáy màn hình cho ngón cái dễ bấm (nút cao hơn, chừa chỗ thanh vuốt của máy). Muốn để trên như cũ thì Aa → Thanh nhóm → ⬆ Trên.",
-      "Giao diện tối: nền nâu đen, chữ sáng, giữ màu đỏ / vàng / xanh để phân biệt tốt / xấu như bản sáng.",
-      "Gợi ý bắt đầu ở các mục cần bấm nút mới ra kết quả (Xếp kinh mạch, Lộ trình, Quét chợ, Đánh thử…): một dòng vàng chỉ nút cần bấm, có nút Tới nút (cuộn tới và nháy nút đó). Bấm nút tính một lần hoặc Ẩn là mục đó thôi hiện; Aa → Hiện lại để xem lại.",
-      "Màn hình trống rõ hơn: khi game chưa tải xong hoặc chưa có kiếp nào đang chơi thì có các bước cần làm và nút Làm mới / Về game ngay đó."
      ]
     }
    ]

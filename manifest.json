@@ -5,14 +5,21 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.42.0",
+   "version": "4.42.1",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "05c7d3f59b7ae237516c822a00567db3f15037c36983bcf98cc4235aca257516",
-   "size": 1543510,
+   "sha256": "ba53b3fce8fc3078324ea8116487158626ca7f9fa78631824c5fb0bfe73c58b7",
+   "size": 1549870,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.42.1",
+     "d": "2026-12-22",
+     "notes": [
+      "Ô chọn trên điện thoại / máy tính bảng: chạm vào ô chọn mở danh sách to ngay trong trang, chạm một dòng là chọn và đóng luôn, không còn thanh Trước / Tiếp / Hoàn tất của trình duyệt. Dòng đang chọn có dấu ✓; chạm ra ngoài để thôi. Máy tính dùng chuột vẫn như cũ."
+     ]
+    },
     {
      "v": "4.42.0",
      "d": "2026-12-22",
@@ -459,14 +466,21 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.86.1",
+   "version": "8.86.2",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "1c6d741ff9f2a8a715632349b523af97ec5497be27a8081f1159f9957c24210d",
-   "size": 1809660,
+   "sha256": "0e5998eb7c93d9ff95c8a5871071684c18633a5693d4fcc657ec508834c0391e",
+   "size": 1815388,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.86.2",
+     "d": "",
+     "notes": [
+      "Ô chọn trên điện thoại / máy tính bảng: chạm vào ô chọn (lọc, xếp, mục tiêu phẩm…) giờ mở danh sách to ngay trong trang, chạm một dòng là chọn và đóng luôn, không còn thanh Trước / Tiếp / Hoàn tất của trình duyệt. Dòng đang chọn có dấu ✓; chạm ra ngoài để t…"
+     ]
+    },
     {
      "v": "8.86.1",
      "d": "",
@@ -492,14 +506,6 @@
      "notes": [
       "Bí cảnh: \"Bước tiếp theo\" chỉ từng bước có đánh số. Trước đây khi đã đứng ở khu, Trợ lý vẫn ghi \"Tới nơi chọn \"Mở hộp đá\"\" nên trông như có sẵn nút đó trên màn hình, trong khi lựa chọn chỉ hiện ra sau khi bấm việc chính của khu. Nay ghi rõ: 1. Đi tới khu (n…",
       "Danh sách các khu trong lộ trình cũng ghi theo cùng kiểu: \"Bấm Khám điện → game hiện sự kiện Điện cổ → chọn …\"."
-     ]
-    },
-    {
-     "v": "8.85.0",
-     "d": "",
-     "notes": [
-      "Nút nổi 助 tự mờ: 10 giây không chạm thì nút mờ dần còn khoảng 30% để đỡ che màn hình. Vẫn nhìn thấy, vẫn bấm, kéo và giữ để mở menu nhanh như thường.",
-      "Chạm, rê chuột lên nút, mở bảng Trợ lý hay menu nhanh là nút rõ lại ngay. Khi có chấm vàng gợi ý mua mới, nút cũng rõ lại để bạn thấy."
      ]
     }
    ]
@@ -825,14 +831,21 @@
   {
    "id": "van_kiep_luyen_nguc",
    "name": "Vạn Kiếp Luyện Ngục",
-   "version": "1.1.2",
+   "version": "1.1.3",
    "file": "mods/van_kiep_luyen_nguc.zip",
-   "sha256": "0bd81f42f056797bc11018b1751592e10d02004b43df4c3b86931bbd47e10e25",
-   "size": 62567,
+   "sha256": "b083bebfe9d6b6b1ece0ff6a6de22ba7a6039fd15979641470c1c863b8d73404",
+   "size": 68141,
    "rules": true,
    "desc": "Tăng độ khó và chiều sâu cho quái (trí khôn, đồ, tinh anh biến dị mang đặc tính của game) và Lò luyện boss tự thiết kế, đánh thật có thưởng. Mặc định tắt. Là mod đổi luật nên Tỉ thí tạm khoá khi bật.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.1.3",
+     "d": "2026-12-22",
+     "notes": [
+      "Ô chọn trên điện thoại / máy tính bảng: chạm vào ô chọn mở danh sách to ngay trong trang, chạm một dòng là chọn và đóng luôn, không còn thanh Trước / Tiếp / Hoàn tất của trình duyệt. Dòng đang chọn có dấu ✓; chạm ra ngoài để thôi. Máy tính dùng chuột vẫn như cũ."
+     ]
+    },
     {
      "v": "1.1.2",
      "d": "2026-12-21",
@@ -984,14 +997,21 @@
   {
    "id": "soi_de",
    "name": "Soi Đệ",
-   "version": "1.1.1",
+   "version": "1.1.2",
    "file": "mods/soi_de.zip",
-   "sha256": "ff572facc6f2601a84c01c4fb3ea8a66bf62d44dea96bc02b2aee06de82357df",
-   "size": 26751,
+   "sha256": "c82e42849e0001420076bc1f3ed54eb13e6f7455e71f2b81236829f1d556a779",
+   "size": 32325,
    "rules": false,
    "desc": "Xem trước đệ sẽ ra gì khi ấp trứng thú / linh thú, luyện khôi lỗi, luyện cổ, luyện thi, thu hồn; tỉ lệ tiến hóa và nâng huyết mạch của đệ đang có — huyết mạch (chất luyện), đặc tính, khiếu, dòng, tính tình.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "1.1.2",
+     "d": "2026-12-22",
+     "notes": [
+      "Ô chọn trên điện thoại / máy tính bảng: chạm vào ô chọn mở danh sách to ngay trong trang, chạm một dòng là chọn và đóng luôn, không còn thanh Trước / Tiếp / Hoàn tất của trình duyệt. Dòng đang chọn có dấu ✓; chạm ra ngoài để thôi. Máy tính dùng chuột vẫn như cũ."
+     ]
+    },
     {
      "v": "1.1.1",
      "d": "2026-12-21",
@@ -1212,14 +1232,21 @@
   {
    "id": "vk_muot",
    "name": "Vạn Kiếp Mượt",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "file": "mods/vk_muot.zip",
-   "sha256": "4badd5b04d0f8c478699deaa55f8b6035e7b459528e0bb23a1b493f1139d97db",
-   "size": 29469,
+   "sha256": "bbcd49807dcc153b4e7597d39eb3b7b5a0b0bce282f6c258a0b881cfe939f5ce",
+   "size": 35043,
    "rules": false,
    "desc": "Giảm giật lag cho máy yếu: hạ trần khung hình bản đồ (tới 15, game chỉ cho từ 30), làm chậm hoặc tắt mây / chim / sóng / hạt trên bản đồ, tự hạ thêm khi treo máy, dừng vẽ bản đồ khi có bảng che trên điện thoại; tắt chữ số bay, hình chiêu bay, rung trong trận, màn đột phá gọn, dừng hiệu ứng lặp, bỏ làm mờ nền. Nút Máy yếu bật hết một lần, có khung đo khung hình và số ô túi đồ. Đổi là có tác dụng ngay. Không đổi save, không đổi luật.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.0.2",
+     "d": "",
+     "notes": [
+      "Ô chọn trên điện thoại / máy tính bảng: chạm vào ô chọn giờ mở danh sách to ngay trong trang, chạm một dòng là chọn và đóng luôn, không còn thanh Trước / Tiếp / Hoàn tất của trình duyệt. Dòng đang chọn có dấu ✓; chạm ra ngoài để thôi. Máy tính dùng chuột vẫ…"
+     ]
+    },
     {
      "v": "1.0.1",
      "d": "",
@@ -1241,28 +1268,26 @@
   {
    "id": "vk_tu_hanh",
    "name": "Vạn Kiếp Tự Hành",
-   "version": "1.2.1",
+   "version": "1.2.2",
    "file": "mods/vk_tu_hanh.zip",
-   "sha256": "53c2d30c5cb86e14e1023c8d6f1289afd7781a93f11173fd9b172bf12e3b6ae0",
-   "size": 81878,
+   "sha256": "b4c872bbfad7d13e9b7176234f6c2c125641e7eecc0085458f5f9a1ab660dabb",
+   "size": 87453,
    "rules": true,
    "desc": "Tự làm các việc lặp lại của một vòng tu luyện.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
     {
+     "v": "1.2.2",
+     "d": "",
+     "notes": [
+      "Ô chọn trên điện thoại / máy tính bảng: chạm vào ô chọn giờ mở danh sách to ngay trong trang, chạm một dòng là chọn và đóng luôn, không còn thanh Trước / Tiếp / Hoàn tất của trình duyệt. Dòng đang chọn có dấu ✓; chạm ra ngoài để thôi. Máy tính dùng chuột vẫ…"
+     ]
+    },
+    {
      "v": "1.2.1",
      "d": "",
      "notes": [
       "Giao diện dễ dùng hơn (bộ QoL chung): gõ trong ô nhập không làm game nhảy phím tắt; trên điện thoại nút / ô chọn to hơn, ô nhập chữ 16px; nhớ mục mở / đóng; nút ? hướng dẫn ngắn ở đầu bảng."
-     ]
-    },
-    {
-     "v": "1.2.0",
-     "d": "",
-     "notes": [
-      "Sơn trang tự làm (chạy ngầm và khi lộ trình ghé động phủ), ủ lại mẻ cũ nếu đủ liệu.",
-      "Lộ trình thêm 🎵 diễn đàn sáo ở tửu lâu (bỏ qua mini game, game tự chấm).",
-      "Tùy chọn nghị sự theo đa số hội đồng."
      ]
     },
     {

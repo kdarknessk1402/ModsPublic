@@ -1,18 +1,27 @@
 {
  "name": "Vạn Kiếp Mods",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "mods": [
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.41.3",
+   "version": "4.42.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "b519099ccb84f4158d8837612e78e471eb68880988c7e569a9c2e8c49a86a037",
-   "size": 1535789,
+   "sha256": "05c7d3f59b7ae237516c822a00567db3f15037c36983bcf98cc4235aca257516",
+   "size": 1543510,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.42.0",
+     "d": "2026-12-22",
+     "notes": [
+      "Trần chỉ số chỉnh tay (Cân bằng game → Trần chỉ số, theo đề nghị của Ma đạo sư): đặt từng mức theo ý — tỉ lệ gây hiệu ứng tối đa (gốc 85%), hộ thuẫn tối đa (gốc 60% khí huyết), kháng tâm ma tối đa (gốc 80%) và ngưỡng nén (gốc 40%), thưởng đột phá từ công pháp tối đa (gốc 12%), ngưỡng nén tốc độ tu luyện (gốc ×1,5).",
+      "Áp ngay, không cần tải lại, không áp trong PvP. Ô trống = theo game / công tắc Vượt trần; ô đã điền thắng công tắc. Nút Điền mức vượt trần và Về gốc game.",
+      "Luật chung của trận: nâng tỉ lệ gây hiệu ứng thì quái / boss cũng khống chế ngươi dễ hơn; nâng hộ thuẫn tối đa thì khiên của quái cũng dày hơn."
+     ]
+    },
     {
      "v": "4.41.3",
      "d": "2026-12-21",

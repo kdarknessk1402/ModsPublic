@@ -5,14 +5,23 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.42.1",
+   "version": "4.42.2",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "ba53b3fce8fc3078324ea8116487158626ca7f9fa78631824c5fb0bfe73c58b7",
-   "size": 1549870,
+   "sha256": "1b7844c596285c081782a07bfe54f28d00f6e1b3cd062231c9ee51b988c922e5",
+   "size": 1555622,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.42.2",
+     "d": "2026-12-22",
+     "notes": [
+      "Danh sách chọn trên điện thoại theo đúng theme đang dùng (theme tối ra danh sách tối, Sương xám / Trà xanh ra đúng tông); hộp hỏi / xác nhận cũng theo màu. Trước đây luôn màu kem.",
+      "Tiêu đề danh sách là tên ô (Con, Loại, Lên nhanh…) thay vì mã nội bộ kiểu de2-sel.",
+      "Bảng không còn bị bóp méo trên điện thoại: chữ trong ô bảng không bị bẻ từng chữ cái, ô nhập / ô chọn trong bảng gọn hơn. Bảng Ý cảnh: điểm lẻ hiện tối đa 2 số sau dấu phẩy, ô Lên nhanh thu gọn, bảng rộng thì vuốt ngang."
+     ]
+    },
     {
      "v": "4.42.1",
      "d": "2026-12-22",
@@ -466,14 +475,22 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.89.2",
+   "version": "8.89.3",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "13982b1ee28927643e6d1e8ed8419037af60dc972b6d192982363bd84dd74750",
-   "size": 1851549,
+   "sha256": "6debdd4d1961f4efe088fb82e06bbd7b3bbf35c062c377ffd2c85822744b2c3f",
+   "size": 1855087,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.89.3",
+     "d": "",
+     "notes": [
+      "Danh sách chọn theo giao diện: bật 🌙 Tối (Aa) thì chạm ô chọn trên điện thoại ra danh sách tối, không còn khung màu kem chói. Hộp hỏi / xác nhận (ví dụ \"Ở lại / Chuyển\" khi đang chạy việc lâu) cũng theo màu tối.",
+      "Tiêu đề danh sách lấy đúng tên ô chọn."
+     ]
+    },
     {
      "v": "8.89.2",
      "d": "",
@@ -499,15 +516,6 @@
       "Giao diện tối: nền nâu đen, chữ sáng, giữ màu đỏ / vàng / xanh để phân biệt tốt / xấu như bản sáng.",
       "Gợi ý bắt đầu ở các mục cần bấm nút mới ra kết quả (Xếp kinh mạch, Lộ trình, Quét chợ, Đánh thử…): một dòng vàng chỉ nút cần bấm, có nút Tới nút (cuộn tới và nháy nút đó). Bấm nút tính một lần hoặc Ẩn là mục đó thôi hiện; Aa → Hiện lại để xem lại.",
       "Màn hình trống rõ hơn: khi game chưa tải xong hoặc chưa có kiếp nào đang chơi thì có các bước cần làm và nút Làm mới / Về game ngay đó."
-     ]
-    },
-    {
-     "v": "8.88.0",
-     "d": "",
-     "notes": [
-      "Số nhắc trên nhóm, trang và mục con: việc nên làm (cùng danh sách \"Việc nên làm ngay\" và Nhắc tu luyện) hiện thành số đỏ trên nút nhóm, trang và mục con tương ứng — ví dụ đang bị thương thì 💰 Tiền & đồ → Nghề → Luyện đan có số; có món đáng mua ở tiệm đang đ…",
-      "Thanh tiến độ chung ở đầu khung cho mọi việc tính lâu (Xếp kinh mạch, Lộ trình, Tối ưu, Đánh thử…): tên mục, đang làm gì, %, thời gian còn lại ước tính, nút Dừng. Bấm vào dòng chữ để quay lại mục đang chạy.",
-      "Chuyển mục khi đang chạy việc lâu thì hỏi trước (chuyển là việc đó dừng): \"Ở lại\" để chạy tiếp, \"Chuyển\" để dừng và sang mục khác."
      ]
     }
    ]

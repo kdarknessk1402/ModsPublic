@@ -466,46 +466,48 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.86.2",
+   "version": "8.89.2",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "0e5998eb7c93d9ff95c8a5871071684c18633a5693d4fcc657ec508834c0391e",
-   "size": 1815388,
+   "sha256": "13982b1ee28927643e6d1e8ed8419037af60dc972b6d192982363bd84dd74750",
+   "size": 1851549,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
     {
-     "v": "8.86.2",
+     "v": "8.89.2",
      "d": "",
      "notes": [
-      "Ô chọn trên điện thoại / máy tính bảng: chạm vào ô chọn (lọc, xếp, mục tiêu phẩm…) giờ mở danh sách to ngay trong trang, chạm một dòng là chọn và đóng luôn, không còn thanh Trước / Tiếp / Hoàn tất của trình duyệt. Dòng đang chọn có dấu ✓; chạm ra ngoài để t…"
+      "Ghim bản đồ chắc hơn: nơi có nút Chỉ đường được ghim số lên bản đồ game và bấm Chỉ đường thì vẽ tuyến. Bản này tự tìm đúng bản đồ đang hiện trên trang, tự ghim lại nếu lúc tính bản đồ chưa sẵn hoặc game dựng lại bản đồ (trước đây có thể mất ghim tới khi đổi…",
+      "Không vẽ được thì báo: có nơi cần ghim mà không thấy bản đồ game thì chip góc dưới hiện \"⚠ chưa thấy bản đồ game\" thay vì im lặng. Phần Ghim chỉ đường trên bản đồ (cuối trang Tổng quan) có dòng kiểm tra: thấy bản đồ chưa, lớp ghim đã gắn chưa, đang có mấy g…"
      ]
     },
     {
-     "v": "8.86.1",
+     "v": "8.89.1",
      "d": "",
      "notes": [
-      "Hộp hỏi lại và thông báo (xóa bộ xếp kinh mạch, xóa danh sách săn, mua / bán nhanh, nhập kết quả của kiếp khác, xếp kinh mạch vào game, trả cách xếp cũ, lỗi tải / xuất) nay hiện ngay trong trang thay hộp của trình duyệt: chữ to, nút to dễ bấm trên điện thoạ…",
-      "Nút tab Wiki mod (nhóm Bản đồ) từng hiện chữ \"undefined\", nay ghi đúng tên.",
-      "Wiki mod có sổ tay cho cả 7 mod nội dung: Balance, Pháp Tu, Dị Hỏa, Thể Chất Đường Tu (gốc và Mở Rộng), Chưởng Thiên Bình, Thấu Nhân (sổ tay nằm trong từng mod — cài bản mới của mod để thấy bản đầy đủ)."
+      "Điện thoại: thanh nhóm dưới đáy hết dải trống. Bỏ khoảng đệm \"chừa thanh vuốt\" (Chrome Android 15 báo khoảng này ~48px dù 3 nút của máy đã nằm riêng bên dưới), thanh nằm sát đáy như thanh menu của game.",
+      "Thanh nhóm gọn hơn: nhãn ngắn một dòng (Tổng · Build · Đi đâu · Đánh · Tiền · Tông · Tra), cao 48px thay vì gần 70px — nội dung dài thêm 3–4 dòng. Để thanh ở trên (Aa → ⬆ Trên) thì vẫn nhãn đầy đủ như cũ."
      ]
     },
     {
-     "v": "8.86.0",
+     "v": "8.89.0",
      "d": "",
      "notes": [
-      "Tìm đồ · Đấu giá đoán chắc các phiên tới. Danh mục mỗi phiên đấu giá do game định sẵn theo hạt giống của kiếp (nơi + kỳ), nên gọi đúng hàm game dựng phiên là biết trước được. Trợ lý nay xét mọi phiên trong 20 năm tới của 40 nhà đấu giá gần nhất và ghi rõ mó…",
-      "Đại hội đấu giá đã có hẹn (thế cục) cũng được đoán: game hẹn sẵn năm và nơi mở, Trợ lý dựng trước phiên đại hội đó để xem có món bạn tìm không.",
-      "Phiên lúc bạn tới nơi (chưa ai mở xem) cũng ghi luôn, không chỉ phiên đã mở như 8.70.3.",
-      "Chỉ lệch khi: lô có điều kiện (cảnh giới, nghề) mà lúc mở phiên bạn đã khác bây giờ; bật / tắt mod thêm đồ; đại hội không diễn ra đúng hẹn. Giá vẫn là ước tính vì người khác có thể trả cao hơn."
+      "Nút Aa ở đầu khung (cạnh 📷): chỉnh cỡ chữ (A− / A+, 85% → 135%, áp cho phần nội dung), giao diện Sáng / 🌙 Tối / Theo máy, bật / tắt gợi ý bắt đầu. Lưu lại cho lần sau.",
+      "Điện thoại: thanh 7 nhóm chuyển xuống đáy màn hình cho ngón cái dễ bấm (nút cao hơn, chừa chỗ thanh vuốt của máy). Muốn để trên như cũ thì Aa → Thanh nhóm → ⬆ Trên.",
+      "Giao diện tối: nền nâu đen, chữ sáng, giữ màu đỏ / vàng / xanh để phân biệt tốt / xấu như bản sáng.",
+      "Gợi ý bắt đầu ở các mục cần bấm nút mới ra kết quả (Xếp kinh mạch, Lộ trình, Quét chợ, Đánh thử…): một dòng vàng chỉ nút cần bấm, có nút Tới nút (cuộn tới và nháy nút đó). Bấm nút tính một lần hoặc Ẩn là mục đó thôi hiện; Aa → Hiện lại để xem lại.",
+      "Màn hình trống rõ hơn: khi game chưa tải xong hoặc chưa có kiếp nào đang chơi thì có các bước cần làm và nút Làm mới / Về game ngay đó."
      ]
     },
     {
-     "v": "8.85.1",
+     "v": "8.88.0",
      "d": "",
      "notes": [
-      "Bí cảnh: \"Bước tiếp theo\" chỉ từng bước có đánh số. Trước đây khi đã đứng ở khu, Trợ lý vẫn ghi \"Tới nơi chọn \"Mở hộp đá\"\" nên trông như có sẵn nút đó trên màn hình, trong khi lựa chọn chỉ hiện ra sau khi bấm việc chính của khu. Nay ghi rõ: 1. Đi tới khu (n…",
-      "Danh sách các khu trong lộ trình cũng ghi theo cùng kiểu: \"Bấm Khám điện → game hiện sự kiện Điện cổ → chọn …\"."
+      "Số nhắc trên nhóm, trang và mục con: việc nên làm (cùng danh sách \"Việc nên làm ngay\" và Nhắc tu luyện) hiện thành số đỏ trên nút nhóm, trang và mục con tương ứng — ví dụ đang bị thương thì 💰 Tiền & đồ → Nghề → Luyện đan có số; có món đáng mua ở tiệm đang đ…",
+      "Thanh tiến độ chung ở đầu khung cho mọi việc tính lâu (Xếp kinh mạch, Lộ trình, Tối ưu, Đánh thử…): tên mục, đang làm gì, %, thời gian còn lại ước tính, nút Dừng. Bấm vào dòng chữ để quay lại mục đang chạy.",
+      "Chuyển mục khi đang chạy việc lâu thì hỏi trước (chuyển là việc đó dừng): \"Ở lại\" để chạy tiếp, \"Chuyển\" để dừng và sang mục khác."
      ]
     }
    ]

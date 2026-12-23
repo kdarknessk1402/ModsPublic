@@ -1,18 +1,27 @@
 {
  "name": "Vạn Kiếp Mods",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "mods": [
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.42.2",
+   "version": "4.43.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "1b7844c596285c081782a07bfe54f28d00f6e1b3cd062231c9ee51b988c922e5",
-   "size": 1555622,
+   "sha256": "0d5a631f6cc7e69893a1f96476c243ef9cc9b9eab7c86066d3d1419a008c794a",
+   "size": 1565342,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.43.0",
+     "d": "2026-12-23",
+     "notes": [
+      "Trang Trùng kết & đột phá có ô mới Không chết khi đột phá / trùng kết (mặc định tắt). Bật thì gieo trúng chết sẽ thành tẩu hỏa: vẫn thất bại nhưng còn sống. Áp cho đột phá (kể cả khi thua tâm ma), trùng kết và trận thiên kiếp của mod Luyện Hư. Hết thọ nguyên vẫn chết.",
+      "Thêm dòng Khả năng chết lần này: tỉ lệ khi thắng / thua tâm ma và kết quả theo số gieo đang chờ.",
+      "Sửa dự báo thất bại: ngưỡng chết nhân đúng theo độ khó (trước có ca chết bị báo thành tẩu hỏa), ca thua tâm ma đọc đúng số gieo, tính cả ma niệm vượt trần. Ngồi thiền làm đổi số gieo ở Nguyên Anh Đại viên mãn, không phải Hóa Thần."
+     ]
+    },
     {
      "v": "4.42.2",
      "d": "2026-12-22",

@@ -5,14 +5,23 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.43.3",
+   "version": "4.43.4",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "e8e3983a584ff9f0f177c47d9acb661a39c490472db034a2b2c5f3520f45feef",
-   "size": 1571229,
+   "sha256": "010ee13ab0635b7476083a87f42a5e0de4472dedb1b38151930a90c6c5c6c04a",
+   "size": 1573487,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.43.4",
+     "d": "2026-12-23",
+     "notes": [
+      "Thiên phú & khởi đầu → Vật phẩm khởi đầu: nút Xóa hết cạnh \"Thêm danh sách vào túi ngay\" xóa cả danh sách trong một lần (có hỏi lại). Chỉ xóa danh sách, không đụng túi đồ.",
+      "Lỡ tay thì bấm Hoàn tác (nút Xóa hết đổi thành Hoàn tác ngay sau khi xóa) để lấy lại cả danh sách. Muốn kiếp mới cũng không mang đồ thì bấm Lưu cấu hình cho kiếp mới.",
+      "Trên điện thoại, dòng số món nằm riêng một hàng, hai nút ở hàng dưới (trước chữ bị bóp thành cột dọc)."
+     ]
+    },
     {
      "v": "4.43.3",
      "d": "2026-12-23",

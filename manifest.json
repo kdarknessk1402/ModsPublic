@@ -5,14 +5,23 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.43.1",
+   "version": "4.43.3",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "f5d5c8ac152bc24a588430d867fddf51d46a0eb1aef675ab515f8f19825d9c4f",
-   "size": 1566057,
+   "sha256": "e8e3983a584ff9f0f177c47d9acb661a39c490472db034a2b2c5f3520f45feef",
+   "size": 1571229,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.43.3",
+     "d": "2026-12-23",
+     "notes": [
+      "Sửa đứng trang lúc vào game trên máy yếu: trang Tạo mới dò danh sách chỉ số bị động bằng bộ kiểm toàn bộ nội dung game 7 lần liền ngay lúc khởi động (máy tính khoảng 5 giây, điện thoại yếu có thể vài chục giây). Nay chỉ dò 1 lần và chỉ khi mở trang cần tới; kết quả như cũ.",
+      "Theo game 0.3.4b: Thể chất tự tạo có thêm đặc tính Điểm nghề (Luyện đan, Chế phù, Luyện bảo, Trận pháp; 0–10 điểm mỗi nghề, đúng khung game), cộng điểm tay nghề khi luyện chế. Nhập / xuất file thể chất giữ nguyên điểm nghề.",
+      "Đã kiểm trên các bản game cập nhật tối 23/12: mọi hàm Đa Năng thay vẫn khớp mã kiểm."
+     ]
+    },
     {
      "v": "4.43.1",
      "d": "2026-12-23",
@@ -491,14 +500,31 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.89.4",
+   "version": "8.89.6",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "0f964f43052f252f6e8c29518cae81acae08291a55384336f51c4f115ab9e484",
-   "size": 1858739,
+   "sha256": "37602f4cd854a63aebb360a15d835293dc991f6edb3db258174fe4bd6d2dab59",
+   "size": 1863450,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.89.6",
+     "d": "",
+     "notes": [
+      "Theo game 0.3.4b (tối 23/12): game cho dùng vật phẩm ngồi thiền lúc bế quan (Hóa Long Lý, Trăm Năm Trần Nhưỡng, Vân Vụ Cổ Trà, Nguyệt Ảnh Ngư, Tàn quyển cổ thư). Kế hoạch thọ nguyên (tab Đột phá) và Tổng quan tính luôn các món này trong túi: cần bao nhiêu n…"
+     ]
+    },
+    {
+     "v": "8.89.5",
+     "d": "",
+     "notes": [
+      "Theo game 0.3.4b: thể chất có điểm nghề (Bách Thảo +6 luyện đan, Canh Kim +6 luyện bảo, thể chất tự tạo của Đa Năng 4.43.3). Bảng Thể chất ghi rõ điểm nghề thay cho chữ lạ; Gợi ý build xét điểm nghề khi chấm thể chất. Luyện chế vốn gọi hàm của game nên tỉ l…",
+      "Giảm ngự lực theo từng loại con hiện đúng tên loại và %.",
+      "22 công pháp mới của game (luyện thể theo hệ…) tự có trong gợi ý build và lưu phái.",
+      "Cơ duyên: danh sách nơi gần nhất khớp sự kiện hiện lại (game 23/12 dời hàm tên nơi sang chỗ khác nên bản trước không tìm được nơi nào)."
+     ]
+    },
     {
      "v": "8.89.4",
      "d": "",
@@ -514,22 +540,6 @@
      "notes": [
       "Danh sách chọn theo giao diện: bật 🌙 Tối (Aa) thì chạm ô chọn trên điện thoại ra danh sách tối, không còn khung màu kem chói. Hộp hỏi / xác nhận (ví dụ \"Ở lại / Chuyển\" khi đang chạy việc lâu) cũng theo màu tối.",
       "Tiêu đề danh sách lấy đúng tên ô chọn."
-     ]
-    },
-    {
-     "v": "8.89.2",
-     "d": "",
-     "notes": [
-      "Ghim bản đồ chắc hơn: nơi có nút Chỉ đường được ghim số lên bản đồ game và bấm Chỉ đường thì vẽ tuyến. Bản này tự tìm đúng bản đồ đang hiện trên trang, tự ghim lại nếu lúc tính bản đồ chưa sẵn hoặc game dựng lại bản đồ (trước đây có thể mất ghim tới khi đổi…",
-      "Không vẽ được thì báo: có nơi cần ghim mà không thấy bản đồ game thì chip góc dưới hiện \"⚠ chưa thấy bản đồ game\" thay vì im lặng. Phần Ghim chỉ đường trên bản đồ (cuối trang Tổng quan) có dòng kiểm tra: thấy bản đồ chưa, lớp ghim đã gắn chưa, đang có mấy g…"
-     ]
-    },
-    {
-     "v": "8.89.1",
-     "d": "",
-     "notes": [
-      "Điện thoại: thanh nhóm dưới đáy hết dải trống. Bỏ khoảng đệm \"chừa thanh vuốt\" (Chrome Android 15 báo khoảng này ~48px dù 3 nút của máy đã nằm riêng bên dưới), thanh nằm sát đáy như thanh menu của game.",
-      "Thanh nhóm gọn hơn: nhãn ngắn một dòng (Tổng · Build · Đi đâu · Đánh · Tiền · Tông · Tra), cao 48px thay vì gần 70px — nội dung dài thêm 3–4 dòng. Để thanh ở trên (Aa → ⬆ Trên) thì vẫn nhãn đầy đủ như cũ."
      ]
     }
    ]

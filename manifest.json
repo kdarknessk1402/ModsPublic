@@ -526,14 +526,22 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.90.0",
+   "version": "8.90.1",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "e9b6b0e6c7671c0d8cbbbb81303f7afbd0a977ff524bf6d39dc644f1f952990f",
-   "size": 1867601,
+   "sha256": "b290bc9d9c6b54bcd8d8b79b9c55b0157b43fc4f1695595b5362464bad2b7c8b",
+   "size": 1876987,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.90.1",
+     "d": "",
+     "notes": [
+      "Thẻ mới Nợ máu (Tông môn & người → Người quen → Nợ máu): người thân, đệ tử, đạo lữ, sư phụ, bằng hữu bị NPC khác giết; mỗi dòng ghi năm mất, hung thủ, cảnh giới so với bạn, còn sống hay đã chết, đang ở đâu, kèm nút Chỉ đường. Chỉ đọc save.",
+      "Hạn chế ghi ngay trong thẻ: chỉ có tên khi hung thủ là một NPC cụ thể; vị trí chỉ đúng lúc xem; có thể lộ người bạn chưa gặp; hồ sơ người chết cũ bị game xóa dần; không tự biến hung thủ thành Kẻ thù trong Nhân mạch."
+     ]
+    },
     {
      "v": "8.90.0",
      "d": "",
@@ -559,15 +567,6 @@
       "Giảm ngự lực theo từng loại con hiện đúng tên loại và %.",
       "22 công pháp mới của game (luyện thể theo hệ…) tự có trong gợi ý build và lưu phái.",
       "Cơ duyên: danh sách nơi gần nhất khớp sự kiện hiện lại (game 23/12 dời hàm tên nơi sang chỗ khác nên bản trước không tìm được nơi nào)."
-     ]
-    },
-    {
-     "v": "8.89.4",
-     "d": "",
-     "notes": [
-      "Lưu phái đủ 28 đường tu như mod Thể Chất Đường Tu: Kiếm, Đao, Trọng binh, Thích khách, Thể, Phật, Nho, Nhạc (Âm), Đan, Khí, Phù, Trận, Ngự thú, Khôi lỗi, 7 đường pháp tu theo hệ (Kim, Mộc, Băng (Thủy · Băng), Hỏa, Thổ, Lôi, Phong), Ma, Huyết, Thi, Quỷ, Độc…",
-      "Đao / Trọng binh tính theo binh khí của món (đao, trọng binh); Thích khách tính cả món ám khí. Phái theo hệ tính như game: món không mang nhãn phái nào thì thuộc phái theo hệ của nó. Chọn \"Chỉ lưu phái Hỏa\" là chỉ dùng món Hỏa và món không hệ; các phái theo…",
-      "\"Âm\" đổi tên thành Nhạc (Âm) cho khỏi lẫn với Ám tu."
      ]
     }
    ]

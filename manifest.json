@@ -534,14 +534,26 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.90.1",
+   "version": "8.91.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "b290bc9d9c6b54bcd8d8b79b9c55b0157b43fc4f1695595b5362464bad2b7c8b",
-   "size": 1876987,
+   "sha256": "2d1ca2c1d08bb9eb3b5899e594140bce6e0896d0e7328d1d2e491a84b01d1395",
+   "size": 1912179,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.91.0",
+     "d": "",
+     "notes": [
+      "Phong cách Kiếm tu chấm lại: trước đây điểm cộng thẳng uy chiêu đơn (lên hàng chục nghìn) nên lấn hết điểm thắng trận, bộ Kiếm tu tự lập yếu hơn bộ Sát thương. Giờ điểm trận là chính, mỗi món kiếm cộng nhẹ, tính tới 5 món (đủ kiếm khí).",
+      "Phong cách mới Đao tu: cùng cách chấm, cộng nhẹ cho món đao tới 5 món. Có ở Lộ trình, tab Kinh mạch, Xếp thử, Tối ưu 3 bộ.",
+      "Lộ trình · Bản mệnh sẽ tế: gõ tên pháp khí định tế. Món đó không bị xếp lên lưới; ở mỗi cảnh giới được tính như bản mệnh lớn dần trong trận mẫu (phẩm tế luyện tới mức tối đa cảnh giới cho phép, mỗi cảnh giới lên 1 tầng, văn giữ như đang có). Bảng lộ trình g…",
+      "Đồ riêng của thế lực: đồ trấn phái / gia truyền (Kinh Lôi Kiếm, Long Bối Trọng Kiếm, Liệt Ẩn Nhận, Hạ Hầu Lạc Nhận Đao…) không còn ghi \"mua ở tiệm\" và không lọt ô \"Chỉ dùng món dễ kiếm\". Lộ trình có ô Đồ riêng của thế lực: mặc định chỉ dùng đồ của thế lực đ…",
+      "Lộ trình · mức Rất kỹ (ô tốc độ): ngoài lượt thường, lấy bộ tối ưu theo 3 phong cách khác (ví dụ Đao tu thử từ Sát thương, Kiếm tu, Chống chịu) làm điểm xuất phát, tối ưu tiếp theo phong cách đang chọn, rồi đánh thử thật (AI của game, nhiều lần may rủi) để…",
+      "Bản mệnh · Đánh thử các bộ văn: nút mới ở Gợi ý văn — đánh thử mọi bộ văn hợp lệ (có cả Kim Chung, Hộ Thể, Tụ Linh) với bộ kinh mạch đang chọn, 1 chọi 1 ngang cấp Sơ kỳ với quái thường và tinh anh, xếp theo tỉ lệ thắng, đánh dấu bộ đang khắc và bộ công thức…"
+     ]
+    },
     {
      "v": "8.90.1",
      "d": "",
@@ -565,16 +577,6 @@
      "d": "",
      "notes": [
       "Theo game 0.3.4b (tối 23/12): game cho dùng vật phẩm ngồi thiền lúc bế quan (Hóa Long Lý, Trăm Năm Trần Nhưỡng, Vân Vụ Cổ Trà, Nguyệt Ảnh Ngư, Tàn quyển cổ thư). Kế hoạch thọ nguyên (tab Đột phá) và Tổng quan tính luôn các món này trong túi: cần bao nhiêu n…"
-     ]
-    },
-    {
-     "v": "8.89.5",
-     "d": "",
-     "notes": [
-      "Theo game 0.3.4b: thể chất có điểm nghề (Bách Thảo +6 luyện đan, Canh Kim +6 luyện bảo, thể chất tự tạo của Đa Năng 4.43.3). Bảng Thể chất ghi rõ điểm nghề thay cho chữ lạ; Gợi ý build xét điểm nghề khi chấm thể chất. Luyện chế vốn gọi hàm của game nên tỉ l…",
-      "Giảm ngự lực theo từng loại con hiện đúng tên loại và %.",
-      "22 công pháp mới của game (luyện thể theo hệ…) tự có trong gợi ý build và lưu phái.",
-      "Cơ duyên: danh sách nơi gần nhất khớp sự kiện hiện lại (game 23/12 dời hàm tên nơi sang chỗ khác nên bản trước không tìm được nơi nào)."
      ]
     }
    ]

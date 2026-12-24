@@ -5,14 +5,21 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.44.0",
+   "version": "4.44.1",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "3426b17c217dddd9a5a08cdab1acc1f43c8e4979551e07bd77d6d2e81c05e413",
-   "size": 1582772,
+   "sha256": "794fc6eafc0013daa1d59a59247d5496bb854e0441d13a1152ef172fdb44f53c",
+   "size": 1583838,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.44.1",
+     "d": "2026-12-24",
+     "notes": [
+      "Theo game 0.3.5: Nghề & bí phương lấy trần kinh nghiệm mỗi bậc nghề từ bảng của game (Sư 28, Đại sư 84; trước 40 / 120), ô kinh nghiệm không cho nhập quá trần mới."
+     ]
+    },
     {
      "v": "4.44.0",
      "d": "2026-12-24",
@@ -519,14 +526,24 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.89.6",
+   "version": "8.90.0",
    "file": "mods/vk_tro_ly.zip",
-   "sha256": "37602f4cd854a63aebb360a15d835293dc991f6edb3db258174fe4bd6d2dab59",
-   "size": 1863450,
+   "sha256": "e9b6b0e6c7671c0d8cbbbb81303f7afbd0a977ff524bf6d39dc644f1f952990f",
+   "size": 1867601,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.90.0",
+     "d": "",
+     "notes": [
+      "Theo game 0.3.5 (luyện chế viết lại): Thi nghề đọc hàm thi mới của game: đỗ khi bài thi ra hạng Trung trở lên, bậc Tông / Thánh phải đỗ liền mấy mẻ, thi rớt chờ 3 năm ở mọi nơi, có dòng điều kiện tự đỗ. Bảng tỉ lệ đỗ theo từng loại lửa.",
+      "Đan phương / tra cứu luyện chế: tỉ lệ mẻ hỏng và phân bổ hạng Hạ / Trung / Thượng lấy từ hàm xem trước của game 0.3.5; số viên mỗi mẻ theo sản lượng cố định mới (đan 2, phù 3, trận bàn 1, pháp khí 1) nên lãi / lỗ tính lại đúng.",
+      "Lộ trình nghề: kinh nghiệm lên bậc theo bảng mới (Sư 28, Đại sư 84).",
+      "Hết báo \"chưa nhận ra hàm\" cho thi nghề / điểm luyện chế / bậc nghề trên game 0.3.5. Game bản cũ vẫn chạy như trước."
+     ]
+    },
     {
      "v": "8.89.6",
      "d": "",
@@ -551,14 +568,6 @@
       "Lưu phái đủ 28 đường tu như mod Thể Chất Đường Tu: Kiếm, Đao, Trọng binh, Thích khách, Thể, Phật, Nho, Nhạc (Âm), Đan, Khí, Phù, Trận, Ngự thú, Khôi lỗi, 7 đường pháp tu theo hệ (Kim, Mộc, Băng (Thủy · Băng), Hỏa, Thổ, Lôi, Phong), Ma, Huyết, Thi, Quỷ, Độc…",
       "Đao / Trọng binh tính theo binh khí của món (đao, trọng binh); Thích khách tính cả món ám khí. Phái theo hệ tính như game: món không mang nhãn phái nào thì thuộc phái theo hệ của nó. Chọn \"Chỉ lưu phái Hỏa\" là chỉ dùng món Hỏa và món không hệ; các phái theo…",
       "\"Âm\" đổi tên thành Nhạc (Âm) cho khỏi lẫn với Ám tu."
-     ]
-    },
-    {
-     "v": "8.89.3",
-     "d": "",
-     "notes": [
-      "Danh sách chọn theo giao diện: bật 🌙 Tối (Aa) thì chạm ô chọn trên điện thoại ra danh sách tối, không còn khung màu kem chói. Hộp hỏi / xác nhận (ví dụ \"Ở lại / Chuyển\" khi đang chạy việc lâu) cũng theo màu tối.",
-      "Tiêu đề danh sách lấy đúng tên ô chọn."
      ]
     }
    ]
@@ -1242,14 +1251,21 @@
   {
    "id": "vk_ti_le_dot_pha",
    "name": "Vạn Kiếp Tỉ Lệ Đột Phá",
-   "version": "1.2.0",
+   "version": "1.2.1",
    "file": "mods/vk_ti_le_dot_pha.zip",
-   "sha256": "b40cbb9e46671d1da954341b854576352c32a2adefea82719ea1f5f7984f59f8",
-   "size": 54765,
+   "sha256": "9976c7037154a50065c578ae5b98fb7a904773159874b7c2bde68abebf5822cc",
+   "size": 64379,
    "rules": false,
    "desc": "Xem tỉ lệ đột phá và trùng kết bằng con số % như bảng Đột phá của game, giải thích từng dòng cộng / trừ, gợi ý cách nâng tỉ lệ (đan, thiêu đốt, trận bàn, chữa thương, công pháp…) kèm số gieo đang chờ: số gieo nhỏ hơn tỉ lệ thì thành. Soi luôn lần này bại thì ra sao: chết, tẩu hỏa, tụt cảnh hay chỉ hao tu vi. Có bảng mọi cảnh giới. Chỉ đọc, không đổi save.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.2.1",
+     "d": "",
+     "notes": [
+      "Theo game 0.3.5: phần giải thích Phẩm chất nếu thành ghi luật gieo phẩm mới (bảng lên / giữ / xuống bậc, đan đột phá hạng Thượng thêm cơ hội lên bậc, có dùng đan mang phẩm đột phá thì không bị xuống bậc). Phẩm báo ra vẫn đúng vì tính bằng hàm của game."
+     ]
+    },
     {
      "v": "1.2.0",
      "d": "",
@@ -1271,13 +1287,6 @@
      "notes": [
       "Soi kết cục nếu bại: thẻ đột phá có dòng \"Nếu lần này bại: CHẾT / TẨU HỎA / TỤT CẢNH / HAO TU VI\" kèm hậu quả bằng lời, và một câu nói thẳng lần này bại có chết không, làm sao tránh chết. Từ Nguyên Anh có thêm dòng \"Nếu thua trận tâm ma\". Bảng Mọi cảnh giới…",
       "Tính theo đúng hàm thất bại của game, độ khó và thương thế hiện tại."
-     ]
-    },
-    {
-     "v": "1.1.1",
-     "d": "",
-     "notes": [
-      "Ghi số dễ hiểu hơn, giống mục đột phá của Đa Năng: bảng Mọi cảnh giới ghi rõ từng bước (ví dụ Kết Đan → Nguyên Anh) và cột Cần trên: lần đột phá tới cần tỉ lệ trên bao nhiêu %. Thẻ đột phá có thêm dòng \"lần đột phá tới cần tỉ lệ trên …\"."
      ]
     }
    ]

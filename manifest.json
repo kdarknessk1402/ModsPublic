@@ -5,14 +5,22 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.44.2",
+   "version": "4.45.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "50a5a9bc582905088f020c20cf8ee1d16fe0dfa8c92da696d51cb470072ac84e",
-   "size": 1585560,
+   "sha256": "442c2a03e3f8bcdfa9e2e978176f146ca4ec9d9677a0843f1d0f6b0f466bb2b4",
+   "size": 1593540,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.45.0",
+     "d": "2026-12-24",
+     "notes": [
+      "Khởi đầu & sửa kiếp → Thêm vật phẩm theo hạng Hạ / Trung / Thượng (game 0.3.5): ô Hạng khi thêm cho ô tìm và Thêm nhanh theo nhóm, mỗi dòng đổi hạng riêng; món không chia hạng không có ô chọn.",
+      "Pháp khí: ô % chỉ số mong muốn (Hạ 88–96, Trung 97–103, Thượng 106–115% số gốc; để trống là gieo ngẫu nhiên như game) và tick Pháp khí luôn ra chỉ số cao nhất của hạng. Đan, phù, trận bàn theo mức cố định của game."
+     ]
+    },
     {
      "v": "4.44.2",
      "d": "2026-12-24",

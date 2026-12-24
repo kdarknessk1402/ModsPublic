@@ -1,18 +1,28 @@
 {
  "name": "Vạn Kiếp Mods",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "mods": [
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.43.4",
+   "version": "4.44.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "sha256": "010ee13ab0635b7476083a87f42a5e0de4472dedb1b38151930a90c6c5c6c04a",
-   "size": 1573487,
+   "sha256": "3426b17c217dddd9a5a08cdab1acc1f43c8e4979551e07bd77d6d2e81c05e413",
+   "size": 1582772,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.44.0",
+     "d": "2026-12-24",
+     "notes": [
+      "Thiên phú & khởi đầu → Linh căn & thể chất → Xuất thân kiếp này: quên chọn xuất thân lúc luân hồi thì chọn lại ở đây, áp dụng ngay cho kiếp đang chơi.",
+      "Mặc định nhận phần khởi đầu của xuất thân mới bằng đúng bộ hiệu ứng của game (đồ, công pháp lĩnh ngộ, linh thạch, chỉ số, mối duyên…), và trừ phần chỉ số / linh thạch / cờ mà xuất thân cũ đã cho. Hai ô này bỏ tick được.",
+      "Gia đình và quê giữ nguyên (game chỉ tạo lúc sinh); đồ đã nhận của xuất thân cũ vẫn ở trong túi. Tuổi đổi đúng phần chênh của xuất thân (Lính quan ải +6). Xuất thân đệ tử thì vào tông môn ở nơi đang đứng nếu nơi đó có tông môn.",
+      "Như khi chọn ở màn mở đầu: kiếp đã chọn xuất thân mất thưởng Thuận theo trời (Ngẫu nhiên ×1,2) lúc luân hồi; Đa Năng hỏi lại và ghi rõ trước khi đổi."
+     ]
+    },
     {
      "v": "4.43.4",
      "d": "2026-12-23",

@@ -5,11 +5,11 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.45.3",
+   "version": "4.45.4",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.45.3.zip",
-   "sha256": "1b761bc17c2133907ddc7a3f214d280313e665e7f09a9ad1bc2d7cc6c55a1680",
-   "size": 1601167,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.45.4.zip",
+   "sha256": "f6e6120540f15ec523a0ef1b909316af31d5b9c1f6ab8c67ab0069fca3a2fed9",
+   "size": 1610644,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
@@ -566,15 +566,23 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.91.3",
+   "version": "8.91.4",
    "file": "mods/vk_tro_ly.zip",
-   "mirror": "ban-cu/vk-tro-ly-8.91.3.zip",
-   "sha256": "ff960bdc1e593e8891e5cd91f400453ba0224c90334361cba910b01162834b9a",
-   "size": 1931910,
+   "mirror": "ban-cu/vk-tro-ly-8.91.4.zip",
+   "sha256": "cbcf47d01a46022617962cde1c3afbd3e5fdb83f5a1992d34fecd3829c352a2e",
+   "size": 1937131,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.91.4",
+     "d": "",
+     "notes": [
+      "Thẻ Ma niệm (tab Kinh mạch, tà tu): ma niệm hiện tại, trần khống ma (30 + 10 × cảnh giới + đạo tâm, phần kinh mạch góp), mốc ma hóa 80% trần, đang vượt trần hay chưa; chiêu nạp / đốt đang có và mỗi lượt nạp / đốt bao nhiêu; món có bị động đạo tâm để nâng tr…",
+      "Ô Ma niệm thêm \"Giữ ma niệm 80–100% trần (tà tu)\" (Kinh mạch, Lộ trình, Tối ưu nhiều bộ): tối ưu cân chiêu nạp / đốt theo ma niệm hiện tại (thấp → nạp nhiều hơn, vượt trần → đốt nhiều hơn) và nâng trần bằng đạo tâm để khỏi phản phệ."
+     ]
+    },
     {
      "v": "8.91.3",
      "d": "",
@@ -596,18 +604,6 @@
      "notes": [
       "Game 0.3.5 — món có hạng (Hạ / Trung / Thượng): game cất các món này bằng mã riêng trong túi (pháp khí còn có mã riêng cho mỗi lần gieo chỉ số), nên Trợ Lý tưởng chưa có và báo còn thiếu dù đã thêm qua Đa Năng, mua hay nhặt được. Nay mọi hạng đều tính là mó…",
       "Áp dụng kinh mạch đặt đúng món theo hạng đang có trong túi (ưu tiên hạng cao)."
-     ]
-    },
-    {
-     "v": "8.91.0",
-     "d": "",
-     "notes": [
-      "Phong cách Kiếm tu chấm lại: trước đây điểm cộng thẳng uy chiêu đơn (lên hàng chục nghìn) nên lấn hết điểm thắng trận, bộ Kiếm tu tự lập yếu hơn bộ Sát thương. Giờ điểm trận là chính, mỗi món kiếm cộng nhẹ, tính tới 5 món (đủ kiếm khí).",
-      "Phong cách mới Đao tu: cùng cách chấm, cộng nhẹ cho món đao tới 5 món. Có ở Lộ trình, tab Kinh mạch, Xếp thử, Tối ưu 3 bộ.",
-      "Lộ trình · Bản mệnh sẽ tế: gõ tên pháp khí định tế. Món đó không bị xếp lên lưới; ở mỗi cảnh giới được tính như bản mệnh lớn dần trong trận mẫu (phẩm tế luyện tới mức tối đa cảnh giới cho phép, mỗi cảnh giới lên 1 tầng, văn giữ như đang có). Bảng lộ trình g…",
-      "Đồ riêng của thế lực: đồ trấn phái / gia truyền (Kinh Lôi Kiếm, Long Bối Trọng Kiếm, Liệt Ẩn Nhận, Hạ Hầu Lạc Nhận Đao…) không còn ghi \"mua ở tiệm\" và không lọt ô \"Chỉ dùng món dễ kiếm\". Lộ trình có ô Đồ riêng của thế lực: mặc định chỉ dùng đồ của thế lực đ…",
-      "Lộ trình · mức Rất kỹ (ô tốc độ): ngoài lượt thường, lấy bộ tối ưu theo 3 phong cách khác (ví dụ Đao tu thử từ Sát thương, Kiếm tu, Chống chịu) làm điểm xuất phát, tối ưu tiếp theo phong cách đang chọn, rồi đánh thử thật (AI của game, nhiều lần may rủi) để…",
-      "Bản mệnh · Đánh thử các bộ văn: nút mới ở Gợi ý văn — đánh thử mọi bộ văn hợp lệ (có cả Kim Chung, Hộ Thể, Tụ Linh) với bộ kinh mạch đang chọn, 1 chọi 1 ngang cấp Sơ kỳ với quái thường và tinh anh, xếp theo tỉ lệ thắng, đánh dấu bộ đang khắc và bộ công thức…"
      ]
     }
    ]

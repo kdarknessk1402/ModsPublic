@@ -1,6 +1,6 @@
 # Vạn Kiếp Mods
 
-Mod cho game Vạn Kiếp Tu Tiên, cài và cập nhật qua **Vạn Kiếp Hub** 1.1.2.
+Mod cho game Vạn Kiếp Tu Tiên, cài và cập nhật qua **Vạn Kiếp Hub** 1.1.3.
 
 ## Cài đặt
 

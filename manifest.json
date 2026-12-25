@@ -5,15 +5,23 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.45.0",
+   "version": "4.45.1",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.45.0.zip",
-   "sha256": "442c2a03e3f8bcdfa9e2e978176f146ca4ec9d9677a0843f1d0f6b0f466bb2b4",
-   "size": 1593540,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.45.1.zip",
+   "sha256": "c3c83cc37fd7044e733934247c0fd1d56b60235453b6716368679db53a0d6be6",
+   "size": 1595160,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.45.1",
+     "d": "2026-12-25",
+     "notes": [
+      "Tạo mới → Đan dược → Phụ trợ đột phá: thêm ô Tăng phẩm đạo cơ (+1 / +2 / +3 bậc) như Thiên Lôi Đan, Tử Phủ Linh Quả, Thiên Nguyên Quả: uống khi đột phá hoặc trùng kết đạo cơ thì phẩm chất được cộng thêm bậc đó.",
+      "Đan chỉ tăng phẩm mà không cộng tỉ lệ (kiểu Tử Phủ Linh Quả) nay lưu được."
+     ]
+    },
     {
      "v": "4.45.0",
      "d": "2026-12-24",

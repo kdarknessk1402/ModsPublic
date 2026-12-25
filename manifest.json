@@ -594,15 +594,24 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "2.7.6",
+   "version": "2.8.0",
    "file": "mods/vk_luyen_hu.zip",
-   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v2.7.6.zip",
-   "sha256": "cca73fa0002808c4e28319d552a8c64461cf6da2455e85eff782b649805a68c2",
-   "size": 7171670,
+   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v2.8.0.zip",
+   "sha256": "60617f494173cd9ef90c72db54b140aa1051bb7a35c5f4e941c5fde7154ea14e",
+   "size": 7216323,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "2.8.0",
+     "d": "2026-12-25",
+     "notes": [
+      "Cường hóa hướng A: tự chọn chỉ số rồi mới chọn nguyên liệu. Thêm pháp lực, linh lực, căn cốt, thân pháp, thần thức, ngộ tính, đạo tâm, khí vận, đột phá, liễm tức, tỉ lệ khống chế, tỉ lệ gán hiệu ứng, mức hiệu ứng, xuyên hộ thể, giảm phí linh lực, uy chiêu theo vũ khí. Cấp đã rèn giữ nguyên.",
+      "Tab Tinh Luyện trong Lò Rèn: gắn tối đa 3 dòng hiệu ứng riêng cho pháp khí / công pháp (mở ở cường hóa +5 / +8 / +10), mỗi dòng 5 bậc, tự chọn tác dụng, lúc kích hoạt và điều kiện. Ví dụ: mỗi lần ra chiêu uy +10%, tối đa 50%.",
+      "Tinh luyện tốn nguyên liệu phẩm ngang món và linh thạch nhiều hơn cường hóa. Không áp tỉ thí, không áp pháp bảo bản mệnh."
+     ]
+    },
     {
      "v": "2.7.6",
      "d": "2026-12-21",

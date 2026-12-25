@@ -5,15 +5,30 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.45.1",
+   "version": "4.45.3",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.45.1.zip",
-   "sha256": "c3c83cc37fd7044e733934247c0fd1d56b60235453b6716368679db53a0d6be6",
-   "size": 1595160,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.45.3.zip",
+   "sha256": "1b761bc17c2133907ddc7a3f214d280313e665e7f09a9ad1bc2d7cc6c55a1680",
+   "size": 1601167,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.45.3",
+     "d": "2026-12-25",
+     "notes": [
+      "Khôi phục toàn bộ cân bằng game nay tắt luôn Nguồn rơi tự tạo (Tạo đồ & linh căn mới → Nguồn rơi) nếu đang bật; trước đây nút chỉ trả số cân bằng nên đồ vẫn rơi thêm sau mỗi trận thắng. Luật rơi được giữ, bật lại được.",
+      "Trên các nút cân bằng có dòng báo Nguồn rơi tự tạo đang BẬT (N luật) kèm nút Tắt, chỉ hiện khi đang bật."
+     ]
+    },
+    {
+     "v": "4.45.2",
+     "d": "2026-12-25",
+     "notes": [
+      "Thêm vật phẩm: hai nút Cả danh sách Thượng · +15% / Hạ · −4% đổi hạng mọi món có chia hạng trong danh sách và tự tick Pháp khí luôn ra chỉ số cao nhất của hạng; Hạng khi thêm đổi theo và được nhớ sau khi tải lại trang."
+     ]
+    },
     {
      "v": "4.45.1",
      "d": "2026-12-25",

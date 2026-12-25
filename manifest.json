@@ -1381,30 +1381,30 @@
   {
    "id": "vk_tu_hanh",
    "name": "Vạn Kiếp Tự Hành",
-   "version": "1.3.1",
+   "version": "1.3.2",
    "file": "mods/vk_tu_hanh.zip",
-   "mirror": "ban-cu/Van-Kiep-Tu-Hanh-v1.3.1.zip",
-   "sha256": "788bd684ca1bbb86c844edd58d2f82c8af45f6e76a7498dd1477911977c87304",
-   "size": 127915,
+   "mirror": "ban-cu/Van-Kiep-Tu-Hanh-v1.3.2.zip",
+   "sha256": "81aba055a5ca0c3fd846c4ef2f88d4dc1d3fde70f43b77b34c851eac0cdb755e",
+   "size": 130124,
    "rules": true,
    "desc": "Tự làm các việc lặp lại của một vòng tu luyện.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.3.2",
+     "d": "",
+     "notes": [
+      "Tứ nghệ: mua đồ chừa lại cả tiền luyện (mức giữ lại + linh thạch mỗi mẻ × số mẻ), không còn cảnh mua / hái đủ đồ rồi hết tiền nhóm lò.",
+      "Kiểm linh thạch trước khi đi: không đủ cho 1 mẻ thì báo ngay; chỉ đủ một phần thì ghi đủ mấy mẻ. Nhật ký mua đồ ghi rõ đang có bao nhiêu, cần giữ bao nhiêu.",
+      "Bảng Tứ nghệ: dòng Linh thạch luyện ghi số mỗi mẻ và đủ mấy mẻ."
+     ]
+    },
     {
      "v": "1.3.1",
      "d": "",
      "notes": [
       "Tứ nghệ: sửa lỗi bấm Săn + luyện / Luyện ngay mà lò báo \"Chưa đặt đủ phụ liệu\" dù túi đủ (vd Sinh Cơ Đan cần linh dược hệ Mộc phẩm 2+). Phụ liệu nay chọn từ đúng danh sách món lò của game cho đặt vào từng ô, rẻ nhất trước.",
       "Lò vẫn chặn thì nhật ký ghi rõ ô nào, món gì; bảng Tứ nghệ hiện cảnh báo lò ngay cả khi đủ nguyên liệu."
-     ]
-    },
-    {
-     "v": "1.3.0",
-     "d": "",
-     "notes": [
-      "Tứ nghệ (mới): chọn món đã thuộc bí phương (luyện đan, chế phù, trận pháp, luyện khí) và số lượng; mod tính nguyên liệu còn thiếu theo đúng lò game, chỉ nơi lấy, tự mua ở tiệm / chợ, hái thuốc, săn yêu thú rơi món cần, rồi về động phủ luyện.",
-      "Tùy chọn Săn tiếp tới khi đủ số lượng: lặp vòng săn → luyện tới khi đủ (tối đa số vòng đặt).",
-      "Bảng 🧭 làm lại thành 3 tab: Lộ trình (Tự Hành cũ, giữ nguyên chức năng), Tứ nghệ, Chạy ngầm. Phần An toàn khi tự chạy dùng chung cho Lộ trình và Tứ nghệ."
      ]
     },
     {

@@ -566,15 +566,23 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.91.1",
+   "version": "8.91.2",
    "file": "mods/vk_tro_ly.zip",
-   "mirror": "ban-cu/vk-tro-ly-8.91.1.zip",
-   "sha256": "d27af94ecbb13312234bf493d4d4b1322629a369d70edc64bb992c9be908ed30",
-   "size": 1915814,
+   "mirror": "ban-cu/vk-tro-ly-8.91.2.zip",
+   "sha256": "ddfbf9199c4e1502c3a1b8141f90ea35bb5e5446d33aa46ff12ded15bd1ff626",
+   "size": 1918509,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.91.2",
+     "d": "",
+     "notes": [
+      "Đường tu \"Tà tu\" khi đang là chính đạo = nhập ma. Game 0.3.5 cấm người chính đạo dùng chiêu tà đốt / nạp ma niệm hay ma hóa, và chỉ đổi đạo cơ sang tà khi mảnh tà chiếm từ 1/3 số ô thông, giữ đủ năm bế quan (Hóa Thần 60 năm; tụt dưới 1/3 là tính lại). Trước…",
+      "Dòng ma khí dưới lưới ghi rõ đã đủ mốc chưa, cần bế quan bao nhiêu năm ở cảnh giới đó. \"Tự động\" giữ như cũ (dùng tà công tự do, không ép nhập ma)."
+     ]
+    },
     {
      "v": "8.91.1",
      "d": "",
@@ -601,16 +609,6 @@
      "notes": [
       "Thẻ mới Nợ máu (Tông môn & người → Người quen → Nợ máu): người thân, đệ tử, đạo lữ, sư phụ, bằng hữu bị NPC khác giết; mỗi dòng ghi năm mất, hung thủ, cảnh giới so với bạn, còn sống hay đã chết, đang ở đâu, kèm nút Chỉ đường. Chỉ đọc save.",
       "Hạn chế ghi ngay trong thẻ: chỉ có tên khi hung thủ là một NPC cụ thể; vị trí chỉ đúng lúc xem; có thể lộ người bạn chưa gặp; hồ sơ người chết cũ bị game xóa dần; không tự biến hung thủ thành Kẻ thù trong Nhân mạch."
-     ]
-    },
-    {
-     "v": "8.90.0",
-     "d": "",
-     "notes": [
-      "Theo game 0.3.5 (luyện chế viết lại): Thi nghề đọc hàm thi mới của game: đỗ khi bài thi ra hạng Trung trở lên, bậc Tông / Thánh phải đỗ liền mấy mẻ, thi rớt chờ 3 năm ở mọi nơi, có dòng điều kiện tự đỗ. Bảng tỉ lệ đỗ theo từng loại lửa.",
-      "Đan phương / tra cứu luyện chế: tỉ lệ mẻ hỏng và phân bổ hạng Hạ / Trung / Thượng lấy từ hàm xem trước của game 0.3.5; số viên mỗi mẻ theo sản lượng cố định mới (đan 2, phù 3, trận bàn 1, pháp khí 1) nên lãi / lỗ tính lại đúng.",
-      "Lộ trình nghề: kinh nghiệm lên bậc theo bảng mới (Sư 28, Đại sư 84).",
-      "Hết báo \"chưa nhận ra hàm\" cho thi nghề / điểm luyện chế / bậc nghề trên game 0.3.5. Game bản cũ vẫn chạy như trước."
      ]
     }
    ]

@@ -551,15 +551,23 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.91.0",
+   "version": "8.91.1",
    "file": "mods/vk_tro_ly.zip",
-   "mirror": "ban-cu/vk-tro-ly-8.91.0.zip",
-   "sha256": "2d1ca2c1d08bb9eb3b5899e594140bce6e0896d0e7328d1d2e491a84b01d1395",
-   "size": 1912179,
+   "mirror": "ban-cu/vk-tro-ly-8.91.1.zip",
+   "sha256": "d27af94ecbb13312234bf493d4d4b1322629a369d70edc64bb992c9be908ed30",
+   "size": 1915814,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.91.1",
+     "d": "",
+     "notes": [
+      "Game 0.3.5 — món có hạng (Hạ / Trung / Thượng): game cất các món này bằng mã riêng trong túi (pháp khí còn có mã riêng cho mỗi lần gieo chỉ số), nên Trợ Lý tưởng chưa có và báo còn thiếu dù đã thêm qua Đa Năng, mua hay nhặt được. Nay mọi hạng đều tính là mó…",
+      "Áp dụng kinh mạch đặt đúng món theo hạng đang có trong túi (ưu tiên hạng cao)."
+     ]
+    },
     {
      "v": "8.91.0",
      "d": "",
@@ -588,13 +596,6 @@
       "Đan phương / tra cứu luyện chế: tỉ lệ mẻ hỏng và phân bổ hạng Hạ / Trung / Thượng lấy từ hàm xem trước của game 0.3.5; số viên mỗi mẻ theo sản lượng cố định mới (đan 2, phù 3, trận bàn 1, pháp khí 1) nên lãi / lỗ tính lại đúng.",
       "Lộ trình nghề: kinh nghiệm lên bậc theo bảng mới (Sư 28, Đại sư 84).",
       "Hết báo \"chưa nhận ra hàm\" cho thi nghề / điểm luyện chế / bậc nghề trên game 0.3.5. Game bản cũ vẫn chạy như trước."
-     ]
-    },
-    {
-     "v": "8.89.6",
-     "d": "",
-     "notes": [
-      "Theo game 0.3.4b (tối 23/12): game cho dùng vật phẩm ngồi thiền lúc bế quan (Hóa Long Lý, Trăm Năm Trần Nhưỡng, Vân Vụ Cổ Trà, Nguyệt Ảnh Ngư, Tàn quyển cổ thư). Kế hoạch thọ nguyên (tab Đột phá) và Tổng quan tính luôn các món này trong túi: cần bao nhiêu n…"
      ]
     }
    ]

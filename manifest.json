@@ -1381,15 +1381,23 @@
   {
    "id": "vk_tu_hanh",
    "name": "Vạn Kiếp Tự Hành",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "file": "mods/vk_tu_hanh.zip",
-   "mirror": "ban-cu/Van-Kiep-Tu-Hanh-v1.3.0.zip",
-   "sha256": "952105b8b44d6646567ea572da56230692755738acacd4ff883b8fde641d8095",
-   "size": 125427,
+   "mirror": "ban-cu/Van-Kiep-Tu-Hanh-v1.3.1.zip",
+   "sha256": "788bd684ca1bbb86c844edd58d2f82c8af45f6e76a7498dd1477911977c87304",
+   "size": 127915,
    "rules": true,
    "desc": "Tự làm các việc lặp lại của một vòng tu luyện.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.3.1",
+     "d": "",
+     "notes": [
+      "Tứ nghệ: sửa lỗi bấm Săn + luyện / Luyện ngay mà lò báo \"Chưa đặt đủ phụ liệu\" dù túi đủ (vd Sinh Cơ Đan cần linh dược hệ Mộc phẩm 2+). Phụ liệu nay chọn từ đúng danh sách món lò của game cho đặt vào từng ô, rẻ nhất trước.",
+      "Lò vẫn chặn thì nhật ký ghi rõ ô nào, món gì; bảng Tứ nghệ hiện cảnh báo lò ngay cả khi đủ nguyên liệu."
+     ]
+    },
     {
      "v": "1.3.0",
      "d": "",
@@ -1397,13 +1405,6 @@
       "Tứ nghệ (mới): chọn món đã thuộc bí phương (luyện đan, chế phù, trận pháp, luyện khí) và số lượng; mod tính nguyên liệu còn thiếu theo đúng lò game, chỉ nơi lấy, tự mua ở tiệm / chợ, hái thuốc, săn yêu thú rơi món cần, rồi về động phủ luyện.",
       "Tùy chọn Săn tiếp tới khi đủ số lượng: lặp vòng săn → luyện tới khi đủ (tối đa số vòng đặt).",
       "Bảng 🧭 làm lại thành 3 tab: Lộ trình (Tự Hành cũ, giữ nguyên chức năng), Tứ nghệ, Chạy ngầm. Phần An toàn khi tự chạy dùng chung cho Lộ trình và Tứ nghệ."
-     ]
-    },
-    {
-     "v": "1.2.2",
-     "d": "",
-     "notes": [
-      "Ô chọn trên điện thoại / máy tính bảng: chạm vào ô chọn giờ mở danh sách to ngay trong trang, chạm một dòng là chọn và đóng luôn, không còn thanh Trước / Tiếp / Hoàn tất của trình duyệt. Dòng đang chọn có dấu ✓; chạm ra ngoài để thôi. Máy tính dùng chuột vẫ…"
      ]
     },
     {

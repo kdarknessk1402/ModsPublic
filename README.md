@@ -34,7 +34,7 @@ Có bản mới thì Hub báo khi vào game; mở bảng Hub để xem nội dun
 | Tự Trồng Trọt — Trận Bàn Dục Linh | 0.4.1 | RienTheCat | có |
 | Vạn Kiếp Tỉ Lệ Đột Phá | 1.2.1 | Kdarknessk | không |
 | Vạn Kiếp Mượt | 1.0.2 | Kdarknessk | không |
-| Vạn Kiếp Tự Hành | 1.3.0 | Kdarknessk | có |
+| Vạn Kiếp Tự Hành | 1.3.1 | Kdarknessk | có |
 | Vạn Kiếp Thể Chất Đường Tu | 1.0.1 | Kdarknessk | có |
 | Vạn Kiếp Thể Chất Đường Tu · Mở Rộng | 1.1.1 | Kdarknessk | có |
 | Vạn Kiếp Balance 0.3.3 | 1.0.0 | Kdarknessk | có |

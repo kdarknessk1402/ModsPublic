@@ -566,15 +566,22 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.91.2",
+   "version": "8.91.3",
    "file": "mods/vk_tro_ly.zip",
-   "mirror": "ban-cu/vk-tro-ly-8.91.2.zip",
-   "sha256": "ddfbf9199c4e1502c3a1b8141f90ea35bb5e5446d33aa46ff12ded15bd1ff626",
-   "size": 1918509,
+   "mirror": "ban-cu/vk-tro-ly-8.91.3.zip",
+   "sha256": "ff960bdc1e593e8891e5cd91f400453ba0224c90334361cba910b01162834b9a",
+   "size": 1931910,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.91.3",
+     "d": "",
+     "notes": [
+      "Bản public có thêm mục Tra cứu → Sự kiện · quái (trước chỉ bản private): tra mọi sự kiện (điều kiện, lựa chọn, phép thử, thưởng) và mọi quái (chỉ số, chiêu, rơi đồ, nơi gặp), gõ tên để lọc."
+     ]
+    },
     {
      "v": "8.91.2",
      "d": "",
@@ -601,14 +608,6 @@
       "Đồ riêng của thế lực: đồ trấn phái / gia truyền (Kinh Lôi Kiếm, Long Bối Trọng Kiếm, Liệt Ẩn Nhận, Hạ Hầu Lạc Nhận Đao…) không còn ghi \"mua ở tiệm\" và không lọt ô \"Chỉ dùng món dễ kiếm\". Lộ trình có ô Đồ riêng của thế lực: mặc định chỉ dùng đồ của thế lực đ…",
       "Lộ trình · mức Rất kỹ (ô tốc độ): ngoài lượt thường, lấy bộ tối ưu theo 3 phong cách khác (ví dụ Đao tu thử từ Sát thương, Kiếm tu, Chống chịu) làm điểm xuất phát, tối ưu tiếp theo phong cách đang chọn, rồi đánh thử thật (AI của game, nhiều lần may rủi) để…",
       "Bản mệnh · Đánh thử các bộ văn: nút mới ở Gợi ý văn — đánh thử mọi bộ văn hợp lệ (có cả Kim Chung, Hộ Thể, Tụ Linh) với bộ kinh mạch đang chọn, 1 chọi 1 ngang cấp Sơ kỳ với quái thường và tinh anh, xếp theo tỉ lệ thắng, đánh dấu bộ đang khắc và bộ công thức…"
-     ]
-    },
-    {
-     "v": "8.90.1",
-     "d": "",
-     "notes": [
-      "Thẻ mới Nợ máu (Tông môn & người → Người quen → Nợ máu): người thân, đệ tử, đạo lữ, sư phụ, bằng hữu bị NPC khác giết; mỗi dòng ghi năm mất, hung thủ, cảnh giới so với bạn, còn sống hay đã chết, đang ở đâu, kèm nút Chỉ đường. Chỉ đọc save.",
-      "Hạn chế ghi ngay trong thẻ: chỉ có tên khi hung thủ là một NPC cụ thể; vị trí chỉ đúng lúc xem; có thể lộ người bạn chưa gặp; hồ sơ người chết cũ bị game xóa dần; không tự biến hung thủ thành Kẻ thù trong Nhân mạch."
      ]
     }
    ]

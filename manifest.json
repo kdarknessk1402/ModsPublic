@@ -1517,6 +1517,52 @@
      ]
     }
    ]
+  },
+  {
+   "id": "vk_ngu_linh",
+   "name": "Vạn Kiếp Ngự Linh",
+   "version": "1.1.0",
+   "file": "mods/vk_ngu_linh.zip",
+   "mirror": "ban-cu/Van-Kiep-Ngu-Linh-v1.1.0.zip",
+   "sha256": "94e5d080a7bbeabee585c777eae89f6f1a6ab0b72fb7aa97699114e139f81260",
+   "size": 29854,
+   "rules": true,
+   "desc": "Tăng tỉ lệ ra dòng tốt và huyết mạch (tư chất) cao cho thú ngự linh: bắt, nở trứng, nghi thức, tiến hóa. Chỉ đổi số của hệ ngự linh sẵn có, không thêm nội dung. Thú của NPC, PvP, Tỉ thí giữ nguyên luật game.",
+   "author": "Tác giả: Kdarknessk",
+   "changes": [
+    {
+     "v": "1.1.0",
+     "d": "",
+     "notes": [
+      "Thêm 2 tùy chọn Trong trận (mặc định tắt): linh thú xả hết chiêu đã hồi mỗi lượt; nhiều con hộ chủ thay phiên đỡ đòn. Chỉ áp thú của ngươi, không áp Tỉ thí / PvP.",
+      "Kiểm trên game 0.3.5e."
+     ]
+    },
+    {
+     "v": "1.0.4",
+     "d": "",
+     "notes": [
+      "Theo game 0.3.5 (bản cập nhật tối 24/12): game sửa 3 hàm mod thay (gieo dòng, dựng thú hoang, tiến hóa) để thêm dòng bẩm sinh theo khuôn thú, nên bản trước bị game bỏ phần tiến hóa, thú hoang và ưu tiên dòng. Bản này nhận mã mới; dòng bẩm sinh của game vẫn…",
+      "Cần game 0.3.5 bản tối 24/12 trở lên."
+     ]
+    },
+    {
+     "v": "1.0.2",
+     "d": "",
+     "notes": [
+      "Theo game 0.3.4b (23/12): game sửa 3 hàm mod thay (tiến hóa, hoàn tất nghi thức, dòng hiếm từ trứng quý) nên bản 1.0.1 bị game bỏ phần thay 3 hàm này. Bản này cập nhật mã kiểm, tỉ lệ của mod áp lại cho tiến hóa, nghi thức và dòng hiếm.",
+      "Theo luật mới của game: con đã đạt huyết mạch cao nhất thì không bị ép ra dòng Huyết mạch (game coi là dòng vô dụng và tự đổi sang dòng hiếm khác).",
+      "Cần game 0.3.4b trở lên."
+     ]
+    },
+    {
+     "v": "1.0.1",
+     "d": "",
+     "notes": [
+      "Theo bản game 16/12: cập nhật mã kiểm hàm hoàn tất nghi thức (thêm nghi thức Phục chế)."
+     ]
+    }
+   ]
   }
  ],
  "hub": {

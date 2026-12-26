@@ -1407,28 +1407,28 @@
   {
    "id": "vk_tu_hanh",
    "name": "Vạn Kiếp Tự Hành",
-   "version": "1.4.1",
+   "version": "1.5.0",
    "file": "mods/vk_tu_hanh.zip",
-   "mirror": "ban-cu/Van-Kiep-Tu-Hanh-v1.4.1.zip",
-   "sha256": "b590f5b408b65a9bafb450bbdfad0b1d6d3e9336fade39fab32f57d421e36588",
-   "size": 133524,
+   "mirror": "ban-cu/Van-Kiep-Tu-Hanh-v1.5.0.zip",
+   "sha256": "42f6a43a26fd6cb112e9fa3b21f781e3aaaf3520ef20551012ad82f14fa50962",
+   "size": 136942,
    "rules": true,
    "desc": "Tự làm các việc lặp lại của một vòng tu luyện.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
     {
+     "v": "1.5.0",
+     "d": "",
+     "notes": [
+      "Săn yêu chọn được cảnh giới yêu thú muốn săn (ô \"🐺 Săn yêu cảnh giới\" ở tab Lộ trình và Tứ nghệ, dùng chung): theo linh áp nơi săn như game (mặc định), hoặc chọn hẳn một cảnh giới từ Phàm Nhân tới Độ Kiếp. Có Vạn Kiếp Luyện Hư thì săn được yêu thú Luyện Hư,…",
+      "Chỉ đổi con yêu khi Tự Hành tự săn; tự bấm Săn yêu trong game vẫn như cũ. Yêu thú mạnh hơn vẫn qua kiểm an toàn (an toàn / tới ngang sức), khó quá thì bỏ nơi đó."
+     ]
+    },
+    {
      "v": "1.4.1",
      "d": "",
      "notes": [
       "Sửa bảng 🧭 trên điện thoại: mở bảng thì bảng nổi trên nút 助 (Trợ lý) và 改 (Đa Năng), không còn bị che ô Lửa, số nguyên liệu; bảng không cao quá màn hình nên luôn thấy hàng tab trên cùng, phần dư thì cuộn."
-     ]
-    },
-    {
-     "v": "1.4.0",
-     "d": "",
-     "notes": [
-      "Có Vạn Kiếp Luyện Hư 3.0 (không gian tùy thân): Tứ nghệ tính đồ cất trong kho không gian là đang có (không đi gom món đã có trong kho), tới lúc luyện tự lấy ra túi đủ số mẻ.",
-      "Linh điền không gian tùy thân: cùng tùy chọn \"Linh điền mọi động phủ\", mỗi nhịp thời gian ô nào chín thì tự thu và gieo lại cùng loại."
      ]
     },
     {

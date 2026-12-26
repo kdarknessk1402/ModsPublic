@@ -611,15 +611,23 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "3.1.3",
+   "version": "3.1.4",
    "file": "mods/vk_luyen_hu.zip",
-   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.1.3.zip",
-   "sha256": "7989de2c6e6a763e2dbd24d9a2ef287c358949b32dfa5988a737c20303d48d7a",
-   "size": 9265529,
+   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.1.4.zip",
+   "sha256": "e7c99c8c18c770d6ed7071029cd9942bc8c845fa73c865a3cf42bff069cf0d6c",
+   "size": 9267449,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "3.1.4",
+     "d": "2026-12-26",
+     "notes": [
+      "Uy áp cảnh giới sau Hóa Thần: game chỉ có bảng uy áp tới Hóa Thần (Hóa Thần → Luyện Hư và Luyện Hư → Độ Kiếp không có uy áp). Nay nối tiếp: mỗi tiểu cảnh Luyện Hư ×1,5, Hợp Thể ×1,6, Đại Thừa ×1,7, Độ Kiếp ×1,8; lên cảnh giới kế ×2,4 / 2,6 / 2,8 / 3,0.",
+      "Uy áp tính hai chiều theo luật game, Phá áp vẫn tính. Ví dụ Luyện Hư Sơ kỳ đánh Hóa Thần Đại viên mãn: ×1,55; Hợp Thể Sơ kỳ đánh Luyện Hư Sơ kỳ: ×2,96."
+     ]
+    },
     {
      "v": "3.1.3",
      "d": "2026-12-26",

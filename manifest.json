@@ -15,6 +15,35 @@
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
     {
+     "v": "4.48.0",
+     "d": "2026-12-26",
+     "notes": [
+      "Trùng kết & đột phá → Trùng kết đạo cơ → Nâng phẩm đạo cơ: mỗi cảnh giới đã qua (Trúc Cơ → Hóa Thần, và Luyện Hư trở lên khi có Vạn Kiếp Luyện Hư) chọn phẩm muốn lên rồi bấm Nâng, hoặc nâng hết lên Hoàn Mỹ một lần.",
+      "Nâng bằng hàm đổi phẩm của game như ôn dưỡng (kim đan, dị anh, ô kinh mạch thông thêm theo phẩm mới). Chỉ nâng, không hạ; có Hoàn tác."
+     ]
+    },
+    {
+     "v": "4.47.0",
+     "d": "2026-12-26",
+     "notes": [
+      "Tổng quan → Luyện Hư · Đạo Cơ (cần Vạn Kiếp Luyện Hư 3.0): chỉnh điểm pháp tắc, mở không gian, tạo hóa thân."
+     ]
+    },
+    {
+     "v": "4.46.0",
+     "d": "2026-12-26",
+     "notes": [
+      "Tạo đồ & linh căn mới → Chiêu thức: tạo chiêu mới và sửa chiêu có sẵn."
+     ]
+    },
+    {
+     "v": "4.45.6",
+     "d": "2026-12-26",
+     "notes": [
+      "Vượt trần chỉ số áp cho mọi chỗ tạo mới (4.45.7: cả phần khôi lỗi)."
+     ]
+    },
+    {
      "v": "4.45.3",
      "d": "2026-12-25",
      "notes": [

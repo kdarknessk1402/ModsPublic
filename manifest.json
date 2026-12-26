@@ -611,15 +611,23 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "3.1.5",
+   "version": "3.2.0",
    "file": "mods/vk_luyen_hu.zip",
-   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.1.5.zip",
-   "sha256": "0a977255dc63fd9f3d8711ac05aba9a320cb15436f9a650f83ab1961130b8e1e",
-   "size": 9269660,
+   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.2.0.zip",
+   "sha256": "a3fe2e3d745e890fbbd022581e73bf6fac89ef2e4bed1bbc06f6d8aa2602ae38",
+   "size": 9278254,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "3.2.0",
+     "d": "2026-12-26",
+     "notes": [
+      "Đủ loại đan cho Luyện Hư → Độ Kiếp như dưới Hóa Thần (45 viên): tĩnh tâm (tâm ma, thần thức), hồi 70% khí huyết trong trận, song bổ, bộc phát, thọ nguyên, tu vi + khử hỏa độc, căn cốt / thân pháp, ngộ tính, dưỡng phẩm, kinh mạch (mở / đổi màu / chữa 2–3 ô), phẩm đột phá (Lôi Tâm Đan, Hỗn Nguyên Đạo Quả).",
+      "Chợ lớn bày 4 viên cảnh giới đang ở (đổi mỗi 2 năm) và viên phẩm đột phá cho bậc kế; tiệm nhỏ có năm 1 viên."
+     ]
+    },
     {
      "v": "3.1.5",
      "d": "2026-12-26",

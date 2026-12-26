@@ -611,15 +611,22 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "3.1.0",
+   "version": "3.1.1",
    "file": "mods/vk_luyen_hu.zip",
-   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.1.0.zip",
-   "sha256": "1dbd0c3a0677fb21e3e66854ce3f6e499d9297523d6ad095607471097ad90163",
-   "size": 9260146,
+   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.1.1.zip",
+   "sha256": "2d9e6ea41da95955e69a87b35260206fb4df13349410431ded2f554183254dd8",
+   "size": 9262499,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "3.1.1",
+     "d": "2026-12-26",
+     "notes": [
+      "Sửa lỗi bản 3.1.0 bị game bỏ cả mod (\"id mới phải dạng item.vk_luyen_hu_<tên>\"): món / bộ chuyển từ Balance nay mang mã vk_luyen_hu_vb_…; save có món mã cũ tự đổi sang mã mới, đồ vẫn giữ."
+     ]
+    },
     {
      "v": "3.1.0",
      "d": "2026-12-26",

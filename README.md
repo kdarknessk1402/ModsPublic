@@ -19,7 +19,7 @@ Có bản mới thì Hub báo khi vào game; mở bảng Hub để xem nội dun
 |---|---|---|---|
 | Vạn Kiếp Đa Năng (nút nổi) | 4.47.0 | Kdarknessk, Vĩnh Sinh Giả | có |
 | Trợ lý Vạn Kiếp | 8.92.0 | Kdarknessk | không |
-| Vạn Kiếp Luyện Hư | 3.1.2 | Kdarknessk | có |
+| Vạn Kiếp Luyện Hư | 3.1.3 | Kdarknessk | có |
 | Vạn Kiếp Đông Hoang | 2.2.3 | Kdarknessk | có |
 | Vạn Kiếp Luyện Ngục | 1.1.3 | Kdarknessk | có |
 | Make Phaptu Great Again | 1.0.0 | Kdarknessk | có |

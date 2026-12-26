@@ -5,11 +5,11 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.46.0",
+   "version": "4.47.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.46.0.zip",
-   "sha256": "1e331d33a5c3506178130294d4b1b75e4a256f22ba9f712bfa21c2657f1167ac",
-   "size": 1641663,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.47.0.zip",
+   "sha256": "d36510071a7f4a9938138061ed356757fa9190835f9b35334dd0e812cae56908",
+   "size": 1647257,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
@@ -566,11 +566,11 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.91.4",
+   "version": "8.92.0",
    "file": "mods/vk_tro_ly.zip",
-   "mirror": "ban-cu/vk-tro-ly-8.91.4.zip",
-   "sha256": "cbcf47d01a46022617962cde1c3afbd3e5fdb83f5a1992d34fecd3829c352a2e",
-   "size": 1937131,
+   "mirror": "ban-cu/vk-tro-ly-8.92.0.zip",
+   "sha256": "3175ee3ef51d0e2a7939a677200c7541fbbb1d866ab8cf71012028854687aed1",
+   "size": 1942523,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
@@ -611,11 +611,11 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "2.8.0",
+   "version": "3.0.0",
    "file": "mods/vk_luyen_hu.zip",
-   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v2.8.0.zip",
-   "sha256": "60617f494173cd9ef90c72db54b140aa1051bb7a35c5f4e941c5fde7154ea14e",
-   "size": 7216323,
+   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.0.0.zip",
+   "sha256": "bbc513f4cf4384d775538ffd4fab9a7a787a2e649cac39edb709f6e28178adcb",
+   "size": 7276714,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
@@ -1390,15 +1390,23 @@
   {
    "id": "vk_tu_hanh",
    "name": "Vạn Kiếp Tự Hành",
-   "version": "1.3.2",
+   "version": "1.4.0",
    "file": "mods/vk_tu_hanh.zip",
-   "mirror": "ban-cu/Van-Kiep-Tu-Hanh-v1.3.2.zip",
-   "sha256": "81aba055a5ca0c3fd846c4ef2f88d4dc1d3fde70f43b77b34c851eac0cdb755e",
-   "size": 130124,
+   "mirror": "ban-cu/Van-Kiep-Tu-Hanh-v1.4.0.zip",
+   "sha256": "2b9ab5712bf3fe0ed0e37181d239522057a6a79a9a332108a1807d57b6fc3cad",
+   "size": 132729,
    "rules": true,
    "desc": "Tự làm các việc lặp lại của một vòng tu luyện.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.4.0",
+     "d": "",
+     "notes": [
+      "Có Vạn Kiếp Luyện Hư 3.0 (không gian tùy thân): Tứ nghệ tính đồ cất trong kho không gian là đang có (không đi gom món đã có trong kho), tới lúc luyện tự lấy ra túi đủ số mẻ.",
+      "Linh điền không gian tùy thân: cùng tùy chọn \"Linh điền mọi động phủ\", mỗi nhịp thời gian ô nào chín thì tự thu và gieo lại cùng loại."
+     ]
+    },
     {
      "v": "1.3.2",
      "d": "",
@@ -1406,14 +1414,6 @@
       "Tứ nghệ: mua đồ chừa lại cả tiền luyện (mức giữ lại + linh thạch mỗi mẻ × số mẻ), không còn cảnh mua / hái đủ đồ rồi hết tiền nhóm lò.",
       "Kiểm linh thạch trước khi đi: không đủ cho 1 mẻ thì báo ngay; chỉ đủ một phần thì ghi đủ mấy mẻ. Nhật ký mua đồ ghi rõ đang có bao nhiêu, cần giữ bao nhiêu.",
       "Bảng Tứ nghệ: dòng Linh thạch luyện ghi số mỗi mẻ và đủ mấy mẻ."
-     ]
-    },
-    {
-     "v": "1.3.1",
-     "d": "",
-     "notes": [
-      "Tứ nghệ: sửa lỗi bấm Săn + luyện / Luyện ngay mà lò báo \"Chưa đặt đủ phụ liệu\" dù túi đủ (vd Sinh Cơ Đan cần linh dược hệ Mộc phẩm 2+). Phụ liệu nay chọn từ đúng danh sách món lò của game cho đặt vào từng ô, rẻ nhất trước.",
-      "Lò vẫn chặn thì nhật ký ghi rõ ô nào, món gì; bảng Tứ nghệ hiện cảnh báo lò ngay cả khi đủ nguyên liệu."
      ]
     },
     {

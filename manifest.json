@@ -1407,30 +1407,28 @@
   {
    "id": "vk_tu_hanh",
    "name": "Vạn Kiếp Tự Hành",
-   "version": "1.4.0",
+   "version": "1.4.1",
    "file": "mods/vk_tu_hanh.zip",
-   "mirror": "ban-cu/Van-Kiep-Tu-Hanh-v1.4.0.zip",
-   "sha256": "2b9ab5712bf3fe0ed0e37181d239522057a6a79a9a332108a1807d57b6fc3cad",
-   "size": 132729,
+   "mirror": "ban-cu/Van-Kiep-Tu-Hanh-v1.4.1.zip",
+   "sha256": "b590f5b408b65a9bafb450bbdfad0b1d6d3e9336fade39fab32f57d421e36588",
+   "size": 133524,
    "rules": true,
    "desc": "Tự làm các việc lặp lại của một vòng tu luyện.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.4.1",
+     "d": "",
+     "notes": [
+      "Sửa bảng 🧭 trên điện thoại: mở bảng thì bảng nổi trên nút 助 (Trợ lý) và 改 (Đa Năng), không còn bị che ô Lửa, số nguyên liệu; bảng không cao quá màn hình nên luôn thấy hàng tab trên cùng, phần dư thì cuộn."
+     ]
+    },
     {
      "v": "1.4.0",
      "d": "",
      "notes": [
       "Có Vạn Kiếp Luyện Hư 3.0 (không gian tùy thân): Tứ nghệ tính đồ cất trong kho không gian là đang có (không đi gom món đã có trong kho), tới lúc luyện tự lấy ra túi đủ số mẻ.",
       "Linh điền không gian tùy thân: cùng tùy chọn \"Linh điền mọi động phủ\", mỗi nhịp thời gian ô nào chín thì tự thu và gieo lại cùng loại."
-     ]
-    },
-    {
-     "v": "1.3.2",
-     "d": "",
-     "notes": [
-      "Tứ nghệ: mua đồ chừa lại cả tiền luyện (mức giữ lại + linh thạch mỗi mẻ × số mẻ), không còn cảnh mua / hái đủ đồ rồi hết tiền nhóm lò.",
-      "Kiểm linh thạch trước khi đi: không đủ cho 1 mẻ thì báo ngay; chỉ đủ một phần thì ghi đủ mấy mẻ. Nhật ký mua đồ ghi rõ đang có bao nhiêu, cần giữ bao nhiêu.",
-      "Bảng Tứ nghệ: dòng Linh thạch luyện ghi số mỗi mẻ và đủ mấy mẻ."
      ]
     },
     {

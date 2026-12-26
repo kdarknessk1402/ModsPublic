@@ -611,15 +611,22 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "3.1.1",
+   "version": "3.1.2",
    "file": "mods/vk_luyen_hu.zip",
-   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.1.1.zip",
-   "sha256": "2d9e6ea41da95955e69a87b35260206fb4df13349410431ded2f554183254dd8",
-   "size": 9262499,
+   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.1.2.zip",
+   "sha256": "0f575a98c1be29c372b6433fde668353845e25361920db52be4192867d770cff",
+   "size": 9263258,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "3.1.2",
+     "d": "2026-12-26",
+     "notes": [
+      "Món / bộ chuyển từ Balance khai báo thẳng mã vk_luyen_hu_vb_… trong dữ liệu. Còn thấy lỗi \"id mới phải dạng item.vk_luyen_hu_<tên>\" là máy đang chạy 3.1.0: cập nhật lại rồi tải lại trang."
+     ]
+    },
     {
      "v": "3.1.1",
      "d": "2026-12-26",

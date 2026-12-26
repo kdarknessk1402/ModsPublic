@@ -611,15 +611,23 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "3.1.4",
+   "version": "3.1.5",
    "file": "mods/vk_luyen_hu.zip",
-   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.1.4.zip",
-   "sha256": "e7c99c8c18c770d6ed7071029cd9942bc8c845fa73c865a3cf42bff069cf0d6c",
-   "size": 9267449,
+   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.1.5.zip",
+   "sha256": "0a977255dc63fd9f3d8711ac05aba9a320cb15436f9a650f83ab1961130b8e1e",
+   "size": 9269660,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "3.1.5",
+     "d": "2026-12-26",
+     "notes": [
+      "Dùng nhiều cái một lần như đồ gốc: Pháp Tắc Toái Phiến, Ngộ Đạo Đan và đan chữa đạo cơ (Ổn Hư, Hợp Cơ Tục, Thừa Thiên Bổ Cơ, Độ Ách Hoàn Cơ) chọn được số lượng. Đan chữa đạo cơ tự dừng khi hết vết chấn tổn.",
+      "Toái Phiến / Ngộ Đạo Đan chưa đủ điều kiện (chưa tới Luyện Hư, chưa chọn pháp tắc chính) thì game báo lý do ngay, không trừ món."
+     ]
+    },
     {
      "v": "3.1.4",
      "d": "2026-12-26",

@@ -611,15 +611,32 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "3.0.0",
+   "version": "3.1.0",
    "file": "mods/vk_luyen_hu.zip",
-   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.0.0.zip",
-   "sha256": "bbc513f4cf4384d775538ffd4fab9a7a787a2e649cac39edb709f6e28178adcb",
-   "size": 7276714,
+   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.1.0.zip",
+   "sha256": "1dbd0c3a0677fb21e3e66854ce3f6e499d9297523d6ad095607471097ad90163",
+   "size": 9260146,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "3.1.0",
+     "d": "2026-12-26",
+     "notes": [
+      "Thắng địch Luyện Hư trở lên: tu vi nhận được nhân theo tùy chọn Sức quái (mặc định ×10).",
+      "83 công pháp / pháp khí và 13 bộ món Luyện Hư → Độ Kiếp của Vạn Kiếp Balance chuyển vào Luyện Hư (giữ nguyên món, đồ đang có không mất); cập nhật Balance 1.1.0 cùng lúc.",
+      "Đạo Cơ tăng nhanh: Truyền thừa pháp tắc (+300), Thiên địa dị tượng (+150), đột phá (+100), vượt thiên kiếp (+100 / +200), hạ thú cổ (+120), Ngộ Đạo Đan (×2 trong 30 năm), luận đạo với đạo lữ / sư phụ, Pháp Tắc Ngọc Giản đổi bằng cống hiến.",
+      "Đan chữa thương và đan chữa đạo cơ cho Luyện Hư → Độ Kiếp; quái / NPC từ Luyện Hư mạnh ×10 (tùy chọn Sức quái), số khí huyết quái không còn lẻ."
+     ]
+    },
+    {
+     "v": "3.0.0",
+     "d": "2026-12-26",
+     "notes": [
+      "Đạo Cơ: tab mới mở từ Luyện Hư với Pháp Tắc (9 loại), Lĩnh Vực, Hóa Thân và Không Gian (Tu Di Giới, linh điền, linh tuyền)."
+     ]
+    },
     {
      "v": "2.8.0",
      "d": "2026-12-25",
@@ -1504,21 +1521,28 @@
   {
    "id": "vk_balance",
    "name": "Vạn Kiếp Balance 0.3.3",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "file": "mods/vk_balance.zip",
-   "mirror": "ban-cu/Van-Kiep-Balance-0.3.3-v1.0.0.zip",
-   "sha256": "25f30215253d4432a046db255fcf057014a0f60121596a56a7e6f76479c7698b",
-   "size": 3734704,
+   "mirror": "ban-cu/Van-Kiep-Balance-0.3.3-v1.1.0.zip",
+   "sha256": "46a8877b8431abcfb999eec185b114ccc8872cdfa0f0968dda625622b26fb905",
+   "size": 1769012,
    "rules": true,
-   "desc": "Cân bằng đường tu cho game 0.3.3. Thêm 158 công pháp, pháp khí và 17 bộ món vào chỗ còn thiếu ở mọi cảnh giới (Phàm Nhân → Độ Kiếp), để khi max đồ thì đường tu nào, hệ nào, linh căn nào cũng có món ngang tầm.",
+   "desc": "Cân bằng đường tu cho game 0.3.3. Thêm 75 công pháp, pháp khí và 4 bộ món vào chỗ còn thiếu từ Phàm Nhân tới Hóa Thần, để khi max đồ thì đường tu nào, hệ nào, linh căn nào cũng có món ngang tầm. Không sửa món cũ, không đụng PvP.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.1.0",
+     "d": "",
+     "notes": [
+      "83 món và 13 bộ Luyện Hư → Độ Kiếp chuyển sang Vạn Kiếp Luyện Hư 3.1.0 (giữ nguyên mã món, ảnh, chỉ số và bộ; đồ đang có trong túi không mất). Balance nay chỉ còn phần Phàm Nhân → Hóa Thần.",
+      "Cập nhật Balance 1.1.0 cùng lúc với Luyện Hư 3.1.0. Luyện Hư 3.1.0 gặp Balance bản cũ sẽ tự nhường, không lỗi trùng món."
+     ]
+    },
     {
      "v": "1.0.0",
      "d": "",
      "notes": [
-      "Có trên Vạn Kiếp Hub.",
-      "158 món mới (51 tâm pháp, 107 pháp khí / công pháp có chiêu) và 17 bộ món, từ Phàm Nhân tới Độ Kiếp, ảnh riêng cho cả 158 món.",
+      "158 món mới và 17 bộ món từ Phàm Nhân tới Độ Kiếp, ảnh riêng cho từng món. Nay Balance giữ 75 món (25 tâm pháp, 50 pháp khí / công pháp có chiêu) và 4 bộ Phàm Nhân → Hóa Thần.",
       "Mỗi món dựng trên khuôn món game cùng đường tu và vai (giữ hình kinh mạch, kiểu chiêu), đổi hệ và hiệu ứng đặc trưng cho hợp hệ.",
       "Uy chiêu đặt ngang nhóm 5% món mạnh nhất cùng phẩm, không vượt món mạnh nhất; phí chiêu theo công thức của game; bị động lấp 96–99% ngân sách của game. Bộ kiểm nội dung của game: 0 lỗi.",
       "Không sửa món cũ, không đụng PvP, không có phản phệ hay điểm nghịch (món khuôn có chỉ số trừ thì bỏ phần trừ)."

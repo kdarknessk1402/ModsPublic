@@ -5,15 +5,22 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.48.0",
+   "version": "4.48.1",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.48.0.zip",
-   "sha256": "e6646a2db893bca87ee7d5086ef927e4136deccfdf97cb976b4d7e7826e09d03",
-   "size": 1653311,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.48.1.zip",
+   "sha256": "6f349b4298fb9ac9749adf6642b6f45b1fc3b765adfc44cf658e0a32f479d577",
+   "size": 1653996,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.48.1",
+     "d": "2026-12-26",
+     "notes": [
+      "Tạo đồ & linh căn mới có trang Chiêu thức riêng (trước bị dồn vào trang Đã tạo · Nhập / Xuất nên khó tìm)."
+     ]
+    },
     {
      "v": "4.48.0",
      "d": "2026-12-26",
@@ -640,15 +647,22 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "3.2.0",
+   "version": "3.2.1",
    "file": "mods/vk_luyen_hu.zip",
-   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.2.0.zip",
-   "sha256": "a3fe2e3d745e890fbbd022581e73bf6fac89ef2e4bed1bbc06f6d8aa2602ae38",
-   "size": 9278254,
+   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.2.1.zip",
+   "sha256": "003ea75e94c5208e234c832d39a44fe28ae9eadfa0fc899e3298148f6c44f1bb",
+   "size": 9278553,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "3.2.1",
+     "d": "2026-12-26",
+     "notes": [
+      "Sửa dùng nhiều cái một lần (3.1.5 chưa chạy): hộp hỏi Dùng của Pháp Tắc Toái Phiến, Ngộ Đạo Đan, đan chữa đạo cơ nay có ô chọn số lượng."
+     ]
+    },
     {
      "v": "3.2.0",
      "d": "2026-12-26",

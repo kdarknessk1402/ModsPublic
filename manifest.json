@@ -647,15 +647,30 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "3.2.1",
+   "version": "3.3.0",
    "file": "mods/vk_luyen_hu.zip",
-   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.2.1.zip",
-   "sha256": "003ea75e94c5208e234c832d39a44fe28ae9eadfa0fc899e3298148f6c44f1bb",
-   "size": 9278553,
+   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.3.0.zip",
+   "sha256": "a7f3fc18030f6608b8e87c2ebf8fa1bb3d082754ece5b7ee7ad4b79b06f4e8f8",
+   "size": 9291686,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "3.3.0",
+     "d": "2026-12-26",
+     "notes": [
+      "Tab mới Tu Di Giới ở trang Nhân vật: kho không gian dạng lưới ô như Túi đồ của game (Kho Tu Di ở trên, Túi đồ ở dưới), ảnh món, viền theo phẩm, số lượng ở góc.",
+      "Chạm một ô để Lấy ra túi / Cất vào kho (1 cái hoặc gõ số); lọc theo loại và ô tìm gõ không dấu."
+     ]
+    },
+    {
+     "v": "3.2.2",
+     "d": "2026-12-26",
+     "notes": [
+      "Tách hóa thân đã hợp nhất: tab Đạo Cơ → Tách hóa thân ra (mất phần thưởng hợp nhất, hóa thân dưỡng 30 năm); hợp nhất lại được ở Đại Thừa."
+     ]
+    },
     {
      "v": "3.2.1",
      "d": "2026-12-26",

@@ -1,6 +1,6 @@
 {
  "name": "Vạn Kiếp Mods",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "mods": [
   {
    "id": "hon_don_dao_thai",
@@ -1511,28 +1511,29 @@
   {
    "id": "vk_tu_hanh",
    "name": "Vạn Kiếp Tự Hành",
-   "version": "1.5.0",
+   "version": "1.6.0",
    "file": "mods/vk_tu_hanh.zip",
-   "mirror": "ban-cu/Van-Kiep-Tu-Hanh-v1.5.0.zip",
-   "sha256": "42f6a43a26fd6cb112e9fa3b21f781e3aaaf3520ef20551012ad82f14fa50962",
-   "size": 136942,
+   "mirror": "ban-cu/Van-Kiep-Tu-Hanh-v1.6.0.zip",
+   "sha256": "a88c25da6943e3fc3756481e4a02723947b0795b8d9020a897e127f769a88c1e",
+   "size": 165147,
    "rules": true,
    "desc": "Tự làm các việc lặp lại của một vòng tu luyện.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.6.0",
+     "d": "",
+     "notes": [
+      "Tab mới 🏯 Tông môn: tự làm việc ở Điện nhiệm vụ (trấn thủ linh điền / phụ việc nghề / việc vặt) tới đủ số năm hoặc số cống hiến, tự lĩnh bổng lộc; đi lĩnh bổng khách khanh ở phủ thế gia và tông môn.",
+      "Tab mới 👪 Người thân: cảnh báo người thân gặp nguy (thọ sắp hết, trọng thương, lịch luyện vùng quá sức, tông bị vây, kẻ thù mạnh, qua đời) bằng thông báo nổi; gợi ý nên tặng món nào cho từng người và vì sao."
+     ]
+    },
     {
      "v": "1.5.0",
      "d": "",
      "notes": [
       "Săn yêu chọn được cảnh giới yêu thú muốn săn (ô \"🐺 Săn yêu cảnh giới\" ở tab Lộ trình và Tứ nghệ, dùng chung): theo linh áp nơi săn như game (mặc định), hoặc chọn hẳn một cảnh giới từ Phàm Nhân tới Độ Kiếp. Có Vạn Kiếp Luyện Hư thì săn được yêu thú Luyện Hư,…",
       "Chỉ đổi con yêu khi Tự Hành tự săn; tự bấm Săn yêu trong game vẫn như cũ. Yêu thú mạnh hơn vẫn qua kiểm an toàn (an toàn / tới ngang sức), khó quá thì bỏ nơi đó."
-     ]
-    },
-    {
-     "v": "1.4.1",
-     "d": "",
-     "notes": [
-      "Sửa bảng 🧭 trên điện thoại: mở bảng thì bảng nổi trên nút 助 (Trợ lý) và 改 (Đa Năng), không còn bị che ô Lửa, số nguyên liệu; bảng không cao quá màn hình nên luôn thấy hàng tab trên cùng, phần dư thì cuộn."
      ]
     },
     {

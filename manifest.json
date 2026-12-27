@@ -647,15 +647,40 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "3.3.0",
+   "version": "3.4.1",
    "file": "mods/vk_luyen_hu.zip",
-   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.3.0.zip",
-   "sha256": "a7f3fc18030f6608b8e87c2ebf8fa1bb3d082754ece5b7ee7ad4b79b06f4e8f8",
-   "size": 9291686,
+   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.4.1.zip",
+   "sha256": "f2dc85f45f39d42e37f05f163fb3582d4acd8eb6f9ae595ed09a40a5511bb390",
+   "size": 9309555,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "3.4.1",
+     "d": "2026-12-27",
+     "notes": [
+      "Hoạt động Săn yêu <vùng> của Hư Vực hiện đúng (3.4.0 bị game từ chối).",
+      "Không còn đè Vạn Kiếp Tự Hành (thôi sửa hàm chọn quái resolveVars); quái vẫn đúng cảnh giới vùng."
+     ]
+    },
+    {
+     "v": "3.4.0",
+     "d": "2026-12-27",
+     "notes": [
+      "Hư Vực: 4 vùng mới vẽ bằng code trên bản đồ gốc — Hư Vụ Sơn Hải (Luyện Hư, tây nam), Hợp Nguyên Cổ Lĩnh (Hợp Thể, bắc), Thừa Thiên Hải Giác (Đại Thừa, đông nam), Kiếp Lôi Cô Đảo (Độ Kiếp, đảo bắc).",
+      "Ô trong vùng: linh khí tính theo cảnh giới vùng; hoạt động Săn yêu <vùng> (yêu thú / tà tu đúng cảnh giới vùng, đầu đàn, yêu đan); thú cổ gặp nhiều hơn ×4.",
+      "Tùy chọn tắt Hư Vực hoặc chỉ tắt phần vẽ."
+     ]
+    },
+    {
+     "v": "3.3.1",
+     "d": "2026-12-27",
+     "notes": [
+      "Tùy chọn mới Tu vi khi thắng địch Luyện Hư trở lên (tách khỏi sức quái).",
+      "Sức quái từ Luyện Hư thêm mức ×0.5 / ×0.2 / ×0.1."
+     ]
+    },
     {
      "v": "3.3.0",
      "d": "2026-12-26",

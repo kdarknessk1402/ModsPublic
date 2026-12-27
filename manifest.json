@@ -5,15 +5,44 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.48.1",
+   "version": "4.50.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.48.1.zip",
-   "sha256": "6f349b4298fb9ac9749adf6642b6f45b1fc3b765adfc44cf658e0a32f479d577",
-   "size": 1653996,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.50.0.zip",
+   "sha256": "ec5a42d6ceac96e9949f010dfff4e60131b4eb607f522be2854813c33ecfd09e",
+   "size": 1665525,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.50.0",
+     "d": "2026-12-27",
+     "notes": [
+      "Người quen & hồi sinh → Hồi sinh người đã mất: gõ tên là tìm trong mọi NPC đã mất của kiếp, kể cả người chưa từng gặp; gõ không dấu được.",
+      "Nút Chọn hết kết quả, Bỏ chọn, Hồi sinh tất cả người khớp (hỏi lại trước); ô Hiện cả người chưa gặp khi ô tìm trống."
+     ]
+    },
+    {
+     "v": "4.49.2",
+     "d": "2026-12-27",
+     "notes": [
+      "Thiên phú & khởi đầu → danh sách đồ: ô Đặt số lượng mọi món + nút Đặt tất cả — nhập n là mọi món thành n cái."
+     ]
+    },
+    {
+     "v": "4.49.1",
+     "d": "2026-12-26",
+     "notes": [
+      "Tổng quan → Luyện Hư · Đạo Cơ: nút Gỡ hợp nhất hóa thân (tách ngay, không phải dưỡng)."
+     ]
+    },
+    {
+     "v": "4.49.0",
+     "d": "2026-12-26",
+     "notes": [
+      "Theme cho cả trang game: nút Chọn theme → nhóm Trang game có Mặc định và Tối · Đêm Mặc (nền tối, chữ sáng). Áp ngay, nhớ qua tải lại; bấm Mặc định là trả về như cũ."
+     ]
+    },
     {
      "v": "4.48.1",
      "d": "2026-12-26",

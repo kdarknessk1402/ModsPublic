@@ -5,15 +5,29 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.50.0",
+   "version": "4.50.2",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.50.0.zip",
-   "sha256": "ec5a42d6ceac96e9949f010dfff4e60131b4eb607f522be2854813c33ecfd09e",
-   "size": 1665525,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.50.2.zip",
+   "sha256": "38456d3a2acd794afe0f787a49473709b0ce79046d65c395480d63513c6eed96",
+   "size": 1669889,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.50.2",
+     "d": "2026-12-28",
+     "notes": [
+      "Ngộ đạo Hóa Thần có thêm lựa chọn Lập tức: đạt Nguyên Anh Đại viên mãn là ngộ đạo ngay, không cần tu luyện chờ; chạy cả khi tắt Hoàn Mỹ Căn Cơ."
+     ]
+    },
+    {
+     "v": "4.50.1",
+     "d": "2026-12-28",
+     "notes": [
+      "Thêm nhanh theo nhóm có ô Từ mod ngay dưới ô Loại: chọn Game gốc, Mọi mod hoặc từng mod; nhận đủ mọi mod đang chạy, Đông Hoang trong Luyện Hư tách riêng."
+     ]
+    },
     {
      "v": "4.50.0",
      "d": "2026-12-27",

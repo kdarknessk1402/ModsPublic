@@ -1389,15 +1389,24 @@
   {
    "id": "nhan_tru_vat_1000",
    "name": "Nhẫn Trữ Vật Vạn Ô",
-   "version": "1.1.2",
+   "version": "1.2.0",
    "file": "mods/nhan_tru_vat_1000.zip",
-   "mirror": "ban-cu/Nhan-Tru-Vat-Van-O-v1.1.2.zip",
-   "sha256": "7d3a14b02e197d4ccfe69cf3971d36aba74cbb360368f7f900bb4801081929e4",
-   "size": 18146,
+   "mirror": "ban-cu/Nhan-Tru-Vat-Van-O-v1.2.0.zip",
+   "sha256": "fb38b7fd8d4af17dc5c62a08ca6ac103a473a24a9fcbe2444e1ee3b53a7ab4f2",
+   "size": 30865,
    "rules": true,
-   "desc": "Mỗi kiếp mới (kể cả ngay sau luân hồi) nhận nhẫn trữ vật Vạn Ô Giới, dùng được từ Phàm Nhân, tự đeo vào ô trữ vật. Bảng \"Vạn Ô Giới\" trong menu mod để bật / tắt tự nhận, nhập số ô và nhận ngay.",
+   "desc": "Mỗi kiếp mới (kể cả ngay sau luân hồi) nhận nhẫn trữ vật Vạn Ô Giới, dùng được từ Phàm Nhân, tự đeo vào ô trữ vật.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "1.2.0",
+     "d": "2026-12-28",
+     "notes": [
+      "Nhẫn có ảnh (ảnh nhẫn Càn Khôn Giới của game).",
+      "Vượt trần ngay trong mod: ô của nhẫn cộng dồn với túi trữ vật đang đeo (bật / tắt trong bảng Vạn Ô Giới), bảng hiện tổng ô túi; số ô tối đa 1.000.000.",
+      "Kiểm với bản game mới nhất."
+     ]
+    },
     {
      "v": "1.1.2",
      "d": "2026-12-21",

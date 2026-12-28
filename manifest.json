@@ -631,25 +631,25 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.93.1",
+   "version": "8.93.2",
    "file": "mods/vk_tro_ly.zip",
-   "mirror": "ban-cu/vk-tro-ly-8.93.1.zip",
-   "sha256": "643b2ab9324e7a86f714d515a43bcdf9f156dae1e82acd6886a5b2aebd286b96",
-   "size": 1949338,
+   "mirror": "ban-cu/vk-tro-ly-8.93.2.zip",
+   "sha256": "41c689ded8670fe9069d4f7c3e02c630e5c302b5b42e4010eb25f28c81556cda",
+   "size": 1948068,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
     {
-     "v": "8.93.1",
+     "v": "8.93.2",
      "d": "",
      "notes": [
+      "Tông môn, Tàng Kinh Các, Bộ kinh mạch mục tiêu dùng đúng danh sách phong cách như Lộ trình: thêm Dồn món chính và Thiên Cơ · dồn chủ lực, kèm ô chọn món chính / món phụ (dùng chung danh sách món với Lộ trình). Trước đây ba chỗ này thiếu hai phong cách đó nê…",
+      "Tìm tông môn có thêm ô Đường tu (tự động theo tông / Chính phái / Tà tu) như Lộ trình; trước đây luôn tự động.",
       "Việc Thế giới sống có chỉ đường: lời mời Quốc sư, lời mời Hộ tộc, tông môn gọi về, tranh ghế Gia chủ, kẻ đang tìm bạn báo thù, đại chiến thiên hạ — dòng nhắc ở \"Việc nên làm ngay\" nay bấm vào là mở Việc định kỳ và vẽ sẵn đường tới nơi cần tới (kinh đô của t…",
       "Thẻ 🌏 Thế giới sống — việc cần đi ở đầu Việc định kỳ: từng việc có nơi tới, hướng, nút Chỉ đường và cách làm (ví dụ: tới kinh đô mở sự kiện \"Vua mời quốc sư\" rồi nhận ấn; lơ việc triều 2 lần là bị bãi chức).",
       "Đại chiến thiên hạ: liệt kê các trận vây núi đang có (tông nào vây tông nào, chính / ma) kèm chỉ đường, trận gần nhất ghi ngay ở dòng nhắc; ghi cách lấy công (đánh tu sĩ phe địch theo chức, vào trận vây núi, làm minh chủ) và mốc thưởng 5 / 15 công.",
-      "Tên triều đình hiện đúng (trước đây hiện mã thô như `royal:ung`).",
-      "Tab Nhân mạch: thẻ ⚠ Người thân cần để ý ở đầu tab — đạo lữ, sư phụ, đệ tử, con cháu, cha mẹ… đang sắp hết thọ, trọng thương, lịch luyện ở vùng quá sức, nơi ở bị vây đánh, có kẻ thù mạnh hơn hoặc vừa đột phá hỏng; mỗi dòng ghi việc nên làm.",
-      "🎁 Nên tặng gì (thay cho \"Quà hợp nhất\"): xếp món trong túi theo việc giúp được người đó (thêm thọ, trị thương, đột phá cảnh giới kế tiếp, tu vi, đồ đánh nhau cho đệ tử / con cháu) rồi tới hảo cảm, ghi rõ lý do từng món."
+      "Tên triều đình hiện đúng (trước đây hiện mã thô như `royal:ung`)."
      ]
     },
     {

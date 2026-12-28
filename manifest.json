@@ -631,15 +631,25 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.93.2",
+   "version": "8.94.0",
    "file": "mods/vk_tro_ly.zip",
-   "mirror": "ban-cu/vk-tro-ly-8.93.2.zip",
-   "sha256": "41c689ded8670fe9069d4f7c3e02c630e5c302b5b42e4010eb25f28c81556cda",
-   "size": 1948068,
+   "mirror": "ban-cu/vk-tro-ly-8.94.0.zip",
+   "sha256": "cbfa0dfe8d86b8c61d1cc313de37d750d2812fbc8648fd3f1337d0792335ce6c",
+   "size": 1953846,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.94.0",
+     "d": "",
+     "notes": [
+      "Phong cách \"Theo mẫu của tôi\" có thêm:",
+      "Dồn món chính: tick rồi chọn 1–4 món chính (★ món chính + tối đa 3 món phụ) ở ô Món chính hiện ra. Kinh mạch được xếp để dồn hệ số cho chiêu của các món đó (dựng sẵn điểm xuất phát như phong cách Dồn món chính) mà vẫn giữ đủ số chiêu theo mẫu. Ở cảnh giới c…",
+      "Ưu tiên tối đa (tick bao nhiêu cũng được): Hộ thể (tới trần của game), Khí huyết, Linh lực, Thân pháp, Sát thương chiêu công. Số chiêu theo mẫu vẫn được giữ trước; bảng So với mẫu hiện các chỉ số đạt được.",
+      "Dùng chung cho mọi nơi chọn \"Theo mẫu của tôi\" (Kinh mạch, Lộ trình, nhiều bộ)."
+     ]
+    },
     {
      "v": "8.93.2",
      "d": "",
@@ -665,14 +675,6 @@
      "d": "",
      "notes": [
       "Bản public có thêm mục Tra cứu → Sự kiện · quái (trước chỉ bản private): tra mọi sự kiện (điều kiện, lựa chọn, phép thử, thưởng) và mọi quái (chỉ số, chiêu, rơi đồ, nơi gặp), gõ tên để lọc."
-     ]
-    },
-    {
-     "v": "8.91.2",
-     "d": "",
-     "notes": [
-      "Đường tu \"Tà tu\" khi đang là chính đạo = nhập ma. Game 0.3.5 cấm người chính đạo dùng chiêu tà đốt / nạp ma niệm hay ma hóa, và chỉ đổi đạo cơ sang tà khi mảnh tà chiếm từ 1/3 số ô thông, giữ đủ năm bế quan (Hóa Thần 60 năm; tụt dưới 1/3 là tính lại). Trước…",
-      "Dòng ma khí dưới lưới ghi rõ đã đủ mốc chưa, cần bế quan bao nhiêu năm ở cảnh giới đó. \"Tự động\" giữ như cũ (dùng tà công tự do, không ép nhập ma)."
      ]
     }
    ]

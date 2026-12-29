@@ -674,15 +674,23 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.96.0",
+   "version": "8.97.0",
    "file": "mods/vk_tro_ly.zip",
-   "mirror": "ban-cu/vk-tro-ly-8.96.0.zip",
-   "sha256": "ff9e94a84af92ecd7d18e09172a32265cdc2e5d037f5230555302872a3a787dc",
-   "size": 1970610,
+   "mirror": "ban-cu/vk-tro-ly-8.97.0.zip",
+   "sha256": "fa20afe7d6c9cf8f8a92f08f444588a0c60a73e07733d4bd2b03664c16fe3e57",
+   "size": 1984416,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.97.0",
+     "d": "",
+     "notes": [
+      "Dòng \"Được / Mất\" dưới lựa chọn sự kiện không còn làm game đứng hình. Trước đây Trợ lý dò độ hiểm của mọi trận trong sự kiện cùng một lúc, có trận dò tới hai ba lần, lại bắt game dò thêm một lượt khi dựng khung. Nay mỗi trận chỉ dò một lần, dùng lại kết quả…",
+      "Tab Thiên Môn có mục Hướng dẫn từng bước: biết chuyện cửa trời, cách mở và định từng khóa ở năm nước (bắt đầu ở đâu, đánh gì, lựa chọn nào cho còn nguyên / trong tay / vỡ), chuỗi phụ mở thêm lựa chọn, chọn phe và điều kiện từng phe, xuống điện, bảng lựa chọ…"
+     ]
+    },
     {
      "v": "8.96.0",
      "d": "",
@@ -711,18 +719,6 @@
       "Dồn món chính: tick rồi chọn 1–4 món chính (★ món chính + tối đa 3 món phụ) ở ô Món chính hiện ra. Kinh mạch được xếp để dồn hệ số cho chiêu của các món đó (dựng sẵn điểm xuất phát như phong cách Dồn món chính) mà vẫn giữ đủ số chiêu theo mẫu. Ở cảnh giới c…",
       "Ưu tiên tối đa (tick bao nhiêu cũng được): Hộ thể (tới trần của game), Khí huyết, Linh lực, Thân pháp, Sát thương chiêu công. Số chiêu theo mẫu vẫn được giữ trước; bảng So với mẫu hiện các chỉ số đạt được.",
       "Dùng chung cho mọi nơi chọn \"Theo mẫu của tôi\" (Kinh mạch, Lộ trình, nhiều bộ)."
-     ]
-    },
-    {
-     "v": "8.93.2",
-     "d": "",
-     "notes": [
-      "Tông môn, Tàng Kinh Các, Bộ kinh mạch mục tiêu dùng đúng danh sách phong cách như Lộ trình: thêm Dồn món chính và Thiên Cơ · dồn chủ lực, kèm ô chọn món chính / món phụ (dùng chung danh sách món với Lộ trình). Trước đây ba chỗ này thiếu hai phong cách đó nê…",
-      "Tìm tông môn có thêm ô Đường tu (tự động theo tông / Chính phái / Tà tu) như Lộ trình; trước đây luôn tự động.",
-      "Việc Thế giới sống có chỉ đường: lời mời Quốc sư, lời mời Hộ tộc, tông môn gọi về, tranh ghế Gia chủ, kẻ đang tìm bạn báo thù, đại chiến thiên hạ — dòng nhắc ở \"Việc nên làm ngay\" nay bấm vào là mở Việc định kỳ và vẽ sẵn đường tới nơi cần tới (kinh đô của t…",
-      "Thẻ 🌏 Thế giới sống — việc cần đi ở đầu Việc định kỳ: từng việc có nơi tới, hướng, nút Chỉ đường và cách làm (ví dụ: tới kinh đô mở sự kiện \"Vua mời quốc sư\" rồi nhận ấn; lơ việc triều 2 lần là bị bãi chức).",
-      "Đại chiến thiên hạ: liệt kê các trận vây núi đang có (tông nào vây tông nào, chính / ma) kèm chỉ đường, trận gần nhất ghi ngay ở dòng nhắc; ghi cách lấy công (đánh tu sĩ phe địch theo chức, vào trận vây núi, làm minh chủ) và mốc thưởng 5 / 15 công.",
-      "Tên triều đình hiện đúng (trước đây hiện mã thô như `royal:ung`)."
      ]
     }
    ]

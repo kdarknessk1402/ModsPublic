@@ -5,15 +5,23 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.54.0",
+   "version": "4.54.1",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.54.0.zip",
-   "sha256": "72d260c0265289b0ca3de2fae172123c186b3717e5e0f4cc687b2dff95ce7b57",
-   "size": 1702435,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.54.1.zip",
+   "sha256": "f4e67c45872ab92af71b9c6b560c88769e33c4fb5720ad16ce2230b936ee45eb",
+   "size": 1708695,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.54.1",
+     "d": "2026-12-29",
+     "notes": [
+      "Sửa nút Xóa kết cục ở mục Thiên Môn: trước chỉ xóa kết cục nên game không mở lại chuỗi, không thấy sự kiện. Nay gỡ phe và các bước cũ, mở lại chuỗi Thiên Môn từ đầu (sứ giả các phe tìm tới sau ít tháng); khóa, vết rạn, manh mối, thành tựu giữ nguyên.",
+      "Kiếp đã xóa kết cục bằng bản cũ: nút đổi thành Mở lại chuỗi Thiên Môn, bấm một lần là chạy lại."
+     ]
+    },
     {
      "v": "4.54.0",
      "d": "2026-12-29",

@@ -1,6 +1,6 @@
 {
  "name": "Vạn Kiếp Mods",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "mods": [
   {
    "id": "hon_don_dao_thai",
@@ -696,15 +696,25 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "3.4.1",
+   "version": "3.9.2",
    "file": "mods/vk_luyen_hu.zip",
-   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.4.1.zip",
-   "sha256": "f2dc85f45f39d42e37f05f163fb3582d4acd8eb6f9ae595ed09a40a5511bb390",
-   "size": 9309555,
+   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.9.2.zip",
+   "sha256": "202dd83df3b823276490f11e34281d9ce4b5b23166555aa3561d70ea54a8599e",
+   "size": 20609632,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "3.9.2",
+     "d": "2026-12-29",
+     "notes": [
+      "Thêm 2.648 pháp khí / công pháp từ Phàm Nhân tới Độ Kiếp: mọi đường tu × hệ đều có 1 công pháp + 1 pháp khí thuần một hệ ở mỗi cảnh giới, mọi vũ khí × hệ có 1 pháp khí thuần một hệ, song hệ đủ 36 cặp từ Luyện Hư trở lên.",
+      "Đồ Luyện Hư → Độ Kiếp uy chiêu sát trần; Độ Kiếp phẩm nhân uy ×1,15 như Nghịch Thiên.",
+      "Gộp Vạn Kiếp Đông Hoang vào Luyện Hư, bản đồ chung có sơn môn ẩn thế thật; đang cài Đông Hoang riêng thì gỡ đi (Luyện Hư tự tắt phần Đông Hoang bên trong khi thấy mod riêng).",
+      "Ẩn thế tông môn, tái lập tông nhanh; quái mới; Hư Vực vẽ lại địa hình (3.5.x)."
+     ]
+    },
     {
      "v": "3.4.1",
      "d": "2026-12-27",

@@ -5,15 +5,22 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.52.1",
+   "version": "4.53.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.52.1.zip",
-   "sha256": "896c29fc73f0954ee12d2a48421c4c1038fefc46e46e84494a5baf265dbd8010",
-   "size": 1687952,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.53.0.zip",
+   "sha256": "91628826547f8c81a7c672ce3d006a3e91497d0e7f335d3e5695b17e779c6ea9",
+   "size": 1696593,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.53.0",
+     "d": "2026-12-29",
+     "notes": [
+      "Mục mới Tâm đắc nghề: bù tâm đắc đã lỡ của Luyện đan, Chế phù, Luyện bảo, Trận pháp (đủ số lượt theo cảnh giới) và chọn ngay trong bảng, kèm tác dụng từng tâm đắc."
+     ]
+    },
     {
      "v": "4.52.1",
      "d": "2026-12-29",

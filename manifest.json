@@ -5,15 +5,23 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.50.2",
+   "version": "4.50.3",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.50.2.zip",
-   "sha256": "38456d3a2acd794afe0f787a49473709b0ce79046d65c395480d63513c6eed96",
-   "size": 1669889,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.50.3.zip",
+   "sha256": "5e63ff2096960ebb05b64fd0a143120900332b54009252e2a0affc99f7a6094c",
+   "size": 1671750,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.50.3",
+     "d": "2026-12-29",
+     "notes": [
+      "Theo kịp game 0.3.6 (game đổi tên các hàm lõi sang tiếng Anh): phần kiểm \"hàm game đã đổi\" không còn báo nhầm và không tắt nhầm các tính năng bám vào kinh mạch (hệ số huyệt, Vạn Pháp Đồng Nguyên…).",
+      "Cập nhật mã kiểm hàm theo game 0.3.6a. Cần game 0.3.6 trở lên."
+     ]
+    },
     {
      "v": "4.50.2",
      "d": "2026-12-28",
@@ -645,15 +653,23 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.94.0",
+   "version": "8.95.0",
    "file": "mods/vk_tro_ly.zip",
-   "mirror": "ban-cu/vk-tro-ly-8.94.0.zip",
-   "sha256": "cbfa0dfe8d86b8c61d1cc313de37d750d2812fbc8648fd3f1337d0792335ce6c",
-   "size": 1953846,
+   "mirror": "ban-cu/vk-tro-ly-8.95.0.zip",
+   "sha256": "2aa2f01afa38fc046b880e16e1a1b7a172229efd4b6d826313d6748163a24a79",
+   "size": 1955103,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.95.0",
+     "d": "",
+     "notes": [
+      "Game 0.3.6 đổi tên các file và hàm lõi sang tiếng Anh (vd `kinh_mach.taoKinhMach` → `meridians.createMeridians`), nên tool cũ không đọc được lõi và đứng ở \"Đang chuẩn bị…\". Tool giờ tra qua lớp dịch tên cũ → mới của game (`tuTien.core`, `tuTien.src`), đủ hà…",
+      "Vẫn chạy trên game 0.3.5."
+     ]
+    },
     {
      "v": "8.94.0",
      "d": "",
@@ -683,28 +699,28 @@
       "Thẻ Ma niệm (tab Kinh mạch, tà tu): ma niệm hiện tại, trần khống ma (30 + 10 × cảnh giới + đạo tâm, phần kinh mạch góp), mốc ma hóa 80% trần, đang vượt trần hay chưa; chiêu nạp / đốt đang có và mỗi lượt nạp / đốt bao nhiêu; món có bị động đạo tâm để nâng tr…",
       "Ô Ma niệm thêm \"Giữ ma niệm 80–100% trần (tà tu)\" (Kinh mạch, Lộ trình, Tối ưu nhiều bộ): tối ưu cân chiêu nạp / đốt theo ma niệm hiện tại (thấp → nạp nhiều hơn, vượt trần → đốt nhiều hơn) và nâng trần bằng đạo tâm để khỏi phản phệ."
      ]
-    },
-    {
-     "v": "8.91.3",
-     "d": "",
-     "notes": [
-      "Bản public có thêm mục Tra cứu → Sự kiện · quái (trước chỉ bản private): tra mọi sự kiện (điều kiện, lựa chọn, phép thử, thưởng) và mọi quái (chỉ số, chiêu, rơi đồ, nơi gặp), gõ tên để lọc."
-     ]
     }
    ]
   },
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "3.9.2",
+   "version": "3.9.3",
    "file": "mods/vk_luyen_hu.zip",
-   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.9.2.zip",
-   "sha256": "202dd83df3b823276490f11e34281d9ce4b5b23166555aa3561d70ea54a8599e",
-   "size": 20609632,
+   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.9.3.zip",
+   "sha256": "8fe47eba9b6e0ce6718bdad1d1ac65f5adfc0a8ef3e4fc5569543f4779820225",
+   "size": 20611148,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "3.9.3",
+     "d": "2026-12-29",
+     "notes": [
+      "Chạy đúng trên game 0.3.6: Độ Kiếp phẩm nhân uy ×1,15, bái nhập / nhận đồ ở ẩn thế tông môn, dòng tác dụng món Đông Hoang hoạt động lại."
+     ]
+    },
     {
      "v": "3.9.2",
      "d": "2026-12-29",
@@ -1042,15 +1058,23 @@
   {
    "id": "vk_dong_hoang",
    "name": "Vạn Kiếp Đông Hoang",
-   "version": "2.2.3",
+   "version": "2.2.4",
    "file": "mods/vk_dong_hoang.zip",
-   "mirror": "ban-cu/Van-Kiep-Dong-Hoang-v2.2.3.zip",
-   "sha256": "e4bf299b0650f4053aa306b4277982927308211ddf02382278c181dae663e23a",
-   "size": 9486472,
+   "mirror": "ban-cu/Van-Kiep-Dong-Hoang-v2.2.4.zip",
+   "sha256": "fe36b6056a0415beb2e19ce55ef2f30a2272633645a1694b40ec8a7a2484e4b4",
+   "size": 9488533,
    "rules": true,
    "desc": "Vẽ thêm đại lục Đông Hoang ngoài bờ đông bản đồ chính (qua bến đò): 5 vùng theo cảnh giới (Luyện Khí → Hóa Thần), 15 bãi săn, 5 boss vùng và 1 bá chủ Đông Hoang hồi sinh theo năm, cùng nguyên liệu, 5 bộ pháp khí và món Nghịch Thiê",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "2.2.4",
+     "d": "2026-12-29",
+     "notes": [
+      "Chạy đúng trên game 0.3.6: dòng tác dụng món hiện lại.",
+      "Hư Hải và Thú Hoàng Cốc từ tầng Luyện Hư: thêm quái thường của Vạn Kiếp Luyện Hư cùng cảnh giới (khi cài cùng Luyện Hư)."
+     ]
+    },
     {
      "v": "2.2.3",
      "d": "2026-12-21",
@@ -1351,15 +1375,22 @@
   {
    "id": "thau_nhan",
    "name": "Thấu Nhân",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "file": "mods/thau_nhan.zip",
-   "mirror": "ban-cu/Thau-Nhan-v1.0.2.zip",
-   "sha256": "4ebd518e864ef7cd5f7d55f79fe1e9f5ef2c55c01d0ed36fccd934e56e54f51c",
-   "size": 14121,
+   "mirror": "ban-cu/Thau-Nhan-v1.0.3.zip",
+   "sha256": "29735118019bd54f48e0d3a624426715e4fe4ccdbc1b9c6fa8f12c4cec201d40",
+   "size": 15037,
    "rules": false,
    "desc": "Bấm vào một người (thẻ Người ở đây, thẻ Nhân mạch) là thấy đủ thông tin người đó, không cần quen biết: cảnh giới thật, tuổi thật, thọ nguyên (thọ gốc, đan thọ, còn bao nhiêu năm / bao nhiêu phần trăm, cảnh báo khi người khác giới ",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.0.3",
+     "d": "2026-12-29",
+     "notes": [
+      "Chạy đúng trên game 0.3.6: dòng căn cốt / linh căn và tên cảnh giới hiện lại."
+     ]
+    },
     {
      "v": "1.0.2",
      "d": "2026-12-21",
@@ -1415,15 +1446,22 @@
   {
    "id": "nhan_tru_vat_1000",
    "name": "Nhẫn Trữ Vật Vạn Ô",
-   "version": "1.2.0",
+   "version": "1.2.1",
    "file": "mods/nhan_tru_vat_1000.zip",
-   "mirror": "ban-cu/Nhan-Tru-Vat-Van-O-v1.2.0.zip",
-   "sha256": "fb38b7fd8d4af17dc5c62a08ca6ac103a473a24a9fcbe2444e1ee3b53a7ab4f2",
-   "size": 30865,
+   "mirror": "ban-cu/Nhan-Tru-Vat-Van-O-v1.2.1.zip",
+   "sha256": "5678f69bcf287f1d327a4bbef216da366421e651363ef277e2555a4bcbc461ab",
+   "size": 31710,
    "rules": true,
    "desc": "Mỗi kiếp mới (kể cả ngay sau luân hồi) nhận nhẫn trữ vật Vạn Ô Giới, dùng được từ Phàm Nhân, tự đeo vào ô trữ vật.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "1.2.1",
+     "d": "2026-12-29",
+     "notes": [
+      "Chạy đúng trên game 0.3.6: dòng \"Túi tổng … ô\" trong bảng hiện lại."
+     ]
+    },
     {
      "v": "1.2.0",
      "d": "2026-12-28",
@@ -1523,15 +1561,22 @@
   {
    "id": "vk_ti_le_dot_pha",
    "name": "Vạn Kiếp Tỉ Lệ Đột Phá",
-   "version": "1.2.1",
+   "version": "1.2.2",
    "file": "mods/vk_ti_le_dot_pha.zip",
-   "mirror": "ban-cu/Van-Kiep-Ti-Le-Dot-Pha-v1.2.1.zip",
-   "sha256": "9976c7037154a50065c578ae5b98fb7a904773159874b7c2bde68abebf5822cc",
-   "size": 64379,
+   "mirror": "ban-cu/Van-Kiep-Ti-Le-Dot-Pha-v1.2.2.zip",
+   "sha256": "a06aa12f5ded5bb7d2c6cfbd770868a9e04bb557af8fb4cf2a228163d474fe08",
+   "size": 65221,
    "rules": false,
    "desc": "Xem tỉ lệ đột phá và trùng kết bằng con số % như bảng Đột phá của game, giải thích từng dòng cộng / trừ, gợi ý cách nâng tỉ lệ (đan, thiêu đốt, trận bàn, chữa thương, công pháp…) kèm số gieo đang chờ: số gieo nhỏ hơn tỉ lệ thì thành. Soi luôn lần này bại thì ra sao: chết, tẩu hỏa, tụt cảnh hay chỉ hao tu vi. Có bảng mọi cảnh giới. Chỉ đọc, không đổi save.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.2.2",
+     "d": "",
+     "notes": [
+      "Chạy đúng trên game 0.3.6 (game đổi tên hàm lõi sang tiếng Anh); bảng Đột phá hiện lại phẩm chắc chắn."
+     ]
+    },
     {
      "v": "1.2.1",
      "d": "",
@@ -1552,14 +1597,6 @@
      "d": "",
      "notes": [
       "Mục thu gọn Chi tiết cách game tính có thêm bảng nếu bại thì khả năng ra từng kết cục (chết / tẩu hỏa / tụt cảnh / hao tu vi) cho từng lần đột phá còn lại, theo độ khó và thương thế hiện tại; từ Nguyên Anh có thêm hàng \"nếu thua trận tâm ma\". Kèm khả năng c…"
-     ]
-    },
-    {
-     "v": "1.1.2",
-     "d": "",
-     "notes": [
-      "Soi kết cục nếu bại: thẻ đột phá có dòng \"Nếu lần này bại: CHẾT / TẨU HỎA / TỤT CẢNH / HAO TU VI\" kèm hậu quả bằng lời, và một câu nói thẳng lần này bại có chết không, làm sao tránh chết. Từ Nguyên Anh có thêm dòng \"Nếu thua trận tâm ma\". Bảng Mọi cảnh giới…",
-      "Tính theo đúng hàm thất bại của game, độ khó và thương thế hiện tại."
      ]
     }
    ]
@@ -1604,29 +1641,27 @@
   {
    "id": "vk_tu_hanh",
    "name": "Vạn Kiếp Tự Hành",
-   "version": "1.6.0",
+   "version": "1.7.1",
    "file": "mods/vk_tu_hanh.zip",
-   "mirror": "ban-cu/Van-Kiep-Tu-Hanh-v1.6.0.zip",
-   "sha256": "a88c25da6943e3fc3756481e4a02723947b0795b8d9020a897e127f769a88c1e",
-   "size": 165147,
+   "mirror": "ban-cu/Van-Kiep-Tu-Hanh-v1.7.1.zip",
+   "sha256": "1578d3135242774f0116c2e7b86e16bf95083264b1b557a218d72f9aeefe7f54",
+   "size": 176734,
    "rules": true,
    "desc": "Tự làm các việc lặp lại của một vòng tu luyện.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
     {
-     "v": "1.6.0",
+     "v": "1.7.1",
      "d": "",
      "notes": [
-      "Tab mới 🏯 Tông môn: tự làm việc ở Điện nhiệm vụ (trấn thủ linh điền / phụ việc nghề / việc vặt) tới đủ số năm hoặc số cống hiến, tự lĩnh bổng lộc; đi lĩnh bổng khách khanh ở phủ thế gia và tông môn.",
-      "Tab mới 👪 Người thân: cảnh báo người thân gặp nguy (thọ sắp hết, trọng thương, lịch luyện vùng quá sức, tông bị vây, kẻ thù mạnh, qua đời) bằng thông báo nổi; gợi ý nên tặng món nào cho từng người và vì sao."
+      "Chạy đúng trên game 0.3.6 (game đổi tên các hàm lõi sang tiếng Anh): mod tra hàm qua lớp dịch tên của game. Linh điền tự thu / gieo / cất kho, độ hiểm, thọ nguyên, chỗ bế quan, luyện chế, giá bán, sương mù chạy lại."
      ]
     },
     {
-     "v": "1.5.0",
+     "v": "1.7.0",
      "d": "",
      "notes": [
-      "Săn yêu chọn được cảnh giới yêu thú muốn săn (ô \"🐺 Săn yêu cảnh giới\" ở tab Lộ trình và Tứ nghệ, dùng chung): theo linh áp nơi săn như game (mặc định), hoặc chọn hẳn một cảnh giới từ Phàm Nhân tới Độ Kiếp. Có Vạn Kiếp Luyện Hư thì săn được yêu thú Luyện Hư,…",
-      "Chỉ đổi con yêu khi Tự Hành tự săn; tự bấm Săn yêu trong game vẫn như cũ. Yêu thú mạnh hơn vẫn qua kiểm an toàn (an toàn / tới ngang sức), khó quá thì bỏ nơi đó."
+      "Phần mới 👑 Tông vụ · gia vụ ở tab Tông môn cho tông chủ / gia chủ: tự xếp chức vụ trống, đứng lò xưởng mỗi năm, nhận hàng đặt làm, xử thư công trạng; tùy chọn chiêu hiền, nâng công trình khi kho dư, nghị sự theo đa số. Chạy ngầm mỗi năm hoặc bấm Làm ngay (t…"
      ]
     },
     {
@@ -1749,15 +1784,22 @@
   {
    "id": "vk_ngu_linh",
    "name": "Vạn Kiếp Ngự Linh",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "file": "mods/vk_ngu_linh.zip",
-   "mirror": "ban-cu/Van-Kiep-Ngu-Linh-v1.1.0.zip",
-   "sha256": "94e5d080a7bbeabee585c777eae89f6f1a6ab0b72fb7aa97699114e139f81260",
-   "size": 29854,
+   "mirror": "ban-cu/Van-Kiep-Ngu-Linh-v1.1.1.zip",
+   "sha256": "f9a491d041b345c9f50adc81d153c9dac4c6cf2d70f28a98941c0769c971a644",
+   "size": 30043,
    "rules": true,
    "desc": "Tăng tỉ lệ ra dòng tốt và huyết mạch (tư chất) cao cho thú ngự linh: bắt, nở trứng, nghi thức, tiến hóa. Chỉ đổi số của hệ ngự linh sẵn có, không thêm nội dung. Thú của NPC, PvP, Tỉ thí giữ nguyên luật game.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.1.1",
+     "d": "",
+     "notes": [
+      "Theo game 0.3.6a: cập nhật mã kiểm hàm tạo linh thú (game đổi tên hàm lõi sang tiếng Anh). Cần game 0.3.6 trở lên."
+     ]
+    },
     {
      "v": "1.1.0",
      "d": "",
@@ -1781,13 +1823,6 @@
       "Theo game 0.3.4b (23/12): game sửa 3 hàm mod thay (tiến hóa, hoàn tất nghi thức, dòng hiếm từ trứng quý) nên bản 1.0.1 bị game bỏ phần thay 3 hàm này. Bản này cập nhật mã kiểm, tỉ lệ của mod áp lại cho tiến hóa, nghi thức và dòng hiếm.",
       "Theo luật mới của game: con đã đạt huyết mạch cao nhất thì không bị ép ra dòng Huyết mạch (game coi là dòng vô dụng và tự đổi sang dòng hiếm khác).",
       "Cần game 0.3.4b trở lên."
-     ]
-    },
-    {
-     "v": "1.0.1",
-     "d": "",
-     "notes": [
-      "Theo bản game 16/12: cập nhật mã kiểm hàm hoàn tất nghi thức (thêm nghi thức Phục chế)."
      ]
     }
    ]

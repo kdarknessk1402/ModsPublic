@@ -5,15 +5,22 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.52.0",
+   "version": "4.52.1",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.52.0.zip",
-   "sha256": "49c11a4f92d6b308e360b87810c205826e49322c22101bb68d02c483d5941015",
-   "size": 1687590,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.52.1.zip",
+   "sha256": "896c29fc73f0954ee12d2a48421c4c1038fefc46e46e84494a5baf265dbd8010",
+   "size": 1687952,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.52.1",
+     "d": "2026-12-29",
+     "notes": [
+      "Luyện nghề cộng tu vi giảm còn 1/4 (vd Hóa Thần luyện Thần phẩm, mẻ thượng ×1: +115 tu vi)."
+     ]
+    },
     {
      "v": "4.52.0",
      "d": "2026-12-29",

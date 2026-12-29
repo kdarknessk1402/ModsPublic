@@ -726,15 +726,47 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "3.9.4",
+   "version": "3.12.0",
    "file": "mods/vk_luyen_hu.zip",
-   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.9.4.zip",
-   "sha256": "8d6a722b10afc18b6b7406b9cb1e3221bd7e87121e35b20b580bdce700f7baf9",
-   "size": 20613233,
+   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.12.0.zip",
+   "sha256": "57e663b56f4c8f0c70eae7b3ee48676c4ccc34738224f3e45305d956425e1e29",
+   "size": 20740941,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "3.12.0",
+     "d": "2026-12-29",
+     "notes": [
+      "Hỗn Nguyên Tru Tiên Trận Bàn (Nghịch Thiên, tùy chọn mặc định bật): vào nghề Trận pháp là thuộc trận đồ. Đặt ở động phủ: linh khí +1 bậc, linh dược lớn nhanh nhất, không bị quấy nhiễu. Mang trong túi: địch bị diệt ngay khi vào trận (trừ tỉ thí và thiên kiếp)."
+     ]
+    },
+    {
+     "v": "3.11.1",
+     "d": "2026-12-29",
+     "notes": [
+      "Sửa hình ô 310 món bổ sung cho đúng phẩm (vd món phẩm 2 chiếm 5–8 ô nay còn 1–3 ô như đồ gốc game); chỉ số giữ nguyên.",
+      "Món đang đặt trên kinh mạch mà hình mới không vừa chỗ cũ thì được gỡ về túi một lần, đặt lại ở trang Kinh mạch."
+     ]
+    },
+    {
+     "v": "3.11.0",
+     "d": "2026-12-29",
+     "notes": [
+      "Bí cảnh mới Thái Cổ Thú Vực (Luyện Hư → Độ Kiếp): yêu thú cổ đúng cảnh giới, Tổ điện với Lang Tổ / Hổ Tổ / Tượng Tổ / Thái Cổ Yêu Hoàng; đã hạ Yêu Hoàng Tàn Hồn thì mở thêm Mộ Yêu Hoàng.",
+      "Đồ bộ Thái Cổ Cửu Tộc: 3 bộ × 3 món cho Hợp Thể, Đại Thừa, Độ Kiếp.",
+      "Dư âm Thiên Môn thêm 17 sự kiện (tổng 30) và 9 quái mới, có Yêu Hoàng đi tuần ở Độ Kiếp."
+     ]
+    },
+    {
+     "v": "3.10.0",
+     "d": "2026-12-29",
+     "notes": [
+      "Dư âm Thiên Môn: 13 sự kiện ở Luyện Hư → Độ Kiếp theo kết cục cửa trời của game 0.3.6; Tâm Ma Kiếp mang hình người ngươi đối mặt ở cửa trời.",
+      "Vượt Cửu Cửu Thiên Kiếp thì tiên môn hiện; Tiên giới chưa mở, đợi bản cập nhật sau."
+     ]
+    },
     {
      "v": "3.9.4",
      "d": "2026-12-29",

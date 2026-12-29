@@ -5,15 +5,22 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.53.0",
+   "version": "4.54.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.53.0.zip",
-   "sha256": "91628826547f8c81a7c672ce3d006a3e91497d0e7f335d3e5695b17e779c6ea9",
-   "size": 1696593,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.54.0.zip",
+   "sha256": "72d260c0265289b0ca3de2fae172123c186b3717e5e0f4cc687b2dff95ce7b57",
+   "size": 1702435,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.54.0",
+     "d": "2026-12-29",
+     "notes": [
+      "Người quen (Nhân mạch) thêm khối Căn cốt: chọn phẩm linh căn, hệ, thể chất, tư chất cho từng người; game dùng cho tu luyện, đột phá và con cái thừa hưởng."
+     ]
+    },
     {
      "v": "4.53.0",
      "d": "2026-12-29",

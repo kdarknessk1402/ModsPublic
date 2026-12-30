@@ -1821,15 +1821,25 @@
   {
    "id": "vk_the_chat_mo_rong",
    "name": "Vạn Kiếp Thể Chất Đường Tu · Mở Rộng",
-   "version": "1.1.1",
+   "version": "1.2.0",
    "file": "mods/vk_the_chat_mo_rong.zip",
-   "mirror": "ban-cu/Van-Kiep-The-Chat-Duong-Tu-Mo-Rong-v1.1.1.zip",
-   "sha256": "cea7b0be1c9461b33486a38c7a1705609143fb76b4c344b170c7286656409894",
-   "size": 553523,
+   "mirror": "ban-cu/Van-Kiep-The-Chat-Duong-Tu-Mo-Rong-v1.2.0.zip",
+   "sha256": "100c606291c551a6ae7217ae826b55523e9207c297206c51071977ba9c515c68",
+   "size": 556367,
    "rules": true,
    "desc": "28 thể chất cho 28 đường tu, cân theo đồ gốc cùng đồ của Vạn Kiếp Luyện Hư, Đông Hoang, Make Phaptu Great Again. Khuôn kinh mạch 86 ô (rộng hơn Phàm thể của game 25% trở lên ở mọi cảnh giới, có Luyện Hư thì nới tiếp tới 122 ô).",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.2.0",
+     "d": "",
+     "notes": [
+      "Cuồng Đao Bá Thể (Đao tu): game 0.3.6e có đao nộ: chiêu đao mạnh thêm theo máu đã mất và sát thương đã chịu (phần lọt qua thuẫn). Thể chất bỏ hộ thể (thuẫn nuốt mất nộ), khí huyết 35% → 30%, uy Kim 6% → 12%, thêm nét trận *đao đánh trúng hồi 2% khí huyết* (…",
+      "Phù Lục Linh Thể (Phù tu): dùng đặc tính phù mới của game: uy lực phù +10%, tờ phù đầu mỗi lượt không tốn linh lực (thay uy Hỏa 10% và đan trận 10%), khí huyết 30% → 25%.",
+      "Cửu Cung Trận Thể (Trận tu): dùng đặc tính trận mới của game: bày thêm 1 trận, trận nhãn +20% khí huyết (thay uy Kim 10%), khí huyết 30% → 27%, kháng hiệu ứng 15% → 10%.",
+      "Đã kiểm với game 0.3.6a và 0.3.6e: 46 thể chất qua bộ kiểm nội dung của game, vào trận và Phòng tập không lỗi. Mã thể chất giữ nguyên, kiếp đang chơi tự nhận số mới."
+     ]
+    },
     {
      "v": "1.1.1",
      "d": "",

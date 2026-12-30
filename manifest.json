@@ -1,19 +1,28 @@
 {
  "name": "Vạn Kiếp Mods",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "mods": [
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.54.1",
+   "version": "4.54.2",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.54.1.zip",
-   "sha256": "f4e67c45872ab92af71b9c6b560c88769e33c4fb5720ad16ce2230b936ee45eb",
-   "size": 1708695,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.54.2.zip",
+   "sha256": "81ed28244f64ffd064d1430fc02ed684de704b062e82f32ebb41efcbdc795a2d",
+   "size": 1713935,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.54.2",
+     "d": "2026-12-30",
+     "notes": [
+      "Hợp game 0.3.6d / 0.3.6e.",
+      "Kiếp mang thể chất riêng của Đa Năng: trang Linh căn & thể chất cảnh báo và có nút đổi sang thể chất của game trước khi gỡ; vào game nhắc một lần mỗi kiếp.",
+      "Lá chắn nay bật cả khi Đa Năng bị gỡ hẳn (Hub / màn Mods), không chỉ khi tắt, để kiếp vẫn nạp được."
+     ]
+    },
     {
      "v": "4.54.1",
      "d": "2026-12-29",
@@ -696,15 +705,31 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.97.0",
+   "version": "8.97.2",
    "file": "mods/vk_tro_ly.zip",
-   "mirror": "ban-cu/vk-tro-ly-8.97.0.zip",
-   "sha256": "fa20afe7d6c9cf8f8a92f08f444588a0c60a73e07733d4bd2b03664c16fe3e57",
-   "size": 1984416,
+   "mirror": "ban-cu/vk-tro-ly-8.97.2.zip",
+   "sha256": "46726e7bc930d94b8393e91276f344ce3df7f2bc859f48f27c5af18127ca9d96",
+   "size": 1986922,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.97.2",
+     "d": "",
+     "notes": [
+      "Mọi nhắc việc và gợi ý nay mặc định tắt, ai cần thì tự bật: danh sách \"Việc nên làm ngay\" và báo nổi (đạo chướng, đủ tu vi đột phá, linh điền, cơ duyên sắp hết hạn, món muốn có, gợi ý trong trận…), dòng \"Được / Mất\" dưới lựa chọn sự kiện, ghim trên bản đồ g…",
+      "Bật lại ở cuối tab Tổng quan → Chọn loại nhắc / gợi ý (có nút Bật hết / Tắt hết); dòng Được / Mất và ghim bản đồ bật ở chỗ cũ trong phần cài đặt cuối tab Tổng quan. Loại nào bạn đã tự bật từ trước vẫn giữ."
+     ]
+    },
+    {
+     "v": "8.97.1",
+     "d": "",
+     "notes": [
+      "Tab Trận, thẻ Trận bàn & phù nên mang nay thử đủ mọi trận bàn và phù dùng được ở cảnh giới của bạn. Trước đây chỉ thử 60 món đầu danh sách; game 0.3.6d / 0.3.6e thêm nhiều phù nên các món mạnh như Thái Hư Độn Phù, Phản Chấn Phù bị sót khỏi bảng. Mục Trận bà…",
+      "Kiểm với game 0.3.6d / 0.3.6e: thử đánh quái, Tự chiến đấu (đánh thử & so cách đặt, đọc đúng cài đặt kiểu mới của game), đánh thử boss Thiên Môn, độ mạnh chung đều chạy đúng."
+     ]
+    },
     {
      "v": "8.97.0",
      "d": "",
@@ -724,39 +749,29 @@
       "Chuỗi truyện mới của 0.3.6 (Thiên Môn, Bách tộc, Vô Thiên Họa Cảnh, Vực sâu, Miếu thần, Huyền Vũ, Hòa ước) đang mở tới bước nào.",
       "Đánh thử boss mới bằng trận thật với kinh mạch đang xếp."
      ]
-    },
-    {
-     "v": "8.95.0",
-     "d": "",
-     "notes": [
-      "Game 0.3.6 đổi tên các file và hàm lõi sang tiếng Anh (vd `kinh_mach.taoKinhMach` → `meridians.createMeridians`), nên tool cũ không đọc được lõi và đứng ở \"Đang chuẩn bị…\". Tool giờ tra qua lớp dịch tên cũ → mới của game (`tuTien.core`, `tuTien.src`), đủ hà…",
-      "Vẫn chạy trên game 0.3.5."
-     ]
-    },
-    {
-     "v": "8.94.0",
-     "d": "",
-     "notes": [
-      "Phong cách \"Theo mẫu của tôi\" có thêm:",
-      "Dồn món chính: tick rồi chọn 1–4 món chính (★ món chính + tối đa 3 món phụ) ở ô Món chính hiện ra. Kinh mạch được xếp để dồn hệ số cho chiêu của các món đó (dựng sẵn điểm xuất phát như phong cách Dồn món chính) mà vẫn giữ đủ số chiêu theo mẫu. Ở cảnh giới c…",
-      "Ưu tiên tối đa (tick bao nhiêu cũng được): Hộ thể (tới trần của game), Khí huyết, Linh lực, Thân pháp, Sát thương chiêu công. Số chiêu theo mẫu vẫn được giữ trước; bảng So với mẫu hiện các chỉ số đạt được.",
-      "Dùng chung cho mọi nơi chọn \"Theo mẫu của tôi\" (Kinh mạch, Lộ trình, nhiều bộ)."
-     ]
     }
    ]
   },
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "3.12.0",
+   "version": "3.12.1",
    "file": "mods/vk_luyen_hu.zip",
-   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.12.0.zip",
-   "sha256": "57e663b56f4c8f0c70eae7b3ee48676c4ccc34738224f3e45305d956425e1e29",
-   "size": 20740941,
+   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.12.1.zip",
+   "sha256": "763b5e2050d2ec731202d96fd336caf9d65d163010f9546ed4a53be30fbc30c0",
+   "size": 20741787,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "3.12.1",
+     "d": "2026-12-30",
+     "notes": [
+      "Hợp game 0.3.6d / 0.3.6e.",
+      "Phòng tập mới của game: Đạo Cơ không đưa Hóa Thân vào trận tập, không tính đòn và thuần thục Lĩnh vực ở đây."
+     ]
+    },
     {
      "v": "3.12.0",
      "d": "2026-12-29",

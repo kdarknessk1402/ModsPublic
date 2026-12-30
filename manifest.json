@@ -5,15 +5,23 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.54.2",
+   "version": "4.55.1",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.54.2.zip",
-   "sha256": "81ed28244f64ffd064d1430fc02ed684de704b062e82f32ebb41efcbdc795a2d",
-   "size": 1713935,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.55.1.zip",
+   "sha256": "8269632b1a85906f82d85342bdf218e1234bfea28a51c634ae9803d82392a1ea",
+   "size": 1718083,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.55.1",
+     "d": "2026-12-30",
+     "notes": [
+      "Thêm sẵn ba dụng cụ nghề phẩm Nghịch Thiên (như Hỗn Nguyên Đan Đỉnh của game, luyện được mọi phẩm): Hồng Mông Bảo Đỉnh (luyện bảo), Tạo Hóa Phù Bút (chế phù), Vạn Tượng Trận Bút (trận pháp).",
+      "Lấy bằng Thêm vật phẩm ở trang Thiên phú & khởi đầu (gõ tên); món theo kiếp như dị bảo của game."
+     ]
+    },
     {
      "v": "4.54.2",
      "d": "2026-12-30",

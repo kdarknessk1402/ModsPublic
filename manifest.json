@@ -1821,15 +1821,23 @@
   {
    "id": "vk_the_chat_mo_rong",
    "name": "Vạn Kiếp Thể Chất Đường Tu · Mở Rộng",
-   "version": "1.2.0",
+   "version": "1.2.1",
    "file": "mods/vk_the_chat_mo_rong.zip",
-   "mirror": "ban-cu/Van-Kiep-The-Chat-Duong-Tu-Mo-Rong-v1.2.0.zip",
-   "sha256": "100c606291c551a6ae7217ae826b55523e9207c297206c51071977ba9c515c68",
-   "size": 556367,
+   "mirror": "ban-cu/Van-Kiep-The-Chat-Duong-Tu-Mo-Rong-v1.2.1.zip",
+   "sha256": "a4128ced71d98db1114b6e8fca4749f79cdac68327cf814b1e1c0be9197df3ba",
+   "size": 558223,
    "rules": true,
    "desc": "28 thể chất cho 28 đường tu, cân theo đồ gốc cùng đồ của Vạn Kiếp Luyện Hư, Đông Hoang, Make Phaptu Great Again. Khuôn kinh mạch 86 ô (rộng hơn Phàm thể của game 25% trở lên ở mọi cảnh giới, có Luyện Hư thì nới tiếp tới 122 ô).",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.2.1",
+     "d": "",
+     "notes": [
+      "U Ảnh Sát Thể (Thích khách): nét trận *né được đòn → chiêu kế +10%* đổi thành *đánh trúng kẻ mang Huyết ấn → chiêu kế +12%*. Đồ Thích khách của game đặt và kích Huyết ấn rất nhiều (67 món đặt ấn, 34 món kích ấn), nên thể chất ăn khớp hơn.",
+      "Mị Cốt Thể (Hợp hoan): game 0.3.6e đổi Mị Ấn thành tầng mê hoặc (Mị thuật: đủ tầng thì Khuynh tâm, chiêu Hợp hoan hái ấn để hồi máu). Bỏ nét cướp thế lợi cũ, thay bằng *đánh trúng kẻ đã dính Mị Ấn → chiêu công kế +15%* và *mỗi lần ấn được kích / hái → hồi 4…"
+     ]
+    },
     {
      "v": "1.2.0",
      "d": "",
@@ -1854,15 +1862,6 @@
       "Thêm 18 thể chất gốc của game làm lại cho bản Mở Rộng (mã `the_chat.vk_the_chat_mo_rong_goc_<tên>`, tên thêm “· Mở Rộng”): Bách Thảo, Thiết cốt, Kiếm cốt, Hoang Cổ, Cửu Âm, Âm Hồn, Huyền Vũ, Liệt Dương, Vạn Độc, Cửu U, Thú Tâm, Tử Lôi, Thanh Phong, Nhược Th…",
       "Giữ hình khuôn, số huyệt, hệ, nét trận, kim đan; khuôn rộng hơn khuôn gốc 25% ở mọi cảnh giới; bỏ phản phệ, ép băng / ép ám và điểm trừ; cân 100 điểm như 28 thể chất đường tu. Kiếm cốt vẫn kinh lộ 7 (×1,7).",
       "28 thể chất đường tu giữ nguyên. Mở chọn ở Thiên mệnh áp cho cả 46 thể chất."
-     ]
-    },
-    {
-     "v": "1.0.0",
-     "d": "",
-     "notes": [
-      "Bản đầu: 28 thể chất cho 28 đường tu theo đồ gốc + đồ mod Luyện Hư, Đông Hoang, Pháp tu (khuôn 86 ô, có Luyện Hư thì nới tới 122 ô), mỗi thể chất 100 điểm, khuôn kinh mạch riêng theo đường, cài được bằng link mà không cần Đa Năng.",
-      "Hệ đã rà theo đồ của từng đường: Nhạc tu Thiên Mộc, Quỷ tu Thiên Thủy (uy Thủy + Băng), Hợp hoan Thiên Thủy, Ma tu uy phụ Kim, Băng tu uy Thủy 20% + Băng 10%, Thích khách uy Kim + Phong.",
-      "Mở chọn ở Thiên mệnh kiếp mới (tắt được trong tùy chọn mod)."
      ]
     }
    ]

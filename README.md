@@ -36,7 +36,7 @@ Có bản mới thì Hub báo khi vào game; mở bảng Hub để xem nội dun
 | Vạn Kiếp Mượt | 1.0.2 | Kdarknessk | không |
 | Vạn Kiếp Tự Hành | 1.8.0 | Kdarknessk | có |
 | Vạn Kiếp Thể Chất Đường Tu | 1.0.1 | Kdarknessk | có |
-| Vạn Kiếp Thể Chất Đường Tu · Mở Rộng | 1.2.0 | Kdarknessk | có |
+| Vạn Kiếp Thể Chất Đường Tu · Mở Rộng | 1.2.1 | Kdarknessk | có |
 | Vạn Kiếp Balance 0.3.3 | 1.1.0 | Kdarknessk | có |
 | Vạn Kiếp Ngự Linh | 1.1.1 | Kdarknessk | có |
 

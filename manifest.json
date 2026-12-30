@@ -5,15 +5,23 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.55.1",
+   "version": "4.56.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.55.1.zip",
-   "sha256": "8269632b1a85906f82d85342bdf218e1234bfea28a51c634ae9803d82392a1ea",
-   "size": 1718083,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.56.0.zip",
+   "sha256": "771185d4bfe29cc5049980a8f4700cafb7ec93a8e105e7740848608a3232e22f",
+   "size": 1720264,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.56.0",
+     "d": "2026-12-30",
+     "notes": [
+      "Hợp game 0.3.6g (đã kiểm mọi hàm Đa Năng thay).",
+      "Thêm vật phẩm: đan đột phá có bản Cực phẩm (Trúc Cơ Đan, Kết Kim Đan, Dưỡng Anh Đan, Thiên Nhất Đan) có hạng Cực phẩm · đủ 3 chủ dược: thêm đúng viên Cực phẩm như luyện cùng đủ ba vị chủ dược nguyên vẹn (+15% tỉ lệ, +45% cơ hội lên phẩm đạo cơ, số của game)."
+     ]
+    },
     {
      "v": "4.55.1",
      "d": "2026-12-30",
@@ -763,11 +771,11 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "3.12.2",
+   "version": "3.12.3",
    "file": "mods/vk_luyen_hu.zip",
-   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.12.2.zip",
-   "sha256": "ad1c08f9e5fb8eea37bbe5aaf2da6dbbfaa783af04cf70d6a2e6903b35fa88be",
-   "size": 20742348,
+   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.12.3.zip",
+   "sha256": "3e8de91681b1c7cd8821ea66a5b6b1025755c3655d40561cbc763de7bcc89d05",
+   "size": 20742743,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",

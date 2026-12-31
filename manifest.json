@@ -1319,15 +1319,23 @@
   {
    "id": "van_kiep_luyen_nguc",
    "name": "Vạn Kiếp Luyện Ngục",
-   "version": "1.2.0",
+   "version": "1.2.1",
    "file": "mods/van_kiep_luyen_nguc.zip",
-   "mirror": "ban-cu/Van-Kiep-Luyen-Nguc-v1.2.0.zip",
-   "sha256": "a0723119bd4a514f20741e6e4a380e2854ea89204f338887c64838f7d7e9beca",
-   "size": 85247,
+   "mirror": "ban-cu/Van-Kiep-Luyen-Nguc-v1.2.1.zip",
+   "sha256": "51a8319e9ac23d73d86660608f70a2a2ce6e1db7627f7aadfaec6baa5d909327",
+   "size": 85587,
    "rules": true,
    "desc": "Tăng độ khó và chiều sâu cho quái (trí khôn, đồ, tinh anh biến dị mang đặc tính của game) và Lò luyện boss tự thiết kế, đánh thật có thưởng. Mặc định tắt. Là mod đổi luật nên Tỉ thí tạm khoá khi bật.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.2.1",
+     "d": "2026-12-31",
+     "notes": [
+      "Sửa lỗi mod không khởi động được sau khi đã tạo đối thủ Vô Nhai Uyên rồi tải lại trang. Đối thủ đã tạo vẫn giữ.",
+      "Đã kiểm trên bản game 0.3.7."
+     ]
+    },
     {
      "v": "1.2.0",
      "d": "2026-12-31",

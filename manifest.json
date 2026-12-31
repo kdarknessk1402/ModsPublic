@@ -1,19 +1,27 @@
 {
  "name": "Vạn Kiếp Mods",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "mods": [
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.56.0",
+   "version": "4.56.1",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.56.0.zip",
-   "sha256": "771185d4bfe29cc5049980a8f4700cafb7ec93a8e105e7740848608a3232e22f",
-   "size": 1720264,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.56.1.zip",
+   "sha256": "5c677392e95a30a34171b595cc013b7ed7be09595ab7e2c143e4f70e535e1872",
+   "size": 1722072,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.56.1",
+     "d": "2026-12-31",
+     "notes": [
+      "Tạo mới: có mod Luyện Hư thì ô Cảnh giới (linh dược / nguyên liệu, đan dược, đan tu luyện, dị hỏa, bí kíp, pháp khí / công pháp) và Cảnh giới sử dụng khi sửa món có thêm Luyện Hư, Hợp Thể, Đại Thừa, Độ Kiếp.",
+      "Không cài Luyện Hư thì như cũ (tới Hóa Thần); món cảnh giới Luyện Hư trở lên cần Luyện Hư còn bật."
+     ]
+    },
     {
      "v": "4.56.0",
      "d": "2026-12-30",

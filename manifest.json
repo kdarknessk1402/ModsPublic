@@ -1319,15 +1319,23 @@
   {
    "id": "van_kiep_luyen_nguc",
    "name": "Vạn Kiếp Luyện Ngục",
-   "version": "1.1.4",
+   "version": "1.2.0",
    "file": "mods/van_kiep_luyen_nguc.zip",
-   "mirror": "ban-cu/Van-Kiep-Luyen-Nguc-v1.1.4.zip",
-   "sha256": "a6ff12eeab328d199ed7723f6b6274c75d054324c5b4bc3219ee38e1ba1816b0",
-   "size": 74178,
+   "mirror": "ban-cu/Van-Kiep-Luyen-Nguc-v1.2.0.zip",
+   "sha256": "a0723119bd4a514f20741e6e4a380e2854ea89204f338887c64838f7d7e9beca",
+   "size": 85247,
    "rules": true,
    "desc": "Tăng độ khó và chiều sâu cho quái (trí khôn, đồ, tinh anh biến dị mang đặc tính của game) và Lò luyện boss tự thiết kế, đánh thật có thưởng. Mặc định tắt. Là mod đổi luật nên Tỉ thí tạm khoá khi bật.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.2.0",
+     "d": "2026-12-31",
+     "notes": [
+      "Tab Vô Nhai Uyên (công tắc riêng): quét từ tầng … tới tầng …, chụp đúng đội quái game dựng cho tầng (khuôn, cảnh giới, điểm cường hoá, trí khôn, đồ, chiêu) và đánh như phòng tập — không thưởng, thua không mất gì.",
+      "Quái giữ đúng luật game gốc: độ khó và tinh anh biến dị của Luyện Ngục không áp vào trận này."
+     ]
+    },
     {
      "v": "1.1.4",
      "d": "2026-12-29",

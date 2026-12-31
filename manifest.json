@@ -745,15 +745,24 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.97.2",
+   "version": "8.97.3",
    "file": "mods/vk_tro_ly.zip",
-   "mirror": "ban-cu/vk-tro-ly-8.97.2.zip",
-   "sha256": "46726e7bc930d94b8393e91276f344ce3df7f2bc859f48f27c5af18127ca9d96",
-   "size": 1986922,
+   "mirror": "ban-cu/vk-tro-ly-8.97.3.zip",
+   "sha256": "08cb1a09371b91a42bc3acb1288f47e0860e54780e17032f72ba1f2a7c3da550",
+   "size": 1989470,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "8.99.2",
+     "d": "",
+     "notes": [
+      "Tab Dị hỏa: mỗi lần thôn phệ ghi thêm xác suất chết tính cả (bại × phản phệ chết) và lần này sẽ thành / bại / hai lửa cắn xé / chết theo số game đã gieo sẵn; có đan khắc hệ trong túi thì thêm dòng tỉ lệ khi uống đan.",
+      "Luyện hóa: lửa phẩm Tiên / Thần ghi rõ nếu thua hỏa linh lần này thì có chết không, và uống đan khắc hệ có tránh được không.",
+      "Đầu tab ghi các số gieo sẵn và cách game dùng. Chỉ đọc, không đổi save."
+     ]
+    },
     {
      "v": "8.97.2",
      "d": "",
@@ -776,18 +785,6 @@
      "notes": [
       "Dòng \"Được / Mất\" dưới lựa chọn sự kiện không còn làm game đứng hình. Trước đây Trợ lý dò độ hiểm của mọi trận trong sự kiện cùng một lúc, có trận dò tới hai ba lần, lại bắt game dò thêm một lượt khi dựng khung. Nay mỗi trận chỉ dò một lần, dùng lại kết quả…",
       "Tab Thiên Môn có mục Hướng dẫn từng bước: biết chuyện cửa trời, cách mở và định từng khóa ở năm nước (bắt đầu ở đâu, đánh gì, lựa chọn nào cho còn nguyên / trong tay / vỡ), chuỗi phụ mở thêm lựa chọn, chọn phe và điều kiện từng phe, xuống điện, bảng lựa chọ…"
-     ]
-    },
-    {
-     "v": "8.96.0",
-     "d": "",
-     "notes": [
-      "Tab mới Thiên Môn (nhóm Bản đồ / trang Đi đâu) cho hồi kết của game 0.3.6:",
-      "Tình hình: vết rạn phong ấn, còn khoảng bao nhiêu năm Thiên Môn hiện hẳn, phe đã chọn, thế cục đang diễn; đã ngã ngũ thì kết cục nào, có đi qua cửa được không.",
-      "Năm khóa cửa trời: khóa ở nước nào, còn nguyên / đã vỡ / trong tay bạn, manh mối, chuỗi truyện của khóa đang ở bước nào; khóa chưa định thì tỉ lệ game tự định lúc ngã ngũ.",
-      "Chín kết cục: lựa chọn nào dẫn tới kết nào, điều kiện (đọc thẳng nội dung game) và đã đủ chưa theo save lúc xem; kết đã đạt ở kiếp trước có dấu ✓.",
-      "Chuỗi truyện mới của 0.3.6 (Thiên Môn, Bách tộc, Vô Thiên Họa Cảnh, Vực sâu, Miếu thần, Huyền Vũ, Hòa ước) đang mở tới bước nào.",
-      "Đánh thử boss mới bằng trận thật với kinh mạch đang xếp."
      ]
     }
    ]

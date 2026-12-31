@@ -5,15 +5,23 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.56.2",
+   "version": "4.56.5",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.56.2.zip",
-   "sha256": "ca710d807df634ddf508f6956cdb626d7b25b8ed34819d342abd07c2ba53ca29",
-   "size": 1723949,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.56.5.zip",
+   "sha256": "450754db5c3fab3b13d684554e064d59099bef193e710ce9383f2f194f0a3180",
+   "size": 1725238,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.56.5",
+     "d": "2026-12-31",
+     "notes": [
+      "Tăng sát thương / hút máu cho đệ (món tự tạo) chạy lại trên game 0.3.6h: game đổi tên hàm tính sát thương (satThuong → computeDamage) và đổi mã hàm đánh, nên trước đây tăng sát thương mất tác dụng và hút máu bị game bỏ (thông báo \"bỏ thay danh\").",
+      "Số sát thương dự kiến của đệ cũng tính phần tăng; không áp dụng khi tỉ thí."
+     ]
+    },
     {
      "v": "4.56.2",
      "d": "2026-12-31",

@@ -5,15 +5,23 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.56.5",
+   "version": "4.56.6",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.56.5.zip",
-   "sha256": "450754db5c3fab3b13d684554e064d59099bef193e710ce9383f2f194f0a3180",
-   "size": 1725238,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.56.6.zip",
+   "sha256": "ecb63926cb01c7fb4a26ac6cbe2a207e0989da614db193395b59c70ab28e9cc4",
+   "size": 1729887,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.56.6",
+     "d": "2026-12-31",
+     "notes": [
+      "Khảo Thí → đột phá: thêm ô Dị hỏa: luôn thôn phệ thành công (tỉ lệ 100%, thành như luật game) và Dị hỏa: không chết khi phản phệ (thôn phệ hỏng / luyện hóa thua vẫn bị phản phệ nhưng không chết).",
+      "Lưu theo trình duyệt, mặc định tắt, không ghi save."
+     ]
+    },
     {
      "v": "4.56.5",
      "d": "2026-12-31",

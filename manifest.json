@@ -5,15 +5,23 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.56.6",
+   "version": "4.57.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.56.6.zip",
-   "sha256": "ecb63926cb01c7fb4a26ac6cbe2a207e0989da614db193395b59c70ab28e9cc4",
-   "size": 1729887,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.57.0.zip",
+   "sha256": "f3faf9ba9bf49d7458089ab02eef0fbeb027d1c2cebf8c947d9eef0b387ad817",
+   "size": 1751810,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.57.0",
+     "d": "2026-12-31",
+     "notes": [
+      "Món mới Túi Thao Thiết: trữ vật phẩm Nghịch Thiên, Phàm Nhân đeo được, 200 ô, không tác dụng gì khác.",
+      "Đan mới Yên đan: chỉ để cho Túi Thao Thiết ăn, mỗi viên túi giãn thêm 10 ô (giữ theo kiếp). Hai món lấy bằng Đa Năng (thêm vật phẩm)."
+     ]
+    },
     {
      "v": "4.56.6",
      "d": "2026-12-31",
@@ -1791,30 +1799,30 @@
   {
    "id": "vk_tu_hanh",
    "name": "Vạn Kiếp Tự Hành",
-   "version": "1.8.0",
+   "version": "1.8.2",
    "file": "mods/vk_tu_hanh.zip",
-   "mirror": "ban-cu/Van-Kiep-Tu-Hanh-v1.8.0.zip",
-   "sha256": "9cfc472726e725ae59e55b60cebf6c727585c81dc226191d46cad9134f73d499",
-   "size": 184698,
+   "mirror": "ban-cu/Van-Kiep-Tu-Hanh-v1.8.2.zip",
+   "sha256": "57a07c04e2fb74d1183e75b3ab91813d70439b4904e84d2f497309d76ca94eea",
+   "size": 190746,
    "rules": true,
    "desc": "Tự làm các việc lặp lại của một vòng tu luyện.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
     {
-     "v": "1.8.0",
+     "v": "1.8.2",
      "d": "",
      "notes": [
-      "Báo chuyện Thiên Môn (game 0.3.6): khóa cửa trời ở nước nào vừa vỡ / còn nguyên / về tay bạn, thế cục cửa trời mới (Thiên Môn hiện, biển rút lộ điện…), chuỗi Thiên Môn và chuỗi các khóa sang bước mới (kèm gợi ý bước), kết cục ngã ngũ. Chỉ báo, không tự đi c…",
-      "Bật / tắt ở tab 👪 Người thân (mặc định bật).",
-      "Có sổ tay trong tab Wiki mod của Trợ lý Vạn Kiếp."
+      "Lộ trình không chọn nơi còn bị mây phủ nữa (game đổi tên hàm kiểm tra sương mù nên Tự Hành không nhận ra, nhân vật mới hay bị dừng ở chặng đầu với lỗi \"Nơi đó còn bị mây phủ\")."
      ]
     },
     {
-     "v": "1.7.1",
+     "v": "1.8.1",
      "d": "",
      "notes": [
-      "Chạy đúng trên game 0.3.6 (game đổi tên các hàm lõi sang tiếng Anh): mod tra hàm qua lớp dịch tên của game. Linh điền tự thu / gieo / cất kho, độ hiểm, thọ nguyên, chỗ bế quan, giá bán, sương mù chạy lại.",
-      "Tab ⚗ Tứ nghệ: lại tính đúng số món mỗi mẻ, tỉ lệ thành / hỏng theo lò nơi đang đứng và nhận đúng phụ liệu hợp lệ (lò luyện của game chuyển chỗ từ bản 0.3.5)."
+      "Sửa lộ trình chạy lâu hơn số năm đã chọn (lập 3 năm, chạy gần 6 năm): trước đây mỗi nơi chỉ tính 0,05 năm dù hái thuốc (thường kèm một trận với kẻ canh giữ) mất 0,1–0,2 năm, mỗi lượt săn yêu cũng tốn thời gian. Nay tính cả thời gian làm ở từng nơi, nên lộ t…",
+      "Mod tự đo thời gian thật mỗi lần chạy (đi đường so với dự tính — gồm cả bị chặn giữa đường —, hái thuốc, mỗi lượt săn, diễn, về động phủ) và dùng trung bình cho lần lập sau.",
+      "Bấm chạy mà lộ trình đã cũ (đang đứng chỗ khác hoặc năm game đã trôi) thì mod hỏi trước, gợi ý lập lại.",
+      "Nhật ký mỗi chặng ghi \"đã dùng / dự tính\"; hết giờ cho lượt chạy thì ghi còn mấy chặng chưa xong."
      ]
     },
     {

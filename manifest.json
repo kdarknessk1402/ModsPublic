@@ -1,19 +1,27 @@
 {
  "name": "Vạn Kiếp Mods",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "mods": [
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.57.0",
+   "version": "4.57.1",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.57.0.zip",
-   "sha256": "f3faf9ba9bf49d7458089ab02eef0fbeb027d1c2cebf8c947d9eef0b387ad817",
-   "size": 1751810,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.57.1.zip",
+   "sha256": "e6baf87014df5302d1ff8adc6efbe21152593dbb86b4430ac9c0bd0484969fda",
+   "size": 1756164,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.57.1",
+     "d": "2027-01-01",
+     "notes": [
+      "Khảo Thí: thêm ô Chợ thoáng — không ngập chợ (bán bao nhiêu giá cũng không tụt, không bị từ chối thu, giá mua không bị đẩy) và tiệm không giới hạn vốn (chợ thôn, Vạn Bảo, cả hầu cận bán hộ).",
+      "Giá theo tiệm và tồn kho khi mua vẫn như game. Lưu theo trình duyệt, mặc định tắt, không ghi save."
+     ]
+    },
     {
      "v": "4.57.0",
      "d": "2026-12-31",

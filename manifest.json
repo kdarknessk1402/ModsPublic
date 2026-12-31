@@ -2017,14 +2017,21 @@
  "hub": {
   "id": "vk_hub",
   "name": "Vạn Kiếp Hub",
-  "version": "1.1.3",
+  "version": "1.1.4",
   "file": "hub/van-kiep-hub.zip",
-  "mirror": "ban-cu/Van-Kiep-Hub-v1.1.3.zip",
-  "sha256": "ed9e67854e442a7731555842145b5e7cfbe43bb02f963ad148ccc785414f6223",
-  "size": 32389,
+  "mirror": "ban-cu/Van-Kiep-Hub-v1.1.4.zip",
+  "sha256": "552b8a83d37873c67658a0187e60e05f0478fd218d6c0d3cd6d44d16ab85b462",
+  "size": 33612,
   "rules": false,
   "desc": "Cài, cập nhật và gỡ các mod trong danh sách này.",
   "changes": [
+   {
+    "v": "1.1.4",
+    "d": "2026-12-31",
+    "notes": [
+     "Thêm ô Báo bản mới khi vào game ở đầu bảng Hub: bỏ tick thì vào game không hiện hộp thông báo bản mới nữa (hợp khi chơi bản game cũ). Bản mới vẫn ghi trong bảng Hub và ô Hub trên thanh dock. Lưu theo trình duyệt, mặc định vẫn báo như cũ."
+    ]
+   },
    {
     "v": "1.1.3",
     "d": "2026-12-25",

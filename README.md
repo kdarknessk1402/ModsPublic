@@ -32,7 +32,7 @@ Có bản mới thì Hub báo khi vào game; mở bảng Hub để xem nội dun
 | Nhẫn Trữ Vật Vạn Ô | 1.2.1 | Kdarknessk, Vĩnh Sinh Giả | có |
 | VK Mod Gọn | 1.0.3 | Kdarknessk | không |
 | Tự Trồng Trọt — Trận Bàn Dục Linh | 0.4.1 | RienTheCat | có |
-| Vạn Kiếp Tỉ Lệ Đột Phá | 1.2.2 | Kdarknessk | không |
+| Vạn Kiếp Tỉ Lệ Đột Phá | 1.2.3 | Kdarknessk | không |
 | Vạn Kiếp Mượt | 1.0.2 | Kdarknessk | không |
 | Vạn Kiếp Tự Hành | 1.8.0 | Kdarknessk | có |
 | Vạn Kiếp Thể Chất Đường Tu | 1.0.1 | Kdarknessk | có |

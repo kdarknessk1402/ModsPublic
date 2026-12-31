@@ -1706,15 +1706,22 @@
   {
    "id": "vk_ti_le_dot_pha",
    "name": "Vạn Kiếp Tỉ Lệ Đột Phá",
-   "version": "1.2.2",
+   "version": "1.2.3",
    "file": "mods/vk_ti_le_dot_pha.zip",
-   "mirror": "ban-cu/Van-Kiep-Ti-Le-Dot-Pha-v1.2.2.zip",
-   "sha256": "a06aa12f5ded5bb7d2c6cfbd770868a9e04bb557af8fb4cf2a228163d474fe08",
-   "size": 65221,
+   "mirror": "ban-cu/Van-Kiep-Ti-Le-Dot-Pha-v1.2.3.zip",
+   "sha256": "ed8dbf026c2e587e6c04c61edb216c65ef94a52ff1349262a4f68704e82da5ca",
+   "size": 72726,
    "rules": false,
    "desc": "Xem tỉ lệ đột phá và trùng kết bằng con số % như bảng Đột phá của game, giải thích từng dòng cộng / trừ, gợi ý cách nâng tỉ lệ (đan, thiêu đốt, trận bàn, chữa thương, công pháp…) kèm số gieo đang chờ: số gieo nhỏ hơn tỉ lệ thì thành. Soi luôn lần này bại thì ra sao: chết, tẩu hỏa, tụt cảnh hay chỉ hao tu vi. Có bảng mọi cảnh giới. Chỉ đọc, không đổi save.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.2.3",
+     "d": "",
+     "notes": [
+      "Thêm mục Dị hỏa: tỉ lệ thôn phệ dị hỏa, mức chết khi bại (phản phệ) và biết trước lần thôn phệ tới thành hay chết; mức chết khi luyện hóa thua. Đúng luật game 0.3.6h."
+     ]
+    },
     {
      "v": "1.2.2",
      "d": "",
@@ -1735,13 +1742,6 @@
      "notes": [
       "Phẩm chất nếu thành, đúng theo lựa chọn. Game định sẵn phẩm (đạo cơ, kim đan mấy phẩm, loại anh, loại thần) theo hạt giống kiếp và tháng xong xung kích, nhưng bảng Đột phá chỉ ghi khoảng \"Hạ – Thượng\". Nay dòng Phẩm chất nếu thành trong bảng Đột phá của gam…",
       "Giao diện dễ dùng hơn (bộ QoL chung): gõ trong ô nhập không làm game nhảy phím tắt; trên điện thoại nút / ô chọn to hơn, ô nhập chữ 16px (không bị phóng to khi gõ); nhớ mục mở / đóng; nút ? hướng dẫn ngắn ở đầu bảng."
-     ]
-    },
-    {
-     "v": "1.1.3",
-     "d": "",
-     "notes": [
-      "Mục thu gọn Chi tiết cách game tính có thêm bảng nếu bại thì khả năng ra từng kết cục (chết / tẩu hỏa / tụt cảnh / hao tu vi) cho từng lần đột phá còn lại, theo độ khó và thương thế hiện tại; từ Nguyên Anh có thêm hàng \"nếu thua trận tâm ma\". Kèm khả năng c…"
      ]
     }
    ]

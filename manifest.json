@@ -5,15 +5,23 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.59.1",
+   "version": "4.60.3",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.59.1.zip",
-   "sha256": "7865608e3a6360cddc221efd7a3cec63b6555e986cacfb3492cd754873f24327",
-   "size": 1779582,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.60.3.zip",
+   "sha256": "506887adad81039a32c5deedddca416e109207f5af8dc9f781327b98decc70fc",
+   "size": 1785407,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.60.3",
+     "d": "2027-01-01",
+     "notes": [
+      "Nút 🎨 Theme → Trang game có thêm hai theme tối dịu mắt: Đêm Trà (nền nâu trà ấm, chữ màu giấy cũ) và Đêm Trà Sáng (cùng kiểu nhưng sáng hơn rõ). Chữ chính tương phản khoảng 11–12:1, tranh ảnh giữ màu.",
+      "Bảng 🎨 Theme trên điện thoại tự vừa khung và vuốt được bên trong."
+     ]
+    },
     {
      "v": "4.59.1",
      "d": "2027-01-01",

@@ -1,6 +1,6 @@
 # Vạn Kiếp Mods
 
-Mod cho game Vạn Kiếp Tu Tiên, cài và cập nhật qua **Vạn Kiếp Hub** 1.1.4.
+Mod cho game Vạn Kiếp Tu Tiên, cài và cập nhật qua **Vạn Kiếp Hub** 1.1.5.
 
 ## Cài đặt
 
@@ -15,30 +15,30 @@ Có bản mới thì Hub báo khi vào game; mở bảng Hub để xem nội dun
 
 ## Danh sách mod
 
-| Mod | Bản | Tác giả | Đổi luật (khóa Tỉ thí khi bật) |
-|---|---|---|---|
-| Vạn Kiếp Đa Năng (nút nổi) | 4.59.0 | Kdarknessk, Vĩnh Sinh Giả | có |
-| Trợ lý Vạn Kiếp | 8.98.1 | Kdarknessk | không |
-| Vạn Kiếp Luyện Hư | 3.13.1 | Kdarknessk | có |
-| Vạn Kiếp Đông Hoang | 2.2.4 | Kdarknessk | có |
-| Vạn Kiếp Luyện Ngục | 1.2.1 | Kdarknessk | có |
-| Make Phaptu Great Again | 1.0.0 | Kdarknessk | có |
-| Vạn Kiếp Dị Hỏa | 1.0.0 | Kdarknessk | có |
-| Vạn Kiếp Chưởng Thiên Bình | 1.1.1 | Kdarknessk | có |
-| Vạn Kiếp Điểm Luân Hồi | 1.0.1 | Kdarknessk | có |
-| Soi Đệ | 1.1.2 | Kdarknessk, Vĩnh Sinh Giả | không |
-| Thấu Nhân | 1.0.3 | Kdarknessk | không |
-| Chân Dung Riêng | 1.0.1 | Kdarknessk, Vĩnh Sinh Giả | không |
-| Nhẫn Trữ Vật Vạn Ô | 1.2.1 | Kdarknessk, Vĩnh Sinh Giả | có |
-| VK Mod Gọn | 1.0.3 | Kdarknessk | không |
-| Tự Trồng Trọt — Trận Bàn Dục Linh | 0.4.1 | RienTheCat | có |
-| Vạn Kiếp Tỉ Lệ Đột Phá | 1.2.3 | Kdarknessk | không |
-| Vạn Kiếp Mượt | 1.0.2 | Kdarknessk | không |
-| Vạn Kiếp Tự Hành | 1.9.0 | Kdarknessk | có |
-| Vạn Kiếp Thể Chất Đường Tu | 1.1.0 | Kdarknessk | có |
-| Vạn Kiếp Thể Chất Đường Tu · Mở Rộng | 1.3.0 | Kdarknessk | có |
-| Vạn Kiếp Balance 0.3.3 | 1.1.0 | Kdarknessk | có |
-| Vạn Kiếp Ngự Linh | 1.1.1 | Kdarknessk | có |
+| Mod | Bản | Tác giả | Đổi luật (khóa Tỉ thí khi bật) | Hướng dẫn |
+|---|---|---|---|---|
+| Vạn Kiếp Đa Năng (nút nổi) | 4.59.0 | Kdarknessk, Vĩnh Sinh Giả | có |  |
+| Trợ lý Vạn Kiếp | 8.98.1 | Kdarknessk | không |  |
+| Vạn Kiếp Luyện Hư | 3.13.1 | Kdarknessk | có | [Cẩm nang Vạn Kiếp Luyện Hư](https://kdarknessk1402.github.io/WikiLuyenHu/) |
+| Vạn Kiếp Đông Hoang | 2.2.4 | Kdarknessk | có |  |
+| Vạn Kiếp Luyện Ngục | 1.2.1 | Kdarknessk | có |  |
+| Make Phaptu Great Again | 1.0.0 | Kdarknessk | có |  |
+| Vạn Kiếp Dị Hỏa | 1.0.0 | Kdarknessk | có |  |
+| Vạn Kiếp Chưởng Thiên Bình | 1.1.1 | Kdarknessk | có |  |
+| Vạn Kiếp Điểm Luân Hồi | 1.0.1 | Kdarknessk | có |  |
+| Soi Đệ | 1.1.2 | Kdarknessk, Vĩnh Sinh Giả | không |  |
+| Thấu Nhân | 1.0.3 | Kdarknessk | không |  |
+| Chân Dung Riêng | 1.0.1 | Kdarknessk, Vĩnh Sinh Giả | không |  |
+| Nhẫn Trữ Vật Vạn Ô | 1.2.1 | Kdarknessk, Vĩnh Sinh Giả | có |  |
+| VK Mod Gọn | 1.0.3 | Kdarknessk | không |  |
+| Tự Trồng Trọt — Trận Bàn Dục Linh | 0.4.1 | RienTheCat | có |  |
+| Vạn Kiếp Tỉ Lệ Đột Phá | 1.2.3 | Kdarknessk | không |  |
+| Vạn Kiếp Mượt | 1.0.2 | Kdarknessk | không |  |
+| Vạn Kiếp Tự Hành | 1.9.0 | Kdarknessk | có |  |
+| Vạn Kiếp Thể Chất Đường Tu | 1.1.0 | Kdarknessk | có | [Hướng dẫn thể chất Đường Tu (trang Mở Rộng, cùng thể chất và linh căn)](https://kdarknessk1402.github.io/ThechatmorongVktt/) |
+| Vạn Kiếp Thể Chất Đường Tu · Mở Rộng | 1.3.0 | Kdarknessk | có | [Hướng dẫn thể chất Mở Rộng](https://kdarknessk1402.github.io/ThechatmorongVktt/) |
+| Vạn Kiếp Balance 0.3.3 | 1.1.0 | Kdarknessk | có |  |
+| Vạn Kiếp Ngự Linh | 1.1.1 | Kdarknessk | có |  |
 
 Mỗi mod có file tên cố định trong `mods/` và bản lưu theo số phiên bản trong `ban-cu/`.
 

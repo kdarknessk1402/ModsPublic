@@ -1253,7 +1253,9 @@
       "Luyện Hư / Hợp Thể / Đại Thừa khai mở thêm một lớp ô kinh mạch mới (tắt tùy chọn này trước khi gỡ mod)."
      ]
     }
-   ]
+   ],
+   "wiki": "https://kdarknessk1402.github.io/WikiLuyenHu/",
+   "wikiName": "Cẩm nang Vạn Kiếp Luyện Hư"
   },
   {
    "id": "vk_dong_hoang",
@@ -1941,7 +1943,9 @@
       "Mở chọn ở Thiên mệnh kiếp mới (tắt được trong tùy chọn mod)."
      ]
     }
-   ]
+   ],
+   "wiki": "https://kdarknessk1402.github.io/ThechatmorongVktt/",
+   "wikiName": "Hướng dẫn thể chất Đường Tu (trang Mở Rộng, cùng thể chất và linh căn)"
   },
   {
    "id": "vk_the_chat_mo_rong",
@@ -1992,7 +1996,9 @@
       "Sổ tay trong tab Wiki mod của Trợ lý viết lại đủ: bảng thể chất theo từng đường tu kèm linh căn gợi ý, 20 thể chất gốc làm lại, cách đổi giữa kiếp, lưu ý khi tắt mod."
      ]
     }
-   ]
+   ],
+   "wiki": "https://kdarknessk1402.github.io/ThechatmorongVktt/",
+   "wikiName": "Hướng dẫn thể chất Mở Rộng"
   },
   {
    "id": "vk_balance",
@@ -2076,14 +2082,21 @@
  "hub": {
   "id": "vk_hub",
   "name": "Vạn Kiếp Hub",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "file": "hub/van-kiep-hub.zip",
-  "mirror": "ban-cu/Van-Kiep-Hub-v1.1.4.zip",
-  "sha256": "552b8a83d37873c67658a0187e60e05f0478fd218d6c0d3cd6d44d16ab85b462",
-  "size": 33612,
+  "mirror": "ban-cu/Van-Kiep-Hub-v1.1.5.zip",
+  "sha256": "fba570cc7f1b049e4c546f1e58ae5800237282b0f26c550937438d40ff6aae18",
+  "size": 34162,
   "rules": false,
   "desc": "Cài, cập nhật và gỡ các mod trong danh sách này.",
   "changes": [
+   {
+    "v": "1.1.5",
+    "d": "2027-01-01",
+    "notes": [
+     "Mod có trang hướng dẫn thì hiện link 📖 ngay dưới mô tả: Cẩm nang Vạn Kiếp Luyện Hư, Hướng dẫn thể chất Đường Tu / Mở Rộng. Bấm là mở trang ở thẻ mới."
+    ]
+   },
    {
     "v": "1.1.4",
     "d": "2026-12-31",

@@ -793,15 +793,27 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.98.1",
+   "version": "8.98.2",
    "file": "mods/vk_tro_ly.zip",
-   "mirror": "ban-cu/vk-tro-ly-8.98.1.zip",
-   "sha256": "de594a3a0c4adc170ced16108d4688fb280975aad96b5cc1011385259f0b5d43",
-   "size": 2005431,
+   "mirror": "ban-cu/vk-tro-ly-8.98.2.zip",
+   "sha256": "8953452cfb7662cb0b17d7dcf7fcb7b6b0cee6de2084dbb1e5ee5c7be25e9155",
+   "size": 2008221,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "9.1.1",
+     "d": "",
+     "notes": [
+      "Bước \"đo từng món\" nay nằm trong giới hạn giờ đã chọn (\"Giờ: tối đa … / cảnh giới\"). Trước đây bước này có thể vượt xa giới hạn khi kho đồ lớn (nhiều mod thêm đồ như Vạn Kiếp Luyện Hư), túi đồ nhiều món, hoặc máy chậm:",
+      "vòng chấm nhanh cả kho có hạn giờ;",
+      "món đang có trong túi / đúng phong cách / món mod sau Hóa Thần vẫn được ưu tiên nhưng xếp hạng như mọi món, không còn giữ hết;",
+      "số món tối thiểu phải đánh thử hạ từ 60 xuống theo tốc độ máy;",
+      "hết giờ đo thì chỉ đo nốt món đã ghim \"muốn có\" và món đang nằm trên kinh mạch (hai loại này luôn được đo).",
+      "Thanh tiến độ đầu khung: khi đã chọn giới hạn giờ, thời gian còn lại ước theo giờ đã chọn, không chia thẳng theo phần trăm nữa (trước đây bước đo chậm làm số \"còn ~… phút\" phóng lên rất lớn)."
+     ]
+    },
     {
      "v": "9.1.0",
      "d": "",
@@ -829,14 +841,6 @@
       "Tab Dị hỏa: mỗi lần thôn phệ ghi thêm xác suất chết tính cả (bại × phản phệ chết) và lần này sẽ thành / bại / hai lửa cắn xé / chết theo số game đã gieo sẵn; có đan khắc hệ trong túi thì thêm dòng tỉ lệ khi uống đan.",
       "Luyện hóa: lửa phẩm Tiên / Thần ghi rõ nếu thua hỏa linh lần này thì có chết không, và uống đan khắc hệ có tránh được không.",
       "Đầu tab ghi các số gieo sẵn và cách game dùng. Chỉ đọc, không đổi save."
-     ]
-    },
-    {
-     "v": "8.97.2",
-     "d": "",
-     "notes": [
-      "Mọi nhắc việc và gợi ý nay mặc định tắt, ai cần thì tự bật: danh sách \"Việc nên làm ngay\" và báo nổi (đạo chướng, đủ tu vi đột phá, linh điền, cơ duyên sắp hết hạn, món muốn có, gợi ý trong trận…), dòng \"Được / Mất\" dưới lựa chọn sự kiện, ghim trên bản đồ g…",
-      "Bật lại ở cuối tab Tổng quan → Chọn loại nhắc / gợi ý (có nút Bật hết / Tắt hết); dòng Được / Mất và ghim bản đồ bật ở chỗ cũ trong phần cài đặt cuối tab Tổng quan. Loại nào bạn đã tự bật từ trước vẫn giữ."
      ]
     }
    ]

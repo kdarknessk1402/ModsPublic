@@ -844,15 +844,29 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "3.13.0",
+   "version": "3.13.1",
    "file": "mods/vk_luyen_hu.zip",
-   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.13.0.zip",
-   "sha256": "ae02429fb982d5d3a3eeb8ae17aef81ca875c0630a9398dafa87d96ee96ff1e4",
-   "size": 20819332,
+   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.13.1.zip",
+   "sha256": "a58b79c22047a61e1119ea3815e5f28a5b2cc81639db02201493a5140582b6d1",
+   "size": 20876907,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "3.13.1",
+     "d": "2027-01-01",
+     "notes": [
+      "Đồ ba hệ Hư / Không / Thời từ Phàm Nhân tới Hóa Thần: 72 món, 6 bộ Kết Đan / Hóa Thần, 6 tán tu Nguyên Anh / Hóa Thần rơi đồ, chợ bày đồ hệ mới từ Phàm Nhân."
+     ]
+    },
+    {
+     "v": "3.13.0",
+     "d": "2027-01-01",
+     "notes": [
+      "Ba hệ mới Hư / Không / Thời cho tầng trên Hóa Thần (game 0.3.7b): 48 món, 3 bộ, 9 quái, ba trạng thái trận, thể chất Tam Hư Đạo Thể, Biến dị linh căn ra được ba hệ."
+     ]
+    },
     {
      "v": "3.12.1",
      "d": "2026-12-30",
@@ -1932,15 +1946,27 @@
   {
    "id": "vk_the_chat_mo_rong",
    "name": "Vạn Kiếp Thể Chất Đường Tu · Mở Rộng",
-   "version": "1.2.1",
+   "version": "1.3.0",
    "file": "mods/vk_the_chat_mo_rong.zip",
-   "mirror": "ban-cu/Van-Kiep-The-Chat-Duong-Tu-Mo-Rong-v1.2.1.zip",
-   "sha256": "a4128ced71d98db1114b6e8fca4749f79cdac68327cf814b1e1c0be9197df3ba",
-   "size": 558223,
+   "mirror": "ban-cu/Van-Kiep-The-Chat-Duong-Tu-Mo-Rong-v1.3.0.zip",
+   "sha256": "d9a7456e10bdb43c3afce46b9979bd79b9e63be9f2b40754a1da13f54854edf7",
+   "size": 708196,
    "rules": true,
-   "desc": "28 thể chất cho 28 đường tu, cân theo đồ gốc cùng đồ của Vạn Kiếp Luyện Hư, Đông Hoang, Make Phaptu Great Again. Khuôn kinh mạch 86 ô (rộng hơn Phàm thể của game 25% trở lên ở mọi cảnh giới, có Luyện Hư thì nới tiếp tới 122 ô).",
+   "desc": "30 thể chất cho 30 đường tu (có Quang tu, Thủy tu), cân theo đồ gốc cùng đồ của Vạn Kiếp Luyện Hư, Đông Hoang, Make Phaptu Great Again.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "1.3.0",
+     "d": "",
+     "notes": [
+      "Thêm 2 thể chất đường tu mới (khuôn 86 ô, có Luyện Hư thì nới tới 122 ô, 100 điểm): Đại Nhật Quang Minh Thể · Mở Rộng (Quang tu: uy Quang 25% + Hỏa 5%, vào trận tự có Hồi xuân, cứ 3 lượt dựng thuẫn nhỏ) và Thương Hải Triều Sinh Thể · Mở Rộng (Thủy tu: uy Th…",
+      "Thêm 2 thể chất gốc làm lại của game 0.3.7b: Thuần Dương thể · Mở Rộng (uy Quang 25%, bỏ điều kiện hai lớp sáng của Quang Hoa, vào trận tự Cường hóa 2 lượt nên Quang Hoa tính ngay) và Linh Văn thể · Mở Rộng (giữ đủ đặc tính phù / trận của game: bày thêm 1 t…",
+      "Thêm 30 linh căn tương ứng (tên thêm · Mở Rộng), cùng bậc Thiên / Biến dị linh căn, không vượt trần; hệ biến dị khóa sẵn (Đại Nhật → Quang, Tử Tiêu → Lôi, Lưu Phong → Phong, Huyền Băng → Băng, Cửu U → Ám), Thích khách / Quỷ tu ghép thêm Phong / Băng. Mở chọ…",
+      "Ba hệ mới của Vạn Kiếp Luyện Hư (Hư, Không, Thời): 3 thể chất Thái Hư Huyễn Thể (uy Hư 25% + Thủy 5%, cứ 3 lượt tự Hư Hóa: nhận ít hơn 20% sát thương 2 lượt), Toái Không Phá Giới Thể (uy Không 25% + Thổ 5%, đánh trúng có khi gây Không Liệt: địch nhận thêm 1…",
+      "Đi cùng Vạn Kiếp Luyện Hư 3.13.1+ (có đồ ba hệ Hư / Không / Thời từ Phàm Nhân): lộ trình ba thể chất này dùng đồ đúng hệ từ đầu, bộ Kết Đan / Hóa Thần riêng; Luyện Hư 3.13.0 vẫn chạy, khi đó dùng đồ hệ gốc (Thủy / Thổ / Kim) tới Hóa Thần.",
+      "Nhược Thủy thể · Mở Rộng nhận đường được ưu ái mới của game. 28 thể chất đường tu, 18 thể chất gốc làm lại khác giữ nguyên. Cài cùng bản gốc thì có hai bộ linh căn cùng tên (bản này thêm · Mở Rộng): dùng một bộ là đủ."
+     ]
+    },
     {
      "v": "1.2.1",
      "d": "",
@@ -1963,16 +1989,7 @@
      "v": "1.1.1",
      "d": "",
      "notes": [
-      "Sổ tay trong tab Wiki mod của Trợ lý viết lại đủ: bảng thể chất theo từng đường tu kèm linh căn gợi ý, 18 thể chất gốc làm lại, cách đổi giữa kiếp, lưu ý khi tắt mod."
-     ]
-    },
-    {
-     "v": "1.1.0",
-     "d": "",
-     "notes": [
-      "Thêm 18 thể chất gốc của game làm lại cho bản Mở Rộng (mã `the_chat.vk_the_chat_mo_rong_goc_<tên>`, tên thêm “· Mở Rộng”): Bách Thảo, Thiết cốt, Kiếm cốt, Hoang Cổ, Cửu Âm, Âm Hồn, Huyền Vũ, Liệt Dương, Vạn Độc, Cửu U, Thú Tâm, Tử Lôi, Thanh Phong, Nhược Th…",
-      "Giữ hình khuôn, số huyệt, hệ, nét trận, kim đan; khuôn rộng hơn khuôn gốc 25% ở mọi cảnh giới; bỏ phản phệ, ép băng / ép ám và điểm trừ; cân 100 điểm như 28 thể chất đường tu. Kiếm cốt vẫn kinh lộ 7 (×1,7).",
-      "28 thể chất đường tu giữ nguyên. Mở chọn ở Thiên mệnh áp cho cả 46 thể chất."
+      "Sổ tay trong tab Wiki mod của Trợ lý viết lại đủ: bảng thể chất theo từng đường tu kèm linh căn gợi ý, 20 thể chất gốc làm lại, cách đổi giữa kiếp, lưu ý khi tắt mod."
      ]
     }
    ]

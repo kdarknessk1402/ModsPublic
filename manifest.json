@@ -5,15 +5,31 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.57.2",
+   "version": "4.59.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.57.2.zip",
-   "sha256": "5930ec00cdf51de99f3d960b60fa026b0df5da0276a907d910b6ad8a8fabe358",
-   "size": 1757375,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.59.0.zip",
+   "sha256": "7237c9402cd34dce8495e1d51ec03e041246aba9b41eeafd06dd048d6032cc55",
+   "size": 1780073,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.59.0",
+     "d": "2027-01-01",
+     "notes": [
+      "Trang Tạo đồ & linh căn mới có mục Hệ & trạng thái (game 0.3.7b): tự tạo hệ mới (tên, ấn, màu, hệ gốc ngũ hành, khắc thêm tối đa ×1,6) và trạng thái trận mới (tốt / xấu, 1–3 lượt, 1–5 tầng, tác dụng trong khung game); kiểm bằng bộ kiểm của game, có bật / tắt, sửa, xóa.",
+      "Hệ tự tạo hiện ở mọi ô chọn hệ; trạng thái tự tạo và trạng thái do mod khác thêm chọn được làm hiệu ứng chiêu. Sao lưu / chuyển máy mang theo."
+     ]
+    },
+    {
+     "v": "4.58.0",
+     "d": "2027-01-01",
+     "notes": [
+      "Mọi ô chọn / bảng hệ đọc danh sách hệ thẳng từ game: có hệ Quang (0.3.7b) và tự nhận hệ do mod khác thêm, kèm màu trên lưới kinh mạch.",
+      "Hệ 暗 ghi đúng tên Ám như game. Ý cảnh có Quang ý; bản mệnh có văn Nhiễm Quang."
+     ]
+    },
     {
      "v": "4.57.2",
      "d": "2027-01-01",
@@ -777,15 +793,35 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.97.3",
+   "version": "8.98.1",
    "file": "mods/vk_tro_ly.zip",
-   "mirror": "ban-cu/vk-tro-ly-8.97.3.zip",
-   "sha256": "08cb1a09371b91a42bc3acb1288f47e0860e54780e17032f72ba1f2a7c3da550",
-   "size": 1989470,
+   "mirror": "ban-cu/vk-tro-ly-8.98.1.zip",
+   "sha256": "de594a3a0c4adc170ced16108d4688fb280975aad96b5cc1011385259f0b5d43",
+   "size": 2005431,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "9.1.0",
+     "d": "",
+     "notes": [
+      "Mục mới Đi đâu → Việc lớn (gõ \"tiếp tế\", \"hội đại năng\", \"vân du\" ở ô Tìm mục cũng ra):",
+      "Việc dài nhiều năm: Săn trừ / Vân du / Trấn giữ ở nơi đang đứng — làm được không, vì sao không, game dự tính được gì nếu đi nửa mốc / một mốc / hai mốc năm (lịch luyện, số yêu thú, yêu tài, linh thạch, danh vọng, bình cảnh, số lần dừng) và cảnh báo (thọ, vi…",
+      "Bảng tiếp tế: mọi nơi đang treo bảng — thiếu gì, còn nhận bao nhiêu, giá bảng / giá tiệm, túi và kho tông có bao nhiêu, túi giao được bao nhiêu linh thạch theo từng cách giao, còn bao lâu, đi mất bao lâu, chuyến hàng của thế lực khác (tới chưa, mất dọc đườn…",
+      "Hội đại năng: kỳ tới họp năm nào, ở đâu, đi mất bao lâu, bạn vào được không (Hóa Thần có thiếp, Nguyên Anh cần khách hảo cảm từ 60 dẫn vào — ghi tên người dẫn được), khách mời, món bày đổi kỳ này và loại đồ họ muốn, mối thù giải được.",
+      "Chỉ đọc; muốn tự đi việc dài / tự giao tiếp tế thì dùng Vạn Kiếp Tự Hành 1.9.0 (tab ⏳ Việc lớn)."
+     ]
+    },
+    {
+     "v": "9.0.0",
+     "d": "",
+     "notes": [
+      "Mọi bảng và ô chọn hệ của Trợ lý đọc thẳng danh sách hệ của game: có hệ Quang (biến dị của Hỏa) và tự nhận hệ mod khác thêm vào, luôn tính theo hệ gốc của nó khi xét sinh khắc, ô kinh mạch cùng nhóm, gợi ý build.",
+      "Hệ số khắc hệ lấy đúng cách game tính: Quang ↔ Ám ×1,3, Lôi đánh Ám ×1,3, hệ số khắc riêng của hệ mod; kẹp ×0,5 – ×1,5 rồi trần ×1,6 như game.",
+      "Phái Quang tu có trong danh sách lưu phái. Hệ 暗 ghi đúng tên Ám như game."
+     ]
+    },
     {
      "v": "8.99.2",
      "d": "",
@@ -802,33 +838,17 @@
       "Mọi nhắc việc và gợi ý nay mặc định tắt, ai cần thì tự bật: danh sách \"Việc nên làm ngay\" và báo nổi (đạo chướng, đủ tu vi đột phá, linh điền, cơ duyên sắp hết hạn, món muốn có, gợi ý trong trận…), dòng \"Được / Mất\" dưới lựa chọn sự kiện, ghim trên bản đồ g…",
       "Bật lại ở cuối tab Tổng quan → Chọn loại nhắc / gợi ý (có nút Bật hết / Tắt hết); dòng Được / Mất và ghim bản đồ bật ở chỗ cũ trong phần cài đặt cuối tab Tổng quan. Loại nào bạn đã tự bật từ trước vẫn giữ."
      ]
-    },
-    {
-     "v": "8.97.1",
-     "d": "",
-     "notes": [
-      "Tab Trận, thẻ Trận bàn & phù nên mang nay thử đủ mọi trận bàn và phù dùng được ở cảnh giới của bạn. Trước đây chỉ thử 60 món đầu danh sách; game 0.3.6d / 0.3.6e thêm nhiều phù nên các món mạnh như Thái Hư Độn Phù, Phản Chấn Phù bị sót khỏi bảng. Mục Trận bà…",
-      "Kiểm với game 0.3.6d / 0.3.6e: thử đánh quái, Tự chiến đấu (đánh thử & so cách đặt, đọc đúng cài đặt kiểu mới của game), đánh thử boss Thiên Môn, độ mạnh chung đều chạy đúng."
-     ]
-    },
-    {
-     "v": "8.97.0",
-     "d": "",
-     "notes": [
-      "Dòng \"Được / Mất\" dưới lựa chọn sự kiện không còn làm game đứng hình. Trước đây Trợ lý dò độ hiểm của mọi trận trong sự kiện cùng một lúc, có trận dò tới hai ba lần, lại bắt game dò thêm một lượt khi dựng khung. Nay mỗi trận chỉ dò một lần, dùng lại kết quả…",
-      "Tab Thiên Môn có mục Hướng dẫn từng bước: biết chuyện cửa trời, cách mở và định từng khóa ở năm nước (bắt đầu ở đâu, đánh gì, lựa chọn nào cho còn nguyên / trong tay / vỡ), chuỗi phụ mở thêm lựa chọn, chọn phe và điều kiện từng phe, xuống điện, bảng lựa chọ…"
-     ]
     }
    ]
   },
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "3.12.9",
+   "version": "3.13.0",
    "file": "mods/vk_luyen_hu.zip",
-   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.12.9.zip",
-   "sha256": "7c263109f482bcfa994dd868093e825e794467a1dc4c277f357330489be88c74",
-   "size": 20757939,
+   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.13.0.zip",
+   "sha256": "ae02429fb982d5d3a3eeb8ae17aef81ca875c0630a9398dafa87d96ee96ff1e4",
+   "size": 20819332,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
@@ -1831,30 +1851,27 @@
   {
    "id": "vk_tu_hanh",
    "name": "Vạn Kiếp Tự Hành",
-   "version": "1.8.2",
+   "version": "1.9.0",
    "file": "mods/vk_tu_hanh.zip",
-   "mirror": "ban-cu/Van-Kiep-Tu-Hanh-v1.8.2.zip",
-   "sha256": "57a07c04e2fb74d1183e75b3ab91813d70439b4904e84d2f497309d76ca94eea",
-   "size": 190746,
+   "mirror": "ban-cu/Van-Kiep-Tu-Hanh-v1.9.0.zip",
+   "sha256": "a0786ed1dde9af351b4a0f6611d6fc9abf095d0f7bcca50acebf0eea43cf0a4e",
+   "size": 215245,
    "rules": true,
    "desc": "Tự làm các việc lặp lại của một vòng tu luyện.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
     {
+     "v": "1.9.0",
+     "d": "",
+     "notes": [
+      "Tab mới ⏳ Việc lớn cho game 0.3.7: việc dài nhiều năm (Săn trừ / Vân du / Trấn giữ), bảng tiếp tế (xem mọi nơi, giao ngay, tự giao khi tới nơi), hội đại năng (kỳ tới, nơi họp, vào được không, báo và dừng khi sắp lỡ)."
+     ]
+    },
+    {
      "v": "1.8.2",
      "d": "",
      "notes": [
       "Lộ trình không chọn nơi còn bị mây phủ nữa (game đổi tên hàm kiểm tra sương mù nên Tự Hành không nhận ra, nhân vật mới hay bị dừng ở chặng đầu với lỗi \"Nơi đó còn bị mây phủ\")."
-     ]
-    },
-    {
-     "v": "1.8.1",
-     "d": "",
-     "notes": [
-      "Sửa lộ trình chạy lâu hơn số năm đã chọn (lập 3 năm, chạy gần 6 năm): trước đây mỗi nơi chỉ tính 0,05 năm dù hái thuốc (thường kèm một trận với kẻ canh giữ) mất 0,1–0,2 năm, mỗi lượt săn yêu cũng tốn thời gian. Nay tính cả thời gian làm ở từng nơi, nên lộ t…",
-      "Mod tự đo thời gian thật mỗi lần chạy (đi đường so với dự tính — gồm cả bị chặn giữa đường —, hái thuốc, mỗi lượt săn, diễn, về động phủ) và dùng trung bình cho lần lập sau.",
-      "Bấm chạy mà lộ trình đã cũ (đang đứng chỗ khác hoặc năm game đã trôi) thì mod hỏi trước, gợi ý lập lại.",
-      "Nhật ký mỗi chặng ghi \"đã dùng / dự tính\"; hết giờ cho lượt chạy thì ghi còn mấy chặng chưa xong."
      ]
     },
     {

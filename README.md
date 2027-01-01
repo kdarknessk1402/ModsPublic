@@ -17,9 +17,9 @@ Có bản mới thì Hub báo khi vào game; mở bảng Hub để xem nội dun
 
 | Mod | Bản | Tác giả | Đổi luật (khóa Tỉ thí khi bật) |
 |---|---|---|---|
-| Vạn Kiếp Đa Năng (nút nổi) | 4.57.2 | Kdarknessk, Vĩnh Sinh Giả | có |
-| Trợ lý Vạn Kiếp | 8.97.3 | Kdarknessk | không |
-| Vạn Kiếp Luyện Hư | 3.12.9 | Kdarknessk | có |
+| Vạn Kiếp Đa Năng (nút nổi) | 4.59.0 | Kdarknessk, Vĩnh Sinh Giả | có |
+| Trợ lý Vạn Kiếp | 8.98.1 | Kdarknessk | không |
+| Vạn Kiếp Luyện Hư | 3.13.0 | Kdarknessk | có |
 | Vạn Kiếp Đông Hoang | 2.2.4 | Kdarknessk | có |
 | Vạn Kiếp Luyện Ngục | 1.2.1 | Kdarknessk | có |
 | Make Phaptu Great Again | 1.0.0 | Kdarknessk | có |
@@ -34,7 +34,7 @@ Có bản mới thì Hub báo khi vào game; mở bảng Hub để xem nội dun
 | Tự Trồng Trọt — Trận Bàn Dục Linh | 0.4.1 | RienTheCat | có |
 | Vạn Kiếp Tỉ Lệ Đột Phá | 1.2.3 | Kdarknessk | không |
 | Vạn Kiếp Mượt | 1.0.2 | Kdarknessk | không |
-| Vạn Kiếp Tự Hành | 1.8.2 | Kdarknessk | có |
+| Vạn Kiếp Tự Hành | 1.9.0 | Kdarknessk | có |
 | Vạn Kiếp Thể Chất Đường Tu | 1.0.1 | Kdarknessk | có |
 | Vạn Kiếp Thể Chất Đường Tu · Mở Rộng | 1.2.1 | Kdarknessk | có |
 | Vạn Kiếp Balance 0.3.3 | 1.1.0 | Kdarknessk | có |

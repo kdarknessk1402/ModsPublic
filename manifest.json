@@ -5,20 +5,28 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.57.1",
+   "version": "4.57.2",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.57.1.zip",
-   "sha256": "e6baf87014df5302d1ff8adc6efbe21152593dbb86b4430ac9c0bd0484969fda",
-   "size": 1756164,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.57.2.zip",
+   "sha256": "5930ec00cdf51de99f3d960b60fa026b0df5da0276a907d910b6ad8a8fabe358",
+   "size": 1757375,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
     {
+     "v": "4.57.2",
+     "d": "2027-01-01",
+     "notes": [
+      "Hợp game 0.3.7b: tăng sát thương / hút máu cho đệ (món tự tạo) chạy lại — game sửa hai hàm tính sát thương nên bản trước bị bỏ phần thay.",
+      "Ô Chợ thoáng chuyển sang trang Thế giới sống (trước ở trang Trùng kết đạo cơ)."
+     ]
+    },
+    {
      "v": "4.57.1",
      "d": "2027-01-01",
      "notes": [
-      "Khảo Thí: thêm ô Chợ thoáng — không ngập chợ (bán bao nhiêu giá cũng không tụt, không bị từ chối thu, giá mua không bị đẩy) và tiệm không giới hạn vốn (chợ thôn, Vạn Bảo, cả hầu cận bán hộ).",
+      "Trang Thế giới sống (bản 4.57.1: trang Trùng kết đạo cơ) có ô Chợ thoáng — không ngập chợ (bán bao nhiêu giá cũng không tụt, không bị từ chối thu, giá mua không bị đẩy) và tiệm không giới hạn vốn (chợ thôn, Vạn Bảo, cả hầu cận bán hộ).",
       "Giá theo tiệm và tồn kho khi mua vẫn như game. Lưu theo trình duyệt, mặc định tắt, không ghi save."
      ]
     },
@@ -34,7 +42,7 @@
      "v": "4.56.6",
      "d": "2026-12-31",
      "notes": [
-      "Khảo Thí → đột phá: thêm ô Dị hỏa: luôn thôn phệ thành công (tỉ lệ 100%, thành như luật game) và Dị hỏa: không chết khi phản phệ (thôn phệ hỏng / luyện hóa thua vẫn bị phản phệ nhưng không chết).",
+      "Trang Trùng kết đạo cơ: thêm ô Dị hỏa: luôn thôn phệ thành công (tỉ lệ 100%, thành như luật game) và Dị hỏa: không chết khi phản phệ (thôn phệ hỏng / luyện hóa thua vẫn bị phản phệ nhưng không chết).",
       "Lưu theo trình duyệt, mặc định tắt, không ghi save."
      ]
     },
@@ -819,8 +827,8 @@
    "version": "3.12.9",
    "file": "mods/vk_luyen_hu.zip",
    "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.12.9.zip",
-   "sha256": "b080df598b718a5de90b8fb8dfa2c0dda9fdb63bc30d5c56b37d36a00b89e942",
-   "size": 20756196,
+   "sha256": "7c263109f482bcfa994dd868093e825e794467a1dc4c277f357330489be88c74",
+   "size": 20757939,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",

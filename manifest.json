@@ -5,15 +5,22 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.59.0",
+   "version": "4.59.1",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.59.0.zip",
-   "sha256": "7237c9402cd34dce8495e1d51ec03e041246aba9b41eeafd06dd048d6032cc55",
-   "size": 1780073,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.59.1.zip",
+   "sha256": "7865608e3a6360cddc221efd7a3cec63b6555e986cacfb3492cd754873f24327",
+   "size": 1779582,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.59.1",
+     "d": "2027-01-01",
+     "notes": [
+      "Túi Thao Thiết có ảnh mới. Sức chứa, Yên đan, cách dùng giữ nguyên."
+     ]
+    },
     {
      "v": "4.59.0",
      "d": "2027-01-01",

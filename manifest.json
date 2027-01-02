@@ -879,15 +879,24 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "3.14.1",
+   "version": "3.14.2",
    "file": "mods/vk_luyen_hu.zip",
-   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.14.1.zip",
-   "sha256": "37a83e72fb35d2b1ef5344264630b6f189dafd3c165608de9a4105a7376ac9b0",
-   "size": 23806133,
+   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.14.2.zip",
+   "sha256": "15ffe6759c60107884e6d3e60fc2f133ea8c256ee82157d9684fbb6f3d38c441",
+   "size": 28245921,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "3.14.2",
+     "d": "2027-01-02",
+     "notes": [
+      "105 ảnh quái, boss và nhân vật (Đông Hoang, Hư Hải, Luyện Hư → Độ Kiếp, Thái Cổ Thú Vực, Dư âm Thiên Môn) tách nền trong suốt, không còn ô vuông đè lên sân trận.",
+      "25 ảnh đồ Đông Hoang bỏ nền giấy; 4 đan phá bình cảnh Luyện Hư → Độ Kiếp có ảnh riêng.",
+      "Chỉ đổi ảnh, chỉ số giữ nguyên."
+     ]
+    },
     {
      "v": "3.14.1",
      "d": "2027-01-02",

@@ -1,19 +1,27 @@
 {
  "name": "Vạn Kiếp Mods",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "mods": [
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.60.3",
+   "version": "4.61.0",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.60.3.zip",
-   "sha256": "506887adad81039a32c5deedddca416e109207f5af8dc9f781327b98decc70fc",
-   "size": 1785407,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.61.0.zip",
+   "sha256": "e5eb3e92de4b4b382f3a8bdd00500acf58b3b96d8d7fa3a67f61526f6935a2b2",
+   "size": 1792810,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.61.0",
+     "d": "2027-01-02",
+     "notes": [
+      "Trang Sơn trang có ô nhập số luống linh điền (ô trồng linh dược) tối đa, riêng cho động phủ thường và động phủ tông môn / gia tộc, tới 300 luống. Lưu là áp ngay; để trống là theo game.",
+      "Nút Khai hết luống (miễn phí) cho từng động phủ."
+     ]
+    },
     {
      "v": "4.60.3",
      "d": "2027-01-01",

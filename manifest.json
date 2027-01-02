@@ -824,15 +824,24 @@
   {
    "id": "vk_tro_ly",
    "name": "Trợ lý Vạn Kiếp",
-   "version": "8.98.2",
+   "version": "8.98.3",
    "file": "mods/vk_tro_ly.zip",
-   "mirror": "ban-cu/vk-tro-ly-8.98.2.zip",
-   "sha256": "8953452cfb7662cb0b17d7dcf7fcb7b6b0cee6de2084dbb1e5ee5c7be25e9155",
-   "size": 2008221,
+   "mirror": "ban-cu/vk-tro-ly-8.98.3.zip",
+   "sha256": "2ea6db699899ec4be78c16b11837eeacda72d4b5d932c4026d860f8c123e7fff",
+   "size": 2010191,
    "rules": false,
    "desc": "Trợ lý tính toán, chỉ đọc save: tối ưu kinh mạch, lộ trình, đột phá, pháp bảo bản mệnh & văn khắc, bộ món, thể chất, lưu phái, tông môn, chợ, linh thú / đệ, luyện đan, cơ duyên, nhắc việc, thế giới sống… Mở bằng nút nổi trên màn h",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "9.6.1",
+     "d": "",
+     "notes": [
+      "Game 0.3.7 cho đồ mang phẩm chất (hạ / trung / thượng phẩm), ghi trong túi là một món riêng (id có đuôi sau dấu \"~\"). Trợ lý nay đếm đúng: món đang có ở phẩm nào cũng tính là \"đã có\" ở tra cứu, lộ trình, đồ cần săn, bộ món, đột phá, chợ…; không còn báo thiế…",
+      "Món \"muốn có\" ghim ở Lộ trình / Kinh mạch được nhận cả khi món trên kinh mạch là bản có phẩm chất.",
+      "Hình kinh mạch trong chi tiết món hiện đúng trên game 0.3.7 (trước đây trống ở bản public)."
+     ]
+    },
     {
      "v": "9.1.1",
      "d": "",
@@ -863,15 +872,6 @@
       "Mọi bảng và ô chọn hệ của Trợ lý đọc thẳng danh sách hệ của game: có hệ Quang (biến dị của Hỏa) và tự nhận hệ mod khác thêm vào, luôn tính theo hệ gốc của nó khi xét sinh khắc, ô kinh mạch cùng nhóm, gợi ý build.",
       "Hệ số khắc hệ lấy đúng cách game tính: Quang ↔ Ám ×1,3, Lôi đánh Ám ×1,3, hệ số khắc riêng của hệ mod; kẹp ×0,5 – ×1,5 rồi trần ×1,6 như game.",
       "Phái Quang tu có trong danh sách lưu phái. Hệ 暗 ghi đúng tên Ám như game."
-     ]
-    },
-    {
-     "v": "8.99.2",
-     "d": "",
-     "notes": [
-      "Tab Dị hỏa: mỗi lần thôn phệ ghi thêm xác suất chết tính cả (bại × phản phệ chết) và lần này sẽ thành / bại / hai lửa cắn xé / chết theo số game đã gieo sẵn; có đan khắc hệ trong túi thì thêm dòng tỉ lệ khi uống đan.",
-      "Luyện hóa: lửa phẩm Tiên / Thần ghi rõ nếu thua hỏa linh lần này thì có chết không, và uống đan khắc hệ có tránh được không.",
-      "Đầu tab ghi các số gieo sẵn và cách game dùng. Chỉ đọc, không đổi save."
      ]
     }
    ]

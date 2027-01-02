@@ -5,15 +5,23 @@
   {
    "id": "hon_don_dao_thai",
    "name": "Vạn Kiếp Đa Năng (nút nổi)",
-   "version": "4.61.0",
+   "version": "4.61.1",
    "file": "mods/hon_don_dao_thai.zip",
-   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.61.0.zip",
-   "sha256": "e5eb3e92de4b4b382f3a8bdd00500acf58b3b96d8d7fa3a67f61526f6935a2b2",
-   "size": 1792810,
+   "mirror": "ban-cu/Van-Kiep-Da-Nang-VKTT-nut-noi-v4.61.1.zip",
+   "sha256": "c2a275e11c9aeb4eb581d44fa1cfbd852a71e6efdeeffdb9c28c78665c062dbc",
+   "size": 1796652,
    "rules": true,
    "desc": "Hợp nhất Vạn Kiếp Toàn Tập và VK Mod vào Thiên Đạo Mệnh Bàn. Một bảng chung, không lặp chỉ số, tài nguyên, nghề, sao lưu hay lưới kinh mạch; giữ dữ liệu bản cũ.",
    "author": "Đồng tác giả: Kdarknessk, Vĩnh Sinh Giả",
    "changes": [
+    {
+     "v": "4.61.1",
+     "d": "2027-01-02",
+     "notes": [
+      "Thêm nhanh theo nhóm (Khởi đầu & sửa kiếp → Vật phẩm) có nút ⬆ Tất cả: Thượng · +15% / Trung / ⬇ Tất cả: Hạ · −4% ngay trên nút thêm: mọi món chia hạng thêm từ ô này ra đúng hạng đó, Thượng / Hạ kèm pháp khí chỉ số cao nhất.",
+      "Thêm thẳng vào túi nay theo hạng đã chọn (trước luôn ra Trung)."
+     ]
+    },
     {
      "v": "4.61.0",
      "d": "2027-01-02",

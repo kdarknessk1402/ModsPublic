@@ -879,15 +879,23 @@
   {
    "id": "vk_luyen_hu",
    "name": "Vạn Kiếp Luyện Hư",
-   "version": "3.14.0",
+   "version": "3.14.1",
    "file": "mods/vk_luyen_hu.zip",
-   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.14.0.zip",
-   "sha256": "060be8dd9afbf1e8b8f51e9962750e6ce1bed2a848c752c3d9b73bdc4c72a0c1",
-   "size": 20894695,
+   "mirror": "ban-cu/Van-Kiep-Luyen-Hu-v3.14.1.zip",
+   "sha256": "37a83e72fb35d2b1ef5344264630b6f189dafd3c165608de9a4105a7376ac9b0",
+   "size": 23806133,
    "rules": true,
    "desc": "Mở ba cảnh giới sau Hóa Thần theo thang Phàm Nhân Tu Tiên: Luyện Hư, Hợp Thể, Đại Thừa; từ 2.0.0 thêm Độ Kiếp và Cửu Cửu Thiên Kiếp.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
+    {
+     "v": "3.14.1",
+     "d": "2027-01-02",
+     "notes": [
+      "Ảnh riêng cho 93 chỗ trước đây mượn ảnh game hoặc chưa có ảnh: tab Đạo Cơ (3 vật phẩm, 9 pháp tắc, hóa thân, linh điền, linh tuyền, 11 băng ảnh), 8 đan Luyện Hư, 14 dòng đan chợ, 9 món Thái Cổ Cửu Tộc, Hỗn Nguyên Tru Tiên Trận Bàn, 16 yêu thú Thái Cổ Thú Vực, 18 quái và tu sĩ Dư âm Thiên Môn.",
+      "Chỉ số, giá và tỉ lệ rơi giữ nguyên."
+     ]
+    },
     {
      "v": "3.13.1",
      "d": "2027-01-01",

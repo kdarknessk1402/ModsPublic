@@ -35,8 +35,8 @@ Có bản mới thì Hub báo khi vào game; mở bảng Hub để xem nội dun
 | Vạn Kiếp Tỉ Lệ Đột Phá | 1.2.3 | Kdarknessk | không |  |
 | Vạn Kiếp Mượt | 1.0.2 | Kdarknessk | không |  |
 | Vạn Kiếp Tự Hành | 1.9.0 | Kdarknessk | có |  |
-| Vạn Kiếp Thể Chất Đường Tu | 1.1.1 | Kdarknessk | có | [Hướng dẫn thể chất Đường Tu (trang Mở Rộng, cùng thể chất và linh căn)](https://kdarknessk1402.github.io/ThechatmorongVktt/) |
-| Vạn Kiếp Thể Chất Đường Tu · Mở Rộng | 1.3.1 | Kdarknessk | có | [Hướng dẫn thể chất Mở Rộng](https://kdarknessk1402.github.io/ThechatmorongVktt/) |
+| Vạn Kiếp Thể Chất Đường Tu | 1.2.0 | Kdarknessk | có | [Hướng dẫn thể chất Đường Tu (trang Mở Rộng, cùng thể chất và linh căn)](https://kdarknessk1402.github.io/ThechatmorongVktt/) |
+| Vạn Kiếp Thể Chất Đường Tu · Mở Rộng | 1.4.0 | Kdarknessk | có | [Hướng dẫn thể chất Mở Rộng](https://kdarknessk1402.github.io/ThechatmorongVktt/) |
 | Vạn Kiếp Balance 0.3.3 | 1.1.0 | Kdarknessk | có |  |
 | Vạn Kiếp Ngự Linh | 1.1.1 | Kdarknessk | có |  |
 

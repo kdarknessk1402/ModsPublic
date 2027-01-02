@@ -1944,47 +1944,20 @@
   {
    "id": "vk_the_chat_duong_tu",
    "name": "Vạn Kiếp Thể Chất Đường Tu",
-   "version": "1.1.1",
+   "version": "1.2.0",
    "file": "mods/vk_the_chat_duong_tu.zip",
-   "mirror": "ban-cu/Van-Kiep-The-Chat-Duong-Tu-v1.1.1.zip",
-   "sha256": "1540e2d2fb72c91667087e490593d6338e124ffbb53265c4388a7a6540d4d82a",
-   "size": 446721,
+   "mirror": "ban-cu/Van-Kiep-The-Chat-Duong-Tu-v1.2.0.zip",
+   "sha256": "aca981e729e1263345f94c28665aa4ebc84214cd58ed9e63059f07fc28a8a760",
+   "size": 454431,
    "rules": true,
-   "desc": "30 thể chất cho 30 đường tu (Kiếm, Đao, Trọng binh, Thích khách, Thể, Phật, Nho, Nhạc, Đan, Khí, Phù, Trận, Ngự thú, Khôi lỗi, 9 đường pháp tu theo hệ gồm Quang và Thủy, Ma, Huyết, Thi, Quỷ, Độc, Hợp hoan, Ám), cân theo đồ gốc của",
+   "desc": "31 thể chất cho 30 đường tu (Kiếm có 2: Thái Bạch Kiếm Thể và Nhất Tuyến Thiên Kiếm Thể 6 huyệt thẳng hàng để dồn hệ số kiếm chủ lực; Đao, Trọng binh, Thích khách, Thể, Phật, Nho, Nhạc, Đan, Khí, Phù, Trận, Ngự thú, Khôi lỗi, 9 đư",
    "author": "Tác giả: Kdarknessk",
    "changes": [
     {
-     "v": "1.1.1",
-     "d": "",
+     "v": "1.2.0",
+     "d": "2027-01-02",
      "notes": [
-      "Tử Tiêu Lôi Thể, Lưu Phong Linh Thể, U Minh Quỷ Thể: dời 1 ô lẻ (trước không nối về đan điền tới cảnh giới sau) cho liền ngay cảnh giới đó. Số ô mỗi cảnh giới giữ nguyên.",
-      "Kiếp đang mang các thể chất này: vào game mod tự mở ô mới đã tới cảnh giới (ô thông).",
-      "Đã kiểm cả 30 khuôn: mọi ô mở ở từng cảnh giới đều có đường về đan điền."
-     ]
-    },
-    {
-     "v": "1.1.0",
-     "d": "",
-     "notes": [
-      "Thêm 2 thể chất cho 2 đường tu mới của game: Đại Nhật Quang Minh Thể (Quang tu, game 0.3.7b: uy Quang 25% + Hỏa 5%, vào trận tự có Hồi xuân để Quang Hoa tính ngay từ lượt đầu, cứ 3 lượt tự dựng thuẫn nhỏ) và Thương Hải Triều Sinh Thể (Thủy tu: uy Thủy 25%,…",
-      "Thêm 30 linh căn tương ứng cho 30 đường tu, cùng bậc Thiên / Biến dị linh căn của game, không vượt trần. Đường tu hệ biến dị có linh căn khóa sẵn hệ đó (Đại Nhật linh căn luôn ra Quang, Tử Tiêu ra Lôi, Lưu Phong ra Phong, Huyền Băng ra Băng, Cửu U ra Ám); T…",
-      "28 thể chất cũ giữ nguyên."
-     ]
-    },
-    {
-     "v": "1.0.1",
-     "d": "",
-     "notes": [
-      "Sổ tay trong tab Wiki mod của Trợ lý viết lại đủ: bảng thể chất theo từng đường tu kèm linh căn gợi ý, cách đổi giữa kiếp, lưu ý khi tắt mod."
-     ]
-    },
-    {
-     "v": "1.0.0",
-     "d": "",
-     "notes": [
-      "Bản đầu: 28 thể chất cho 28 đường tu theo đồ gốc game 0.3.3 (khuôn 68 ô), mỗi thể chất 100 điểm, khuôn kinh mạch riêng theo đường, cài được bằng link mà không cần Đa Năng.",
-      "Hệ đã rà theo đồ của từng đường: Nhạc tu Thiên Mộc, Quỷ tu Thiên Thủy (uy Thủy + Băng), Hợp hoan Thiên Thủy, Ma tu uy phụ Kim, Băng tu uy Thủy 20% + Băng 10%, Thích khách uy Kim + Phong.",
-      "Mở chọn ở Thiên mệnh kiếp mới (tắt được trong tùy chọn mod)."
+      "Thêm Nhất Tuyến Thiên Kiếm Thể: thể chất kiếm thứ hai, 6 huyệt thẳng một cột (không dời ngang), kinh lộ tối đa 8, lưỡi kiếm rộng để dồn hệ số cho một món kiếm chủ lực. Hướng dẫn mục Đường 1b."
      ]
     }
    ],
@@ -1994,54 +1967,20 @@
   {
    "id": "vk_the_chat_mo_rong",
    "name": "Vạn Kiếp Thể Chất Đường Tu · Mở Rộng",
-   "version": "1.3.1",
+   "version": "1.4.0",
    "file": "mods/vk_the_chat_mo_rong.zip",
-   "mirror": "ban-cu/Van-Kiep-The-Chat-Duong-Tu-Mo-Rong-v1.3.1.zip",
-   "sha256": "7b556ef4496cc1957d831b565fe69d4b1f93f139d39daaf4af896e042bd4e0a4",
-   "size": 716038,
+   "mirror": "ban-cu/Van-Kiep-The-Chat-Duong-Tu-Mo-Rong-v1.4.0.zip",
+   "sha256": "fabd68479cad2b2787aa308c11660d5fb6b93e24f811cbb9e4e4e8e6c0aa02b6",
+   "size": 724058,
    "rules": true,
-   "desc": "30 thể chất cho 30 đường tu (có Quang tu, Thủy tu), cân theo đồ gốc cùng đồ của Vạn Kiếp Luyện Hư, Đông Hoang, Make Phaptu Great Again.",
+   "desc": "31 thể chất cho 30 đường tu (có Quang tu, Thủy tu; Kiếm tu có thêm Nhất Tuyến Thiên Kiếm Thể 6 huyệt thẳng hàng để dồn hệ số kiếm chủ lực), cân theo đồ gốc cùng đồ của Vạn Kiếp Luyện Hư, Đông Hoang, Make Phaptu Great Again.",
    "author": "Tác giả: Kdarknessk",
    "changes": [
     {
-     "v": "1.3.1",
-     "d": "",
+     "v": "1.4.0",
+     "d": "2027-01-02",
      "notes": [
-      "Cửu Cung Trận Thể · Mở Rộng: vòng trong và vòng ngoài trước đây cách nhau một vòng ô trống nên món ở vòng ngoài không nối được về đan điền. Nay có 4 ô cầu nối ở 4 góc (mở từ Luyện Khí); bớt 4 ô lẻ ngoài cùng của Hóa Thần để giữ 87 ô.",
-      "Hạo Nhiên Văn Cốt · Mở Rộng: hai ô trái / phải sát đan điền trước đây trống nên không món nào nối được. Nay mở (Phàm Nhân), vẫn 87 ô, 6 huyệt.",
-      "Dời 1–2 ô lẻ cho liền ngay cảnh giới đó (trước phải đợi cảnh giới sau): Cửu U Ám Thể, Man Hoang Chiến Thể, Thiên Cơ Khôi Thể, Thanh Mộc Trường Xuân Thể, Thương Hải Triều Sinh Thể. Số ô mỗi cảnh giới giữ nguyên.",
-      "Kiếp đang mang các thể chất này: vào game mod tự mở các ô mới đã tới cảnh giới (ô thông). Món nằm trên ô vừa bỏ (Trận tu) phải xếp lại.",
-      "Đã kiểm cả 53 khuôn: mọi ô mở ở từng cảnh giới Phàm Nhân → Hóa Thần (và Luyện Hư → Độ Kiếp khi có Luyện Hư) đều có đường về đan điền."
-     ]
-    },
-    {
-     "v": "1.3.0",
-     "d": "",
-     "notes": [
-      "Thêm 2 thể chất đường tu mới (khuôn 86 ô, có Luyện Hư thì nới tới 122 ô, 100 điểm): Đại Nhật Quang Minh Thể · Mở Rộng (Quang tu: uy Quang 25% + Hỏa 5%, vào trận tự có Hồi xuân, cứ 3 lượt dựng thuẫn nhỏ) và Thương Hải Triều Sinh Thể · Mở Rộng (Thủy tu: uy Th…",
-      "Thêm 2 thể chất gốc làm lại của game 0.3.7b: Thuần Dương thể · Mở Rộng (uy Quang 25%, bỏ điều kiện hai lớp sáng của Quang Hoa, vào trận tự Cường hóa 2 lượt nên Quang Hoa tính ngay) và Linh Văn thể · Mở Rộng (giữ đủ đặc tính phù / trận của game: bày thêm 1 t…",
-      "Thêm 30 linh căn tương ứng (tên thêm · Mở Rộng), cùng bậc Thiên / Biến dị linh căn, không vượt trần; hệ biến dị khóa sẵn (Đại Nhật → Quang, Tử Tiêu → Lôi, Lưu Phong → Phong, Huyền Băng → Băng, Cửu U → Ám), Thích khách / Quỷ tu ghép thêm Phong / Băng. Mở chọ…",
-      "Ba hệ mới của Vạn Kiếp Luyện Hư (Hư, Không, Thời): 3 thể chất Thái Hư Huyễn Thể (uy Hư 25% + Thủy 5%, cứ 3 lượt tự Hư Hóa: nhận ít hơn 20% sát thương 2 lượt), Toái Không Phá Giới Thể (uy Không 25% + Thổ 5%, đánh trúng có khi gây Không Liệt: địch nhận thêm 1…",
-      "Đi cùng Vạn Kiếp Luyện Hư 3.13.1+ (có đồ ba hệ Hư / Không / Thời từ Phàm Nhân): lộ trình ba thể chất này dùng đồ đúng hệ từ đầu, bộ Kết Đan / Hóa Thần riêng; Luyện Hư 3.13.0 vẫn chạy, khi đó dùng đồ hệ gốc (Thủy / Thổ / Kim) tới Hóa Thần.",
-      "Nhược Thủy thể · Mở Rộng nhận đường được ưu ái mới của game. 28 thể chất đường tu, 18 thể chất gốc làm lại khác giữ nguyên. Cài cùng bản gốc thì có hai bộ linh căn cùng tên (bản này thêm · Mở Rộng): dùng một bộ là đủ."
-     ]
-    },
-    {
-     "v": "1.2.1",
-     "d": "",
-     "notes": [
-      "U Ảnh Sát Thể (Thích khách): nét trận *né được đòn → chiêu kế +10%* đổi thành *đánh trúng kẻ mang Huyết ấn → chiêu kế +12%*. Đồ Thích khách của game đặt và kích Huyết ấn rất nhiều (67 món đặt ấn, 34 món kích ấn), nên thể chất ăn khớp hơn.",
-      "Mị Cốt Thể (Hợp hoan): game 0.3.6e đổi Mị Ấn thành tầng mê hoặc (Mị thuật: đủ tầng thì Khuynh tâm, chiêu Hợp hoan hái ấn để hồi máu). Bỏ nét cướp thế lợi cũ, thay bằng *đánh trúng kẻ đã dính Mị Ấn → chiêu công kế +15%* và *mỗi lần ấn được kích / hái → hồi 4…"
-     ]
-    },
-    {
-     "v": "1.2.0",
-     "d": "",
-     "notes": [
-      "Cuồng Đao Bá Thể (Đao tu): game 0.3.6e có đao nộ: chiêu đao mạnh thêm theo máu đã mất và sát thương đã chịu (phần lọt qua thuẫn). Thể chất bỏ hộ thể (thuẫn nuốt mất nộ), khí huyết 35% → 30%, uy Kim 6% → 12%, thêm nét trận *đao đánh trúng hồi 2% khí huyết* (…",
-      "Phù Lục Linh Thể (Phù tu): dùng đặc tính phù mới của game: uy lực phù +10%, tờ phù đầu mỗi lượt không tốn linh lực (thay uy Hỏa 10% và đan trận 10%), khí huyết 30% → 25%.",
-      "Cửu Cung Trận Thể (Trận tu): dùng đặc tính trận mới của game: bày thêm 1 trận, trận nhãn +20% khí huyết (thay uy Kim 10%), khí huyết 30% → 27%, kháng hiệu ứng 15% → 10%.",
-      "Đã kiểm với game 0.3.6a và 0.3.6e: 46 thể chất qua bộ kiểm nội dung của game, vào trận và Phòng tập không lỗi. Mã thể chất giữ nguyên, kiếp đang chơi tự nhận số mới."
+      "Thêm Nhất Tuyến Thiên Kiếm Thể · Mở Rộng (khuôn 86 ô): 6 huyệt thẳng một cột, kinh lộ tối đa 8, lưỡi kiếm rộng 11 ô để dồn hệ số cho một món kiếm chủ lực. Hướng dẫn mục Đường 1b."
      ]
     }
    ],
